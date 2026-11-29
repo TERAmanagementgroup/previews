@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta name="googlebot" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BioMed Fysiotherapie — Etten-Leur</title>
+<meta name="description" content="Gespecialiseerde fysiotherapie en manuele therapie in Etten-Leur. Nek, schouder, rug, heup, knie: wetenschappelijk onderbouwd, met dr. Robbert van Amstel.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --aub:#1B0E20; --aub-2:#26142D; --plum:#8A1F94; --plum-d:#6E1777; --lilac:#D7A8E2; --lilac-dim:#B98BC6;
+  --bone:#F4F0EB; --bone-2:#EAE3DB; --ink:#1E1424; --ink-2:#4A3D50; --line:#D9CFD9;
+  --serif:"STIX Two Text", Georgia, serif; --sans:"Figtree", system-ui, sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bone);color:var(--ink);font-family:var(--serif);font-size:1.125rem;line-height:1.6;overflow-x:hidden}
+::selection{background:var(--plum);color:#fff}
+a{color:inherit;text-underline-offset:.2em}
+:focus-visible{outline:2px solid var(--plum);outline-offset:3px;border-radius:4px}
+.dark :focus-visible{outline-color:var(--lilac)}
+img{display:block;max-width:100%}
+.wrap{width:min(1200px,100% - 2.5rem);margin-inline:auto}
+.sans{font-family:var(--sans)}
+sup.fn{font-family:var(--sans);font-size:.62em;font-weight:700;color:var(--plum);margin-left:.1em}
+.dark sup.fn{color:var(--lilac)}
+
+/* nav */
+.nav{position:absolute;inset:0 0 auto 0;z-index:5}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;padding-block:1.4rem;gap:1rem}
+.mark{display:flex;align-items:center;gap:.7rem;text-decoration:none;color:#F1E8F3}
+.mark svg{width:22px;height:22px}
+.mark b{font-family:var(--sans);font-weight:700;letter-spacing:.22em;font-size:.82rem}
+.mark span{display:block;font-family:var(--sans);font-weight:500;letter-spacing:.3em;font-size:.6rem;color:var(--lilac)}
+.nav ul{display:flex;gap:1.6rem;list-style:none;font-family:var(--sans);font-size:.92rem}
+.nav ul a{color:#E6DAEA;text-decoration:none}
+.nav ul a:hover{color:#fff;text-decoration:underline}
+.btn{display:inline-flex;align-items:center;gap:.6rem;font-family:var(--sans);font-weight:600;font-size:1rem;text-decoration:none;border-radius:999px;padding:.85rem 1.35rem;transition:background .2s,color .2s,transform .2s var(--ease)}
+.btn:active{transform:translateY(1px)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-p{background:var(--plum);color:#fff}
+.btn-p:hover{background:var(--plum-d)}
+.dark .btn-p{background:var(--lilac);color:var(--aub)}
+.dark .btn-p:hover{background:#E8C7F0}
+.btn-o{border:1px solid currentColor;color:inherit}
+.btn-o:hover{background:rgba(255,255,255,.08)}
+.nav .btn{padding:.6rem 1.1rem;font-size:.92rem}
+
+/* plate */
+.plate{position:relative;background:radial-gradient(120% 90% at 70% 40%,#2E1636 0%,var(--aub) 55%,#120914 100%);color:#F1E8F3;min-height:100svh;overflow:hidden;isolation:isolate}
+.plate .word{position:absolute;left:50%;top:50%;translate:-50% -38%;font-family:var(--serif);font-weight:600;font-size:clamp(5rem,19vw,17.5rem);letter-spacing:-.04em;line-height:.8;color:transparent;-webkit-text-stroke:1.2px rgba(215,168,226,.26);white-space:nowrap;z-index:0;pointer-events:none;user-select:none}
+.plate .word.front{z-index:3;color:transparent;-webkit-text-stroke:0;background:none}
+.fig{position:absolute;z-index:2;right:max(2vw,calc(50% - 600px));bottom:0;width:min(46vw,640px);animation:settle .6s var(--ease) both}
+.fig img{width:100%;height:auto;filter:drop-shadow(0 30px 60px rgba(0,0,0,.55))}
+.threads{position:absolute;inset:0;z-index:1;width:100%;height:100%;pointer-events:none}
+.threads path{fill:none;stroke:var(--lilac);stroke-width:1;opacity:.35}
+.tag{position:absolute;z-index:4;font-family:var(--sans);font-size:.78rem;font-weight:600;letter-spacing:.04em;color:#F1E8F3;background:rgba(27,14,32,.72);border:1px solid rgba(215,168,226,.45);padding:.3rem .7rem .3rem .55rem;border-radius:999px;display:flex;align-items:center;gap:.45rem;white-space:nowrap}
+.tag::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--lilac);box-shadow:0 0 0 4px rgba(215,168,226,.18)}
+.plate-copy{position:relative;z-index:4;padding-top:clamp(7rem,16vh,10rem);padding-bottom:3rem;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end}
+.plate h1{font-weight:500;font-size:clamp(2.6rem,5.6vw,5.2rem);line-height:1.02;letter-spacing:-.025em;max-width:11ch}
+.plate h1 em{color:var(--lilac);font-style:italic}
+.plate h1 .ln{display:block;animation:rise .52s var(--ease) both}
+.plate h1 .ln:nth-child(2){animation-delay:.08s}
+.plate .lede{max-width:40ch;margin-top:1.4rem;color:#DCCDE1;font-size:1.15rem}
+.cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem}
+.plate .meta{display:flex;flex-wrap:wrap;gap:.4rem 1.6rem;margin-top:2.4rem;font-family:var(--sans);font-size:.88rem;color:#CDB9D4;border-top:1px solid rgba(215,168,226,.22);padding-top:1rem;max-width:620px}
+.plate .meta strong{color:#fff;font-weight:600}
+@keyframes rise{from{transform:translateY(12px)}to{transform:none}}
+@keyframes settle{from{transform:scale(1.04)}to{transform:none}}
+
+/* fascia divider */
+.fascia{display:block;width:100%;height:70px}
+.fascia path{fill:none;stroke:var(--plum);stroke-width:1.1;opacity:.55}
+.fascia.on-dark path{stroke:var(--lilac)}
+.js .fascia path{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);transition:stroke-dashoffset 1.2s var(--ease)}
+.js .fascia.drawn path{stroke-dashoffset:0}
+
+section{padding-block:clamp(4rem,9vw,7.5rem)}
+.paper{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:3.5rem}
+.sec-h{font-weight:500;font-size:clamp(2.1rem,4.2vw,3.6rem);line-height:1.05;letter-spacing:-.02em;max-width:18ch;margin-bottom:1.6rem}
+.sec-h em{color:var(--plum);font-style:italic}
+.dark .sec-h em{color:var(--lilac)}
+.sec-num{font-family:var(--sans);font-weight:600;font-size:.85rem;color:var(--plum);display:block;margin-bottom:1rem}
+.margin{font-family:var(--sans);font-size:.92rem;color:var(--ink-2);border-left:1px solid var(--line);padding-left:1.2rem;align-self:start}
+.margin dt{font-weight:700;color:var(--ink);margin-top:1rem}
+.margin dt:first-child{margin-top:0}
+.margin dd{margin-top:.15rem}
+
+/* abstract */
+.abstract p.big{font-size:clamp(1.35rem,2.3vw,1.85rem);line-height:1.45;max-width:34ch}
+.abstract p.big::first-letter{font-size:3.4em;float:left;line-height:.85;margin:.06em .1em 0 0;color:var(--plum);font-weight:600}
+.abstract .more{margin-top:1.6rem;max-width:62ch;color:var(--ink-2)}
+
+/* index */
+.index{background:var(--bone-2)}
+.idx-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:3rem;align-items:start}
+.idx-list{list-style:none;border-top:1px solid var(--ink)}
+.idx-list li{border-bottom:1px solid #CBBFCB}
+.idx-btn{all:unset;box-sizing:border-box;width:100%;display:grid;grid-template-columns:3.2rem 1fr auto;align-items:baseline;gap:.5rem;padding:1rem .3rem;cursor:pointer;font-family:var(--serif);font-size:clamp(1.5rem,2.6vw,2.15rem);line-height:1.2;color:var(--ink);transition:color .2s,padding .3s var(--ease)}
+.idx-btn .n{font-family:var(--sans);font-size:.85rem;font-weight:600;color:var(--ink-2)}
+.idx-btn .arr{width:26px;height:26px;transition:transform .3s var(--ease)}
+.idx-btn:hover{color:var(--plum);padding-left:.8rem}
+.idx-btn[aria-expanded="true"]{color:var(--plum)}
+.idx-btn[aria-expanded="true"] .arr{transform:rotate(45deg)}
+.idx-btn:focus-visible{outline:2px solid var(--plum);outline-offset:-2px}
+.idx-panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .26s var(--ease)}
+.idx-panel>div{overflow:hidden}
+.idx-btn[aria-expanded="true"]+.idx-panel{grid-template-rows:1fr}
+.idx-panel p{padding:0 .3rem 1.2rem 3.7rem;max-width:52ch;color:var(--ink-2)}
+.idx-panel a{font-family:var(--sans);font-weight:600;color:var(--plum)}
+.idx-aside{position:relative;margin-top:5.2rem;background:var(--aub);color:#F1E8F3;border-radius:20px;padding:2rem;overflow:hidden}
+.idx-aside .sec-h{font-size:clamp(1.8rem,3vw,2.5rem)}
+.idx-aside p{color:#DCCDE1}
+.idx-aside .cta{margin-top:1.4rem}
+.idx-aside svg.spine{position:absolute;right:-30px;bottom:-20px;width:190px;opacity:.28}
+
+/* method */
+.bio-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--ink);margin-top:1rem}
+.bio{padding:1.6rem 1.6rem 0 0}
+.bio+.bio{border-left:1px solid var(--line);padding-left:1.6rem}
+.bio .L{font-weight:600;font-size:clamp(5rem,10vw,8.5rem);line-height:.85;color:var(--plum);letter-spacing:-.04em}
+.bio h3{font-family:var(--sans);font-size:1.15rem;font-weight:700;margin:.8rem 0 .5rem}
+.bio p{color:var(--ink-2);font-size:1.02rem}
+.amf{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:3rem;margin-top:4.5rem;align-items:center}
+.amf h3{font-weight:500;font-size:clamp(1.7rem,2.8vw,2.4rem);line-height:1.1;letter-spacing:-.015em;margin-bottom:1rem}
+.amf p+p{margin-top:.9rem}
+.amf p{color:var(--ink-2)}
+.amf-fig{background:var(--aub);border-radius:20px;aspect-ratio:5/4;position:relative;overflow:hidden}
+.amf-fig svg{position:absolute;inset:0;width:100%;height:100%}
+.amf-fig .lbl{position:absolute;font-family:var(--sans);font-size:.78rem;font-weight:600;color:#F1E8F3;background:rgba(27,14,32,.8);border:1px solid rgba(215,168,226,.45);border-radius:999px;padding:.25rem .65rem}
+
+/* researcher */
+.res{background:var(--aub);color:#EDE3F0}
+.title-page{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:4rem;align-items:start}
+.res .sec-num{color:var(--lilac)}
+.res h2{font-weight:500;font-size:clamp(2.4rem,5vw,4.4rem);line-height:1;letter-spacing:-.025em}
+.res h2 em{color:var(--lilac)}
+.res .role{font-style:italic;font-size:1.3rem;color:#D8C6DE;margin-top:1rem}
+.res .lead{margin-top:1.6rem;max-width:48ch;color:#DCCDE1}
+.cv{font-family:var(--sans);font-size:.98rem}
+.cv h3{font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--lilac);margin:1.8rem 0 .6rem}
+.cv h3:first-child{margin-top:0}
+.cv ul{list-style:none}
+.cv li{padding:.55rem 0;border-bottom:1px solid rgba(215,168,226,.18);color:#EDE3F0}
+.cv li small{display:block;color:#BFAAC6;font-size:.85rem}
+.media{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:2rem}
+.media a{font-family:var(--sans);font-size:.9rem;font-weight:600;text-decoration:none;color:#F1E8F3;border:1px solid rgba(215,168,226,.5);border-radius:999px;padding:.5rem .95rem}
+.media a:hover{background:rgba(215,168,226,.14)}
+
+/* findings */
+.find-list{list-style:none;counter-reset:f;margin-top:1rem}
+.find-list li{display:grid;grid-template-columns:4rem minmax(0,1fr) minmax(0,.55fr);gap:1.5rem;padding:1.8rem 0;border-top:1px solid var(--line);align-items:baseline}
+.find-list li::before{counter-increment:f;content:"("counter(f)")";font-family:var(--sans);font-weight:600;color:var(--plum)}
+.find-list p{font-size:clamp(1.35rem,2.3vw,1.9rem);line-height:1.3;quotes:"“" "”"}
+.find-list span{font-family:var(--sans);font-size:.9rem;color:var(--ink-2)}
+
+/* tariffs */
+.tar{background:var(--bone-2)}
+table{width:100%;border-collapse:collapse;font-family:var(--sans);font-variant-numeric:tabular-nums}
+caption{text-align:left;font-family:var(--serif);font-style:italic;color:var(--ink-2);margin-bottom:.8rem;font-size:1rem}
+th,td{text-align:left;padding:.85rem .4rem;border-bottom:1px solid #CBBFCB;font-size:1rem}
+thead th{border-bottom:2px solid var(--ink);font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)}
+td.p{text-align:right;font-weight:700;white-space:nowrap}
+th.p{text-align:right}
+tbody tr:hover{background:rgba(138,31,148,.05)}
+.notes{margin-top:1.4rem;font-size:.98rem;color:var(--ink-2);max-width:68ch}
+.notes p+p{margin-top:.5rem}
+
+/* contact */
+.contact{background:var(--aub);color:#EDE3F0;padding-bottom:3rem}
+.c-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:3.5rem;align-items:center}
+.contact h2{font-weight:500;font-size:clamp(2.4rem,5vw,4.4rem);line-height:1;letter-spacing:-.025em}
+.contact h2 em{color:var(--lilac)}
+.c-list{margin-top:2rem;font-family:var(--sans);display:grid;gap:1rem}
+.c-list div{display:grid;grid-template-columns:7.5rem 1fr;gap:1rem;border-bottom:1px solid rgba(215,168,226,.2);padding-bottom:.9rem}
+.c-list dt{color:var(--lilac);font-size:.85rem;font-weight:600}
+.c-list a{color:#fff}
+.sign{border-radius:20px;overflow:hidden;position:relative}
+.sign img{width:100%;height:auto;aspect-ratio:1030/830;object-fit:cover}
+.sign figcaption{position:absolute;left:1rem;bottom:1rem;font-family:var(--sans);font-size:.82rem;font-weight:600;background:rgba(27,14,32,.82);color:#F1E8F3;padding:.35rem .8rem;border-radius:999px}
+footer{font-family:var(--sans);font-size:.85rem;color:#BFAAC6;border-top:1px solid rgba(215,168,226,.2);margin-top:4rem;padding-top:1.4rem;display:flex;flex-wrap:wrap;gap:.5rem 2rem;justify-content:space-between}
+.mobile-bar{display:none}
+
+@media (max-width:960px){
+  .nav ul{display:none}
+  .paper,.idx-grid,.title-page,.amf,.c-grid{grid-template-columns:1fr;gap:2.2rem}
+  .idx-aside{position:relative;top:0}
+  .bio-row{grid-template-columns:1fr}
+  .bio+.bio{border-left:0;padding-left:0;border-top:1px solid var(--line)}
+  .bio{padding:1.4rem 0}
+  .find-list li{grid-template-columns:2.6rem 1fr}
+  .find-list span{grid-column:2}
+}
+@media (max-width:700px){
+  body{font-size:1.06rem}
+  .fig{width:118vw;right:-28vw;bottom:auto;top:4.5rem;opacity:.4}
+  .plate .word{top:30%;font-size:28vw}
+  .tag{display:none}
+  .plate-copy{padding-bottom:6.5rem}
+  .nav .btn{display:none}
+  .margin{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:1rem}
+  .idx-panel p{padding-left:3.5rem}
+  th,td{padding:.75rem .2rem;font-size:.92rem}
+  .c-list div{grid-template-columns:1fr;gap:.2rem}
+  .mobile-bar{display:flex;color:#F1E8F3;position:fixed;left:.75rem;right:.75rem;bottom:.75rem;z-index:20;gap:.5rem;background:rgba(27,14,32,.94);border:1px solid rgba(215,168,226,.35);border-radius:999px;padding:.4rem}
+  .mobile-bar a{flex:1;justify-content:center;padding:.7rem .5rem;font-size:.95rem}
+  .contact{padding-bottom:6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .fascia path{stroke-dashoffset:0}
+}
+</style>
+</head>
+<body>
+
+<header class="nav dark" aria-label="Hoofdmenu">
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="BioMed Fysiotherapie, naar boven">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20 21 4v16z" fill="#C04BD0"/></svg>
+      <div><b>BIOMED</b><span>FYSIOTHERAPIE</span></div>
+    </a>
+    <ul>
+      <li><a href="#klachten">Pijn hier</a></li>
+      <li><a href="#methode">Methode</a></li>
+      <li><a href="#onderzoeker">Dr. Van Amstel</a></li>
+      <li><a href="#tarieven">Tarieven</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn btn-o" href="tel:+31612485757">Bel 06 1248 5757</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="plate dark" aria-labelledby="h1" style="padding:0">
+  <svg class="threads" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M-20 180 C 300 120, 600 330, 900 260 S 1300 140, 1460 220"/>
+    <path d="M-20 260 C 320 200, 640 420, 920 330 S 1300 230, 1460 300"/>
+    <path d="M-20 640 C 280 560, 620 760, 960 650 S 1320 520, 1460 600"/>
+    <path d="M-20 720 C 300 650, 660 840, 980 730 S 1320 610, 1460 690"/>
+    <path d="M700 -20 C 760 240, 980 300, 1040 520 S 1120 820, 1180 920"/>
+  </svg>
+  <div class="word" aria-hidden="true">BEWEGEN</div>
+  <figure class="fig">
+    <img src="images/figuur.png" width="873" height="710" alt="Het BioMed-logo: een getekende rug met spieren en een paarse driehoek">
+    <span class="tag" style="left:44%;top:12%">Nek</span>
+    <span class="tag" style="left:66%;top:26%">Schouder</span>
+    <span class="tag" style="left:18%;top:45%">Rug</span>
+    <span class="tag" style="left:-6%;top:70%">Pols / hand</span>
+    <span class="tag" style="left:70%;top:62%">Heup</span>
+  </figure>
+  <div class="wrap plate-copy">
+    <h1 id="h1"><span class="ln">Pijn tijdens</span><span class="ln"><em>bewegen</em>?</span></h1>
+    <p class="lede">Gespecialiseerde fysiotherapie in Etten-Leur. We zoeken de oorzaak van nek-, schouder-, heup-, knie- of rugpijn, zodat u weer met vertrouwen beweegt.</p>
+    <div class="cta">
+      <a class="btn btn-p" href="tel:+31612485757"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Bel voor een afspraak</a>
+      <a class="btn btn-o" href="https://wa.me/31612485757"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 21l1.7-5A8.5 8.5 0 1 1 8 19.4z"/></svg>WhatsApp</a>
+    </div>
+    <div class="meta"><span><strong>5,0</strong> op Google · 25 reviews</span><span>Achtervang 26a, Etten-Leur</span><span>BIG-geregistreerd</span></div>
+  </div>
+</section>
+
+<section class="abstract" aria-labelledby="h-abs">
+  <div class="wrap paper">
+    <div>
+      <h2 id="h-abs" class="sec-h">Fysiotherapie die verder kijkt dan <em>de klacht</em>.</h2>
+      <p class="big">Persoonlijke zorg, revalidatie en training, gecombineerd met wetenschappelijke kennis. Het doel: pijnvrij bewegen, duurzaam herstel en een betere kwaliteit van leven.</p>
+      <p class="more">BioMed werkt met een wetenschappelijk onderbouwde aanpak rond het samenspel van gewrichten, spieren en fascia, het bindweefsel dat alles in uw lichaam omhult. Daarbij kijken we niet alleen naar het lichaam, maar ook naar wat het herstel verder beïnvloedt.<sup class="fn">1</sup></p>
+    </div>
+    <dl class="margin">
+      <dt>Wie behandelt</dt><dd>BIG-geregistreerde fysiotherapeuten, met dr. Robbert van Amstel (manueel therapeut, PhD)<sup class="fn">2</sup></dd>
+      <dt>Een zitting</dt><dd>Circa 30 minuten. De eerste afspraak: 30 minuten intake, daarna 30 minuten behandeling.</dd>
+      <dt>Waar</dt><dd>Achtervang 26a, 4872 AM Etten-Leur</dd>
+      <dt>Bronnen</dt><dd><sup class="fn">1</sup> ArthroMyoFasciale therapie, zie Methode<br><sup class="fn">2</sup> BIG 19916067104</dd>
+    </dl>
+  </div>
+</section>
+
+<svg class="fascia" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C 240 10, 480 70, 720 36 S 1200 6, 1440 38"/><path d="M0 46 C 260 22, 500 66, 740 42 S 1180 18, 1440 48"/><path d="M0 30 C 300 50, 560 14, 820 34 S 1240 56, 1440 26"/></svg>
+
+<section class="index" id="klachten" aria-labelledby="h-idx">
+  <div class="wrap idx-grid">
+    <div>
+      <h2 id="h-idx" class="sec-h">Waar zit <em>het</em>?</h2>
+      <ul class="idx-list" id="idx">
+        <li><button class="idx-btn" aria-expanded="false" aria-controls="p1" id="b1"><span class="n">01</span>Nek<svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+          <div class="idx-panel" id="p1" role="region" aria-labelledby="b1"><div><p>Behandeling van nekpijn en houdingsklachten, na een grondig onderzoek naar de oorzaak. <a href="tel:+31612485757">Bel voor een afspraak</a></p></div></div></li>
+        <li><button class="idx-btn" aria-expanded="false" aria-controls="p2" id="b2"><span class="n">02</span>Schouder<svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+          <div class="idx-panel" id="p2" role="region" aria-labelledby="b2"><div><p>Last van uw schouder? Eerst een grondig onderzoek, zodat we de juiste behandeling voor u kunnen bepalen. <a href="tel:+31612485757">Bel voor een afspraak</a></p></div></div></li>
+        <li><button class="idx-btn" aria-expanded="false" aria-controls="p3" id="b3"><span class="n">03</span>Elleboog<svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+          <div class="idx-panel" id="p3" role="region" aria-labelledby="b3"><div><p>Pijn of stijfheid in uw elleboog? We zoeken de oorzaak en bieden de behandeling die bij uw klacht past. <a href="tel:+31612485757">Bel voor een afspraak</a></p></div></div></li>
+        <li><button class="idx-btn" aria-expanded="false" aria-controls="p4" id="b4"><span class="n">04</span>Pols en hand<svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+          <div class="idx-panel" id="p4" role="region" aria-labelledby="b4"><div><p>Pijn in uw pols of hand? Na een grondig onderzoek adviseren we de behandeling die het beste bij u past. <a href="tel:+31612485757">Bel voor een afspraak</a></p></div></div></li>
+        <li><button class="idx-btn" aria-expanded="true" aria-controls="p5" id="b5"><span class="n">05</span>Rug<svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+          <div class="idx-panel" id="p5" role="region" aria-labelledby="b5"><div><p>Behandeling van rugpijn, gebaseerd op zorgvuldig, gespecialiseerd onderzoek en wetenschap. Lage rugpijn en fascia zijn ook het onderzoeksveld van dr. Van Amstel. <a href="tel:+31612485757">Bel voor een afspraak</a></p></div></div></li>
+        <li><button class="idx-btn" aria-expanded="false" aria-controls="p6" id="b6"><span class="n">06</span>Heup<svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+          <div class="idx-panel" id="p6" role="region" aria-labelledby="b6"><div><p>Heupklachten? We doen eerst een grondig onderzoek en adviseren de behandeling die past bij uw situatie. <a href="tel:+31612485757">Bel voor een afspraak</a></p></div></div></li>
+        <li><button class="idx-btn" aria-expanded="false" aria-controls="p7" id="b7"><span class="n">07</span>Knie<svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+          <div class="idx-panel" id="p7" role="region" aria-labelledby="b7"><div><p>Last van uw knie? We onderzoeken hem grondig en adviseren de behandeling die het beste bij u past. <a href="tel:+31612485757">Bel voor een afspraak</a></p></div></div></li>
+        <li><button class="idx-btn" aria-expanded="false" aria-controls="p8" id="b8"><span class="n">08</span>Enkel<svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+          <div class="idx-panel" id="p8" role="region" aria-labelledby="b8"><div><p>Last van uw enkel? Na een uitgebreid onderzoek helpen we u met de juiste behandeling voor een snel herstel. <a href="tel:+31612485757">Bel voor een afspraak</a></p></div></div></li>
+      </ul>
+    </div>
+    <aside class="idx-aside dark" aria-label="Twijfelt u?">
+      <svg class="spine" viewBox="0 0 60 200" fill="none" stroke="#D7A8E2" stroke-width="2" aria-hidden="true"><path d="M30 4v192"/><g><rect x="18" y="10" width="24" height="12" rx="5"/><rect x="17" y="30" width="26" height="13" rx="5"/><rect x="16" y="51" width="28" height="14" rx="5"/><rect x="15" y="73" width="30" height="15" rx="6"/><rect x="14" y="96" width="32" height="16" rx="6"/><rect x="13" y="120" width="34" height="17" rx="6"/><rect x="12" y="145" width="36" height="18" rx="7"/><rect x="12" y="171" width="36" height="18" rx="7"/></g></svg>
+      <h3 class="sec-h">Weet u niet zeker wat u <em>nodig</em> hebt?</h3>
+      <p>Bel of mail gerust. Of loop binnen in de praktijk aan de Achtervang; we helpen u de behandeling te vinden die het beste past.</p>
+      <div class="cta">
+        <a class="btn btn-p" href="tel:+31612485757">Bel 06 1248 5757</a>
+        <a class="btn btn-o" href="mailto:info@biomed-fysiotherapie.nl">Mail ons</a>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section id="methode" aria-labelledby="h-bio">
+  <div class="wrap">
+    <h2 id="h-bio" class="sec-h">Het B.I.O.-principe: <em>beweging, inzicht, ondersteuning</em>.</h2>
+    <div class="bio-row">
+      <div class="bio"><div class="L">B</div><h3>Beweging</h3><p>De basis van herstel. Met gerichte oefentherapie verbeteren we kracht, mobiliteit en stabiliteit, zodat klachten verdwijnen en niet terugkomen.</p></div>
+      <div class="bio"><div class="L">I</div><h3>Inzicht</h3><p>We helpen u begrijpen waar uw klachten vandaan komen, met praktische leefstijladviezen waarmee u zelf bijdraagt aan uw herstel.</p></div>
+      <div class="bio"><div class="L">O</div><h3>Ondersteuning</h3><p>Een multimodale aanpak: manuele interventies, taping, training en voedingsadvies, gecombineerd voor een sterker herstel.</p></div>
+    </div>
+    <div class="amf">
+      <div class="amf-fig" aria-label="Tekening: gewricht, spier en fascia als één geheel" role="img">
+        <svg viewBox="0 0 500 400" aria-hidden="true">
+          <g fill="none" stroke="#D7A8E2" stroke-linecap="round">
+            <path d="M60 210 C 140 150, 200 150, 250 200 S 360 250, 440 190" stroke-width="34" opacity=".14"/>
+            <path d="M60 210 C 140 150, 200 150, 250 200 S 360 250, 440 190" stroke-width="2"/>
+            <path d="M60 196 C 140 136, 200 138, 250 186 S 360 236, 440 176" stroke-width="1" opacity=".7"/>
+            <path d="M60 224 C 140 164, 200 164, 250 214 S 360 264, 440 204" stroke-width="1" opacity=".7"/>
+            <path d="M60 182 C 140 124, 205 124, 252 172 S 362 222, 440 162" stroke-width=".8" opacity=".45"/>
+            <path d="M60 238 C 140 178, 200 178, 248 228 S 360 278, 440 218" stroke-width=".8" opacity=".45"/>
+            <circle cx="250" cy="200" r="38" stroke-width="2"/>
+            <circle cx="250" cy="200" r="26" stroke-width="1" opacity=".6"/>
+            <path d="M40 120 C 160 90, 340 90, 460 120 M40 290 C 160 320, 340 320, 460 290" stroke-width="1" stroke-dasharray="3 7" opacity=".6"/>
+          </g>
+        </svg>
+        <span class="lbl" style="left:8%;top:20%">Fascia</span>
+        <span class="lbl" style="left:44%;top:64%">Gewricht</span>
+        <span class="lbl" style="right:8%;top:34%">Spier</span>
+      </div>
+      <div>
+        <h3>ArthroMyoFasciale therapie</h3>
+        <p>BioMed werkt met kennis van het arthromyofasciaal complex: het samenspel tussen gewrichten, spieren en fascia. Die kennis werkt als een beslisboom binnen de revalidatie van spier- en gewrichtsklachten.</p>
+        <p>Daarbij kijken we niet alleen naar de fysieke kant van herstel, maar ook naar psychosociale factoren die het genezingsproces beïnvloeden. Wetenschappelijk onderzoek, in samenwerking met de Vrije Universiteit Amsterdam, vormt de basis.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<svg class="fascia" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true" style="background:var(--bone)"><path d="M0 34 C 260 60, 520 8, 780 36 S 1220 62, 1440 30"/><path d="M0 42 C 240 18, 540 64, 800 40 S 1200 14, 1440 44"/></svg>
+
+<section class="res dark" id="onderzoeker" aria-labelledby="h-res">
+  <div class="wrap title-page">
+    <div>
+      <h2 id="h-res">dr. Robbert <em>van Amstel</em></h2>
+      <p class="role">Fysiotherapeut, manueel therapeut, docent en onderzoeker</p>
+      <p class="lead">Hij verbindt onderzoek naar fascia, spieren en het bewegingsapparaat met de dagelijkse praktijk in Etten-Leur. Naast zijn werk bij BioMed doet hij onderzoek en geeft hij onderwijs aan de Vrije Universiteit Amsterdam.</p>
+      <div class="media">
+        <a href="https://open.spotify.com/show/7skKHhL9Jziiv9SWTtR1Y7">Podcast op Spotify</a>
+        <a href="https://www.youtube.com/watch?v=5iDMtVXv2i8">Video op YouTube</a>
+        <a href="https://research.vu.nl/en/persons/robbert-van-amstel/">Publicaties via VU</a>
+        <a href="https://orcid.org/0000-0002-4641-0094">ORCID</a>
+      </div>
+    </div>
+    <div class="cv">
+      <h3>Opleiding</h3>
+      <ul>
+        <li>Bachelor Fysiotherapie (BSc)</li>
+        <li>Master Musculoskeletale Revalidatiewetenschappen (MSc)</li>
+        <li>Master Manuele Therapie (MSc)</li>
+        <li>Doctor, Revalidatie en Bewegingswetenschappen<small>Vrije Universiteit Amsterdam (PhD)</small></li>
+      </ul>
+      <h3>Expertise</h3>
+      <ul>
+        <li>Musculoskeletale therapie en revalidatie</li>
+        <li>Functionele en klinische anatomie</li>
+        <li>Biomechanica van spieren en fascia</li>
+        <li>Bewegingsanalyse<small>EMG, motion capture en echografie</small></li>
+      </ul>
+      <h3>Register</h3>
+      <ul><li>BIG-nummer 19916067104</li></ul>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="h-find">
+  <div class="wrap">
+    <h2 id="h-find" class="sec-h">Wat patiënten <em>terugzien</em>.</h2>
+    <ol class="find-list">
+      <li><p>Hij zoekt naar de oorzaak van de klacht, en legt helder uit waarom die klacht ontstaat.</p><span>Over de holistische aanpak en de uitleg bij oefeningen</span></li>
+      <li><p>Hij kijkt naar het totale plaatje, niet alleen naar de klacht zelf.</p><span>Over het onderzoek: verbanden leggen tot de juiste plek gevonden is</span></li>
+      <li><p>Na overal geweest te zijn, eindelijk echt vooruitgang.</p><span>Over jarenlange heupklachten</span></li>
+    </ol>
+    <p class="notes sans">In onze woorden samengevat uit Google-reviews (5,0 uit 25 reviews).</p>
+  </div>
+</section>
+
+<section class="tar" id="tarieven" aria-labelledby="h-tar">
+  <div class="wrap paper">
+    <div>
+      <h2 id="h-tar" class="sec-h">Tarieven <em>2025/2026</em></h2>
+      <table>
+        <caption>Tabel 1. Als u niet (meer) aanvullend verzekerd bent.</caption>
+        <thead><tr><th scope="col">Behandeling</th><th scope="col" class="p">Tarief</th></tr></thead>
+        <tbody>
+          <tr><td>Screening, intake en onderzoek</td><td class="p">€ 65,00</td></tr>
+          <tr><td>Intake en onderzoek na verwijzing</td><td class="p">€ 65,00</td></tr>
+          <tr><td>Zitting manuele therapie</td><td class="p">€ 65,00</td></tr>
+          <tr><td>Intake of zitting met toeslag aan huis of in een instelling</td><td class="p">€ 80,00</td></tr>
+          <tr><td>Telefonisch consult (15 minuten)</td><td class="p">€ 25,00</td></tr>
+          <tr><td>Te laat afgemelde afspraak</td><td class="p">€ 45,00</td></tr>
+        </tbody>
+      </table>
+      <div class="notes">
+        <p>Een zitting duurt circa 30 minuten, inclusief administratie. De eerste afspraak is altijd een intake van 30 minuten, gevolgd door een behandeling van 30 minuten.</p>
+        <p>Afmelden kan tot 24 uur van tevoren.</p>
+      </div>
+    </div>
+    <dl class="margin">
+      <dt>Telefonisch consult</dt><dd>Een korte intake van uw klachten, advies over houding of oefeningen, en een inschatting of een afspraak in de praktijk nodig is.</dd>
+      <dt>Aanvullend verzekerd?</dt><dd>Deze tarieven gelden als u niet (meer) aanvullend verzekerd bent.</dd>
+    </dl>
+  </div>
+</section>
+
+<section class="contact dark" id="contact" aria-labelledby="h-con">
+  <div class="wrap">
+    <div class="c-grid">
+      <div>
+        <h2 id="h-con">Plan uw <em>afspraak</em>.</h2>
+        <dl class="c-list">
+          <div><dt>Telefoon</dt><dd><a href="tel:+31612485757">+31 6 1248 5757</a></dd></div>
+          <div><dt>WhatsApp</dt><dd><a href="https://wa.me/31612485757">Stuur een bericht</a></dd></div>
+          <div><dt>E-mail</dt><dd><a href="mailto:info@biomed-fysiotherapie.nl">info@biomed-fysiotherapie.nl</a></dd></div>
+          <div><dt>Adres</dt><dd><a href="https://www.google.com/maps/place/?q=place_id:ChIJFwA_A9MfxEcRzA55yR3-f1I">Achtervang 26a, 4872 AM Etten-Leur</a></dd></div>
+        </dl>
+        <div class="cta"><a class="btn btn-p" href="tel:+31612485757">Bel voor een afspraak</a><a class="btn btn-o" href="https://www.google.com/maps/place/?q=place_id:ChIJFwA_A9MfxEcRzA55yR3-f1I">Route</a></div>
+      </div>
+      <figure class="sign">
+        <img src="images/gevelbord-26a.jpg" width="1030" height="830" loading="lazy" alt="Het naambord van BioMed Fysiotherapie op nummer 26A aan de Achtervang">
+        <figcaption>Achtervang 26A</figcaption>
+      </figure>
+    </div>
+    <footer><span>© BioMed Fysiotherapie · Achtervang 26a, Etten-Leur · KVK 96610972</span><span>Voorbeeldpagina door TERA</span></footer>
+  </div>
+</section>
+</main>
+
+<nav class="mobile-bar dark" aria-label="Snel contact">
+  <a class="btn btn-p" href="tel:+31612485757">Bellen</a>
+  <a class="btn btn-o" href="https://wa.me/31612485757">WhatsApp</a>
+</nav>
+
+<script>
+document.documentElement.classList.add('js');
+(function(){
+  var btns=document.querySelectorAll('.idx-btn');
+  btns.forEach(function(b){b.addEventListener('click',function(){
+    var open=b.getAttribute('aria-expanded')==='true';
+    btns.forEach(function(o){o.setAttribute('aria-expanded','false')});
+    b.setAttribute('aria-expanded',open?'false':'true');
+  })});
+  var fs=document.querySelectorAll('.fascia');
+  fs.forEach(function(s){s.querySelectorAll('path').forEach(function(p){p.style.setProperty('--len',Math.ceil(p.getTotalLength()+10))})});
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('drawn');io.unobserve(e.target)}})},{threshold:.4});
+    fs.forEach(function(s){io.observe(s)});
+  } else fs.forEach(function(s){s.classList.add('drawn')});
+})();
+</script>
+</body>
+</html>
