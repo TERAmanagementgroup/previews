@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta name="googlebot" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Easy Clean Amsterdam: schoonmaak aan huis en zakelijk</title>
+<meta name="description" content="Easy Clean, schoonmaakbedrijf in Amsterdam. Schoonmaak aan huis, grondig, verhuis, na verbouwing, zakelijk, hotel en hogedruk. Online boeken, vanaf €33 per uur.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Belanosima:wght@600;700&family=Castoro:ital@1&family=SUSE:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0F1D3C; --navy-2:#162a55; --blue:#1F5EEB; --blue-ink:#1747b8; --spark:#FEF10D;
+  --mist:#F2F6FC; --white:#fff; --ink:#0F1D3C; --ink-2:#3c4a68; --line:#d5deec; --line-d:rgba(255,255,255,.16);
+  --ease-out:cubic-bezier(0.23,1,0.32,1);
+  --display:"Belanosima",system-ui,sans-serif; --text:"SUSE",system-ui,sans-serif; --ital:"Castoro",Georgia,serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--text);color:var(--ink);background:var(--white);font-size:17px;line-height:1.6;overflow-x:hidden}
+::selection{background:var(--spark);color:var(--navy)}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--spark);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.02;letter-spacing:-.01em;text-wrap:balance}
+em.i{font-family:var(--ital);font-style:italic;font-weight:400;letter-spacing:0}
+.btn{display:inline-flex;align-items:center;gap:.6em;min-height:52px;padding:.8em 1.4em;border-radius:999px;font-weight:600;font-size:1rem;text-decoration:none;transition:background-color .2s ease,color .2s ease,transform .16s var(--ease-out)}
+.btn:active{transform:scale(.97)}
+.btn-blue{background:var(--blue);color:#fff}
+.btn-ghost{border:1.5px solid rgba(255,255,255,.45);color:#fff}
+.btn .dot{width:26px;height:26px;border-radius:50%;background:#fff;color:var(--blue);display:grid;place-items:center}
+@media (hover:hover) and (pointer:fine){.btn-blue:hover{background:var(--blue-ink)}.btn-ghost:hover{background:rgba(255,255,255,.1)}}
+.spark{display:inline-block;width:1em;height:1em;flex:none}
+
+/* header */
+.top{position:absolute;inset:0 0 auto 0;z-index:5}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.logo{font-family:var(--text);font-weight:700;font-size:1.55rem;letter-spacing:-.03em;color:#fff;text-decoration:none;display:flex;align-items:flex-start;gap:2px}
+.logo svg{width:.6em;height:.6em;margin-top:.1em;color:var(--spark)}
+.top nav{display:flex;gap:26px;align-items:center;color:#fff;font-weight:500;font-size:.95rem}
+.top nav a{text-decoration:none;opacity:.88}
+.top nav .tel{border:1.5px solid rgba(255,255,255,.4);border-radius:999px;padding:.45em 1em;opacity:1}
+
+/* hero */
+.hero{background:var(--navy);color:#fff;display:grid;grid-template-columns:1.05fr .95fr;min-height:min(100vh,920px);overflow:hidden}
+.hero-copy{padding:140px 56px 64px max(20px,calc((100vw - 1240px)/2));display:flex;flex-direction:column;justify-content:center;gap:28px;animation:rise .5s var(--ease-out) both}
+.hero h1{font-size:clamp(3rem,7.2vw,6rem)}
+.hero h1 .s{color:var(--spark)}
+.hero p.lead{font-size:1.2rem;max-width:34ch;color:#d7e0f2}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.chip{display:inline-flex;align-items:center;gap:10px;font-size:.95rem;color:#d7e0f2}
+.chip b{font-family:var(--display);font-size:1.6rem;color:#fff;font-weight:700}
+.stars{display:flex;gap:2px;color:var(--spark)}
+.stars svg{width:15px;height:15px}
+.hero-photo{position:relative;overflow:hidden;min-height:440px}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 60%;animation:settle .6s var(--ease-out) both}
+.hero-photo .tag{position:absolute;left:24px;bottom:24px;background:rgba(15,29,60,.82);backdrop-filter:blur(6px);color:#fff;border-radius:14px;padding:12px 16px;display:flex;gap:10px;align-items:center;font-size:.92rem;max-width:300px}
+.hero-photo .tag svg{width:22px;height:22px;color:var(--spark);flex:none}
+@keyframes rise{from{transform:translateY(12px)}to{transform:none}}
+@keyframes settle{from{transform:scale(1.05)}to{transform:none}}
+
+/* figures */
+.figs{background:var(--navy);color:#fff;border-top:1px solid var(--line-d)}
+.figs ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr)}
+.figs li{padding:30px 24px 30px 0;border-right:1px solid var(--line-d);display:flex;flex-direction:column;gap:2px}
+.figs li+li{padding-left:24px}
+.figs li:last-child{border-right:0}
+.figs b{font-family:var(--display);font-size:clamp(2rem,3.6vw,3rem);line-height:1;font-variant-numeric:tabular-nums}
+.figs span{color:#b8c5e0;font-size:.95rem}
+
+/* switcher */
+.sheet{background:var(--mist);padding:110px 0}
+.sheet-head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:44px}
+.sheet h2{font-size:clamp(2.6rem,5.4vw,4.6rem)}
+.sheet-head p{color:var(--ink-2);max-width:52ch}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.tab{font:600 1rem var(--text);min-height:48px;padding:.7em 1.2em;border-radius:999px;border:1.5px solid var(--navy);background:transparent;color:var(--navy);cursor:pointer;transition:background-color .2s ease,color .2s ease}
+.tab[aria-pressed="true"]{background:var(--navy);color:#fff}
+@media (hover:hover) and (pointer:fine){.tab[aria-pressed="false"]:hover{background:#fff}}
+.board{display:grid;grid-template-columns:330px 1fr;gap:0;background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 18px 50px -28px rgba(15,29,60,.35)}
+.summary{background:var(--navy);color:#fff;padding:36px 32px;display:flex;flex-direction:column;gap:18px}
+.summary h3{font-size:2.3rem}
+.summary p{color:#cbd6ec;font-size:1rem}
+.count{display:flex;gap:18px;margin-top:auto;padding-top:20px;border-top:1px solid var(--line-d)}
+.count div{display:flex;flex-direction:column}
+.count b{font-family:var(--display);font-size:2.4rem;line-height:1;font-variant-numeric:tabular-nums}
+.count span{font-size:.85rem;color:#b8c5e0}
+.summary .btn{align-self:flex-start}
+.rows{list-style:none;display:grid;grid-template-columns:1fr 1fr;padding:12px 28px 20px}
+.row{display:flex;align-items:center;gap:14px;padding:13px 4px;border-bottom:1px solid var(--line);font-size:.98rem;min-height:58px}
+.row .st{margin-left:auto;font-size:.82rem;font-weight:600;white-space:nowrap}
+.ico{width:28px;height:28px;border-radius:50%;flex:none;display:grid;place-items:center;transition:background-color .25s ease}
+.ico svg{width:16px;height:16px;transition:transform .28s var(--ease-out),opacity .2s ease}
+.row[data-s="y"] .ico{background:var(--navy);color:var(--spark)}
+.row[data-s="y"] .st{color:var(--blue-ink)}
+.row[data-s="x"] .ico{background:#e3e9f4;color:var(--ink-2)}
+.row[data-s="x"] .st{color:var(--ink-2)}
+.row[data-s="n"]{color:#5b6782}
+.row[data-s="n"] .ico{background:transparent;border:1.5px dashed #b5c0d4}
+.row[data-s="n"] .ico svg{opacity:0;transform:scale(.6)}
+.row[data-s="n"] .st{color:#5b6782;font-weight:500}
+.row.pop .ico svg{animation:pop .28s var(--ease-out) both;animation-delay:var(--d,0ms)}
+@keyframes pop{from{transform:scale(.6)}to{transform:scale(1)}}
+.note{margin-top:16px;font-size:.88rem;color:var(--ink-2)}
+
+/* before after */
+.proof{background:#fff;padding:110px 0}
+.proof-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.proof h2{font-size:clamp(2.4rem,4.6vw,4rem)}
+.proof p{color:var(--ink-2);margin-top:18px;max-width:40ch}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.pair figure{position:relative;border-radius:18px;overflow:hidden;background:var(--mist)}
+.pair img{width:100%;aspect-ratio:4/3.1;object-fit:cover}
+.pair figcaption{position:absolute;left:14px;top:14px;background:#fff;color:var(--navy);font-weight:700;border-radius:999px;padding:.3em .9em;font-size:.9rem;display:flex;gap:6px;align-items:center}
+.pair .na figcaption{background:var(--navy);color:#fff}
+.pair .na figcaption svg{color:var(--spark);width:14px;height:14px}
+.js .pair .na img{clip-path:inset(0 100% 0 0);transition:clip-path .7s var(--ease-out)}
+.js .pair.seen .na img{clip-path:inset(0 0 0 0)}
+
+/* services index */
+.index{background:var(--navy);color:#fff;padding:110px 0}
+.index h2{font-size:clamp(2.4rem,4.6vw,4rem);margin-bottom:36px}
+.svc{list-style:none;border-top:1px solid var(--line-d)}
+.svc li{display:grid;grid-template-columns:1fr 1.1fr;gap:32px;padding:26px 0;border-bottom:1px solid var(--line-d);align-items:baseline}
+.svc h3{font-size:clamp(1.9rem,3.6vw,3.1rem);display:flex;gap:14px;align-items:baseline}
+.svc h3 svg{width:.5em;height:.5em;color:var(--spark);flex:none;transform:translateY(-.1em)}
+.svc p{color:#cbd6ec;max-width:56ch}
+
+/* band + team */
+.band{position:relative;min-height:560px;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.band::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,29,60,0) 30%,rgba(15,29,60,.86) 100%)}
+.band .wrap{position:relative;z-index:1;padding:0 0 56px}
+.band p{font-family:var(--display);font-size:clamp(2rem,4.4vw,3.6rem);line-height:1.05;max-width:20ch}
+.team{background:#fff;padding:100px 0}
+.team-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px}
+.team h2{font-size:clamp(2.4rem,4.6vw,4rem)}
+.team .intro{color:var(--ink-2);margin-top:18px;max-width:44ch}
+.roster{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 32px}
+.roster li{padding:18px 0;border-bottom:1px solid var(--line)}
+.roster b{font-family:var(--display);font-size:1.45rem;display:block;line-height:1.1}
+.roster span{color:var(--ink-2);font-size:.95rem}
+
+/* customers */
+.says{background:var(--mist);padding:100px 0}
+.says h2{font-size:clamp(2.4rem,4.6vw,4rem);max-width:16ch}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:44px}
+.quotes blockquote{border-top:3px solid var(--navy);padding-top:20px;font-family:var(--display);font-size:1.7rem;line-height:1.12}
+.quotes small{display:block;font-family:var(--text);font-size:.95rem;color:var(--ink-2);margin-top:12px;line-height:1.5}
+.rating{display:flex;align-items:center;gap:14px;margin-top:44px;color:var(--ink-2)}
+.rating b{font-family:var(--display);font-size:3rem;color:var(--navy);line-height:1}
+.rating .stars{color:var(--blue)}
+
+/* contact */
+.contact{background:var(--navy);color:#fff;padding:110px 0 40px}
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px}
+.contact h2{font-size:clamp(2.8rem,6vw,5.2rem)}
+.contact .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.facts{display:grid;gap:22px}
+.facts div{border-top:1px solid var(--line-d);padding-top:14px}
+.facts h3{font-family:var(--text);font-size:.85rem;font-weight:600;color:#b8c5e0;letter-spacing:.02em;margin-bottom:6px}
+.facts a{text-decoration:underline;text-decoration-color:rgba(255,255,255,.35)}
+.hours{list-style:none;font-variant-numeric:tabular-nums}
+.hours li{display:flex;justify-content:space-between;max-width:300px}
+.foot{margin-top:80px;padding-top:24px;border-top:1px solid var(--line-d);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:.85rem;color:#9fb0d2}
+
+@media (max-width:980px){
+  .hero{grid-template-columns:1fr;min-height:0}
+  .hero-copy{padding:112px 20px 40px}
+  .hero-photo{min-height:0;aspect-ratio:4/3.4}
+  .top nav a:not(.tel){display:none}
+  .figs ul{grid-template-columns:1fr 1fr}
+  .figs li,.figs li+li{padding:22px 16px 22px 0;border-right:0;border-bottom:1px solid var(--line-d)}
+  .figs li:nth-child(odd){border-right:1px solid var(--line-d)}
+  .figs li:nth-child(even){padding-left:16px}
+  .sheet,.proof,.index,.team,.says,.contact{padding:76px 0}
+  .sheet-head,.proof-grid,.team-grid,.contact-grid{grid-template-columns:1fr;gap:28px}
+  .board{grid-template-columns:1fr}
+  .rows{grid-template-columns:1fr;padding:6px 18px 14px}
+  .svc li{grid-template-columns:1fr;gap:8px}
+  .quotes{grid-template-columns:1fr}
+  .band{min-height:440px}
+}
+@media (max-width:520px){
+  body{font-size:16px}
+  .pair{grid-template-columns:1fr}
+  .roster{grid-template-columns:1fr}
+  .summary{padding:28px 22px}
+  .row{font-size:.94rem}
+}
+@media (prefers-reduced-motion:reduce){
+  .hero-copy,.hero-photo img,.row.pop .ico svg{animation:none}
+  .js .pair .na img{transition:none;clip-path:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="sp" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c.9 6.4 4.6 10.6 12 12-7.4 1.4-11.1 5.6-12 12-.9-6.4-4.6-10.6-12-12C7.4 10.6 11.1 6.4 12 0z"/></symbol>
+  <symbol id="st" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.3 5.8 20.9l1.6-7L2 9.2l7.1-.6z"/></symbol>
+  <symbol id="ar" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Easy Clean, naar boven">easyclean<svg><use href="#sp"/></svg></a>
+    <nav aria-label="Hoofdmenu">
+      <a href="#wat-zit-erin">Wat zit erin?</a>
+      <a href="#diensten">Diensten</a>
+      <a href="#contact">Contact</a>
+      <a class="tel" href="tel:+31851091143">085 109 1143</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" aria-labelledby="h1">
+  <div class="hero-copy">
+    <h1 id="h1">Schoon, zonder <em class="i">gedoe</em><span class="s">.</span></h1>
+    <p class="lead">Schoonmaak aan huis en voor bedrijven in Amsterdam. Online geboekt, vanaf €33 per uur.</p>
+    <div class="ctas">
+      <a class="btn btn-blue" href="https://book.easyclean.nl/">Online boeken <span class="dot"><svg width="14" height="14"><use href="#ar"/></svg></span></a>
+      <a class="btn btn-ghost" href="tel:+31851091143">Bel 085 109 1143</a>
+    </div>
+    <div class="chip"><b>4,6</b><span class="stars" aria-hidden="true"><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg></span><span>601 reviews op Google</span></div>
+  </div>
+  <div class="hero-photo">
+    <img src="images/slaapkamer.jpg" alt="Opgemaakte zolderslaapkamer met twee brandende lampjes, foto van Easy Clean" width="1536" height="2048" fetchpriority="high">
+    <div class="tag"><svg><use href="#sp"/></svg><span>Klanten noemen de eindcontrole door de manager.</span></div>
+  </div>
+</section>
+
+<section class="figs" aria-label="Easy Clean in cijfers">
+  <div class="wrap">
+    <ul>
+      <li><b>4.964+</b><span>opdrachten gedaan</span></li>
+      <li><b>7+</b><span>jaar ervaring</span></li>
+      <li><b>7 dagen</b><span>per week open</span></li>
+      <li><b>€33</b><span>per uur, vanaf</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sheet" id="wat-zit-erin" aria-labelledby="h-sheet">
+  <div class="wrap">
+    <div class="sheet-head">
+      <h2 id="h-sheet">Wat zit <em class="i">erin</em>?</h2>
+      <p>Kies een schoonmaak en zie meteen welke taken erbij horen, welke tegen meerprijs kunnen en welke niet in het pakket zitten. Uit de eigen dienstentabel van Easy Clean.</p>
+    </div>
+    <div class="tabs" role="group" aria-label="Kies een schoonmaak">
+      <button class="tab" type="button" data-k="0" aria-pressed="false">Aan huis</button>
+      <button class="tab" type="button" data-k="1" aria-pressed="true">Grondig</button>
+      <button class="tab" type="button" data-k="2" aria-pressed="false">Verhuis</button>
+      <button class="tab" type="button" data-k="3" aria-pressed="false">Na verbouwing</button>
+    </div>
+    <div class="board">
+      <div class="summary" aria-live="polite">
+        <h3 id="s-title">Grondige schoonmaak</h3>
+        <p id="s-text">Verder dan standaard poetswerk. Voor achterstallig onderhoud, na een feestje of om weer fris te starten.</p>
+        <div class="count">
+          <div><b id="c-y">15</b><span>inbegrepen</span></div>
+          <div><b id="c-x">2</b><span>tegen meerprijs</span></div>
+        </div>
+        <a class="btn btn-blue" href="https://book.easyclean.nl/">Boek deze schoonmaak <span class="dot"><svg width="14" height="14"><use href="#ar"/></svg></span></a>
+      </div>
+      <ul class="rows" id="rows"></ul>
+    </div>
+    <p class="note">Schoonmaakmiddelen en benodigdheden zitten bij elk pakket inbegrepen.</p>
+  </div>
+</section>
+
+<section class="proof" aria-labelledby="h-proof">
+  <div class="wrap proof-grid">
+    <div>
+      <h2 id="h-proof">Een oven, van <em class="i">binnen</em>.</h2>
+      <p>Bij een grondige schoonmaak en een verhuisschoonmaak hoort de oven van binnen erbij. Zo zag deze eruit, voor en na Easy Clean.</p>
+    </div>
+    <div class="pair" id="pair">
+      <figure><img src="images/oven-voor.jpg" alt="Binnenkant van een oven vóór de schoonmaak, met aangekoekt vuil" width="1155" height="690" loading="lazy"><figcaption>Voor</figcaption></figure>
+      <figure class="na"><img src="images/oven-na.jpg" alt="Dezelfde oven na de schoonmaak, schoon en glanzend" width="1155" height="710" loading="lazy"><figcaption><svg><use href="#sp"/></svg>Na</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="index" id="diensten" aria-labelledby="h-svc">
+  <div class="wrap">
+    <h2 id="h-svc">Zeven soorten schoon.</h2>
+    <ul class="svc">
+      <li><h3><svg><use href="#sp"/></svg>Aan huis</h3><p>Eenmalig of terugkerend, wekelijks als het moet. Je kiest zelf het tijdstip.</p></li>
+      <li><h3><svg><use href="#sp"/></svg>Grondig</h3><p>Intensief, verder dan standaard poetswerk. Ook bij achterstallig onderhoud of na een feestje.</p></li>
+      <li><h3><svg><use href="#sp"/></svg>Verhuis</h3><p>Je oude woning netjes opleveren of je nieuwe woning fris betrekken.</p></li>
+      <li><h3><svg><use href="#sp"/></svg>Na verbouwing</h3><p>Stof en bouwresten weg, zodat huis of kantoor weer helemaal gebruiksklaar is.</p></li>
+      <li><h3><svg><use href="#sp"/></svg>Zakelijk</h3><p>Voor kantoren en winkels in elke sector, van startups in Noord tot advocatenkantoren op de Zuidas.</p></li>
+      <li><h3><svg><use href="#sp"/></svg>Hotel</h3><p>Kamers op tijd klaar en tot in detail verzorgd voor de volgende gast.</p></li>
+      <li><h3><svg><use href="#sp"/></svg>Hogedruk</h3><p>Groene aanslag of hardnekkig vuil op oprit, gevel of terras.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" aria-label="Amsterdam">
+  <img src="images/keuken.jpg" alt="Lichte keuken met houten eettafel en donkere wand, foto van Easy Clean" width="1600" height="1066" loading="lazy">
+  <div class="wrap"><p>Van een grachtenpand in het Centrum tot nieuwbouw in Zuid.</p></div>
+</section>
+
+<section class="team" aria-labelledby="h-team">
+  <div class="wrap team-grid">
+    <div>
+      <h2 id="h-team">Mensen met <em class="i">namen</em>.</h2>
+      <p class="intro">Easy Clean begon uit frustratie over slechte schoonmaakdiensten in de stad. Het team heeft samen meer dan 20 jaar ervaring, en de schoonmakers zijn verzekerd en gescreend.</p>
+    </div>
+    <ul class="roster">
+      <li><b>Alexander Asantabe</b><span>Schoonmaakmanager, 15 jaar ervaring in hotels, kantoren, woningen en renovaties</span></li>
+      <li><b>Linda Owusu</b><span>Schoonmaakmanager, 10 jaar in de schoonmaak, bekend om haar oog voor detail</span></li>
+      <li><b>Vivian Owusu</b><span>Kwaliteitsbeheerder, traint nieuwe schoonmakers</span></li>
+      <li><b>Catherine Theresa</b><span>Manager klantenondersteuning, 15 jaar ervaring</span></li>
+      <li><b>Louis Ansah</b><span>Schoonmaker, 5 jaar ervaring, dieptereiniging</span></li>
+      <li><b>Julia Pozhevets</b><span>Schoonmaakster, gezellige huizen en stralende badkamers</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="says" aria-labelledby="h-says">
+  <div class="wrap">
+    <h2 id="h-says">Wat klanten erover <em class="i">zeggen</em>.</h2>
+    <div class="quotes">
+      <blockquote>Vriendelijk en hard werkend.<small>Over de schoonmakers zelf, in de Google-reviews.</small></blockquote>
+      <blockquote>Goede prijs voor de kwaliteit.<small>Klanten vinden wat ze betalen in verhouding met wat ze krijgen.</small></blockquote>
+      <blockquote>De manager controleert het werk.<small>Na de schoonmaak loopt de manager alles nog een keer na.</small></blockquote>
+    </div>
+    <div class="rating"><b>4,6</b><span class="stars" aria-hidden="true"><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg></span><span>gemiddeld uit 601 Google-reviews</span></div>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="h-contact">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div>
+        <h2 id="h-contact">Zin in een schoon <em class="i">huis</em>?</h2>
+        <div class="ctas">
+          <a class="btn btn-blue" href="https://book.easyclean.nl/">Online boeken <span class="dot"><svg width="14" height="14"><use href="#ar"/></svg></span></a>
+          <a class="btn btn-ghost" href="tel:+31851091143">Bel 085 109 1143</a>
+          <a class="btn btn-ghost" href="mailto:info@easyclean.nl">Mail voor een offerte</a>
+        </div>
+      </div>
+      <div class="facts">
+        <div><h3>Adres</h3><a href="https://www.google.com/maps/place/?q=place_id:ChIJG7sF12V6nCcRdOTS7LbYkT8">Krammerstraat 5, 1078 KE Amsterdam</a></div>
+        <div><h3>Contact</h3><a href="tel:+31851091143">085 109 1143</a> · <a href="mailto:info@easyclean.nl">info@easyclean.nl</a></div>
+        <div><h3>Open (volgens Google Maps)</h3>
+          <ul class="hours"><li><span>Maandag t/m zaterdag</span><span>07:00–20:00</span></li><li><span>Zondag</span><span>09:00–18:00</span></li></ul>
+        </div>
+      </div>
+    </div>
+    <div class="foot"><span>Easy Clean · Amsterdam</span><span>Voorbeeldpagina, gemaakt door TERA</span></div>
+  </div>
+</section>
+</main>
+
+<script>
+document.documentElement.classList.add('js');
+(function(){
+  var T=[["Benodigdheden","yyyy"],["Opruimen & afwassen","yynn"],["Ramen van binnen","xyyy"],["Buitenruimtes","xnyx"],["Oven van binnen","xyyx"],["Kasten van binnen","xnyn"],["Vlekken verwijderen","nyyn"],["Keuken & badkamer ontkalken","nyyy"],["Spiegels en armaturen","xyyy"],["Koelkast en vriesvak van binnen","xnyx"],["Afval buiten zetten","yyyy"],["Schakelaars & handgrepen afstoffen","yyyy"],["Andere apparaten van binnen","nnyy"],["Moeilijk bereikbare plekken","nyyy"],["Onder meubels","nyyn"],["Filter van de afzuigkap","nyyy"],["Tapijt & bekleding","xxxx"],["Reinigingsrapport met foto's en checklist","nyyn"],["Hogedrukreiniging","xxxx"]];
+  var S=[["Schoonmaak aan huis","Eenmalig of terugkerend, op een tijdstip dat jou uitkomt. Voor het huis op orde."],["Grondige schoonmaak","Verder dan standaard poetswerk. Voor achterstallig onderhoud, na een feestje of om weer fris te starten."],["Verhuisschoonmaak","De oude woning netjes opleveren of de nieuwe fris betrekken. Het meest complete pakket."],["Schoonmaak na verbouwing","Stof en bouwresten weg, zodat het huis of kantoor weer gebruiksklaar is."]];
+  var L={y:"inbegrepen",x:"meerprijs",n:"niet in pakket"};
+  var ul=document.getElementById('rows'),tabs=[].slice.call(document.querySelectorAll('.tab')),k=1,lis=[];
+  T.forEach(function(r){var li=document.createElement('li');li.className='row';li.innerHTML='<span class="ico" aria-hidden="true"><svg><use href="#sp"/></svg></span><span>'+r[0].replace(/&/g,'&amp;')+'</span><span class="st"></span>';ul.appendChild(li);lis.push(li)});
+  function show(n,anim){
+    var y=0,x=0,d=0,rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+    T.forEach(function(r,i){var s=r[1][n],li=lis[i],old=li.dataset.s;li.dataset.s=s;li.querySelector('.st').textContent=L[s];
+      if(s==='y')y++;if(s==='x')x++;
+      li.classList.remove('pop');
+      if(anim&&!rm&&s==='y'&&old!=='y'){void li.offsetWidth;li.style.setProperty('--d',(d++*25)+'ms');li.classList.add('pop')}});
+    document.getElementById('c-y').textContent=y;document.getElementById('c-x').textContent=x;
+    document.getElementById('s-title').textContent=S[n][0];document.getElementById('s-text').textContent=S[n][1];
+    tabs.forEach(function(t,i){t.setAttribute('aria-pressed',i===n?'true':'false')});
+  }
+  tabs.forEach(function(t,i){t.addEventListener('click',function(){if(i!==k){k=i;show(i,true)}})});
+  show(1,false);
+  var pair=document.getElementById('pair');
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){pair.classList.add('seen');io.disconnect()}},{threshold:.35});io.observe(pair)}else pair.classList.add('seen');
+})();
+</script>
+</body>
+</html>
