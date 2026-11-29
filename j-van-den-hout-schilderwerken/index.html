@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta name="googlebot" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>J. van den Hout Schilderwerken: schilder in Waalwijk en Nieuwkuijk</title>
+<meta name="description" content="J. van den Hout Schilderwerken: binnen- en buitenschilderwerk voor particulieren en bedrijven in Waalwijk, Nieuwkuijk, Vlijmen, Drunen en omgeving. Bel Jordy: 06 2902 4571.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Khand:wght@500;600;700&family=Martel+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0A2433; --navy-2:#12344a; --chalk:#F3F1EC; --white:#fff; --red:#D5081C; --red-ink:#a80614; --red-l:#ff5a64;
+  --ink:#0A2433; --ink-2:#425866; --line:#d9d6ce; --line-d:rgba(255,255,255,.16);
+  --ease-out:cubic-bezier(0.23,1,0.32,1); --ease-io:cubic-bezier(0.77,0,0.175,1);
+  --display:"Khand",Impact,sans-serif; --text:"Martel Sans",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--text);font-size:17px;line-height:1.6;color:var(--ink);background:var(--chalk);overflow-x:hidden}
+::selection{background:var(--red);color:#fff}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--red-l);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:.92;letter-spacing:-.005em;text-transform:uppercase;text-wrap:balance}
+h1 em,h2 em{font-style:normal;color:var(--red-l)}
+.btn{display:inline-flex;align-items:center;gap:.6em;min-height:52px;padding:.75em 1.4em;border-radius:6px;font-weight:700;text-decoration:none;font-size:1rem;transition:background-color .2s ease,transform .16s var(--ease-out)}
+.btn:active{transform:scale(.97)}
+.btn-red{background:var(--red);color:#fff}
+.btn-out{border:1.5px solid currentColor}
+@media (hover:hover) and (pointer:fine){.btn-red:hover{background:var(--red-ink)}.btn-out:hover{background:rgba(255,255,255,.08)}}
+.btn svg{width:18px;height:18px}
+
+/* header */
+.top{position:absolute;inset:0 0 auto;z-index:6;color:#fff}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:82px}
+.brand{text-decoration:none;display:flex;flex-direction:column;line-height:1}
+.brand b{font-family:var(--display);font-size:1.7rem;font-weight:700;display:flex;align-items:flex-end;gap:2px}
+.brand b svg{width:12px;height:26px;color:var(--red)}
+.brand small{font-family:var(--display);font-weight:600;letter-spacing:.14em;font-size:.78rem;color:#c9d6de;margin-top:2px}
+.top nav{display:flex;gap:24px;align-items:center;font-weight:600;font-size:.95rem}
+.top nav a{text-decoration:none;opacity:.9}
+.top nav .call{opacity:1;background:var(--red);padding:.5em 1em;border-radius:6px}
+
+/* hero */
+.hero{background:var(--navy);color:#fff;display:grid;grid-template-columns:.95fr 1.05fr;min-height:min(100vh,900px);overflow:hidden}
+.hero-copy{padding:140px 52px 64px max(20px,calc((100vw - 1240px)/2));display:flex;flex-direction:column;justify-content:center;gap:26px;animation:rise .5s var(--ease-out) both}
+.hero h1{font-size:clamp(3.6rem,8vw,6rem)}
+.hero .lead{color:#cbd8e0;font-size:1.15rem;max-width:36ch}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.score{display:flex;align-items:center;gap:12px;color:#cbd8e0;font-size:.95rem}
+.score b{font-family:var(--display);font-size:2.6rem;color:#fff;line-height:1}
+.hint{font-size:.88rem;color:#9fb5c2;display:flex;align-items:center;gap:8px}
+.hint svg{width:18px;height:18px;color:var(--red-l)}
+@keyframes rise{from{transform:translateY(12px)}to{transform:none}}
+
+.ba{position:relative;overflow:hidden;background:#20323d;--p:50%;touch-action:pan-y;user-select:none;min-height:420px}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%;pointer-events:none}
+.ba .na{clip-path:inset(0 0 0 var(--p))}
+.ba::before{content:"";position:absolute;inset:0 0 auto;height:130px;background:linear-gradient(180deg,rgba(10,36,51,.75),rgba(10,36,51,0));z-index:1;pointer-events:none}
+.ba .line,.ba .handle,.ba .lab{z-index:2}
+.ba .line{position:absolute;top:0;bottom:0;left:var(--p);width:3px;margin-left:-1.5px;background:#fff;box-shadow:0 0 18px rgba(0,0,0,.4);pointer-events:none}
+.ba .handle{position:absolute;top:50%;left:var(--p);width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;box-shadow:0 10px 26px -8px rgba(0,0,0,.55);pointer-events:none;transition:transform .16s var(--ease-out)}
+.ba .handle svg{width:30px;height:30px}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.ba input:focus-visible ~ .handle{outline:3px solid #fff;outline-offset:4px}
+.ba.drag .handle{transform:scale(1.08)}
+.ba .lab{position:absolute;bottom:22px;font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:1.3rem;letter-spacing:.06em;background:rgba(10,36,51,.82);padding:.2em .7em .1em;border-radius:4px;pointer-events:none}
+.ba .lab.v{left:20px}.ba .lab.n{right:20px;background:var(--red)}
+.ba.sweep{animation:sweep .9s var(--ease-io) .5s both}
+@keyframes sweep{0%{--p:50%}45%{--p:36%}100%{--p:50%}}
+@property --p{syntax:"<percentage>";inherits:true;initial-value:50%}
+
+/* tagline */
+.tag{background:var(--chalk);padding:96px 0}
+.tag ul{list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:6px 28px}
+.tag li{font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:clamp(2.6rem,6.4vw,5.6rem);line-height:.95;color:var(--navy);display:flex;align-items:center;gap:28px}
+.tag li+li::before{content:"";display:block;width:clamp(12px,1.4vw,18px);height:.8em;background:var(--red);transform:skewX(-18deg) scaleY(1);transform-origin:bottom}
+.js .tag li+li::before{transform:skewX(-18deg) scaleY(0);transition:transform .35s var(--ease-out);transition-delay:calc(var(--i)*100ms)}
+.js .tag.on li+li::before{transform:skewX(-18deg) scaleY(1)}
+.tag p{margin-top:30px;color:var(--ink-2);max-width:60ch;font-size:1.08rem}
+
+/* services */
+.svc{background:#fff;padding:100px 0}
+.svc h2{font-size:clamp(2.8rem,5.6vw,4.6rem);margin-bottom:46px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.col{display:flex;flex-direction:column}
+.col figure{border-radius:10px;overflow:hidden}
+.col img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.col h3{font-size:2.6rem;margin:22px 0 10px}
+.col ul{list-style:none;border-top:2px solid var(--navy)}
+.col li{display:flex;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid var(--line);font-weight:600}
+.col li span{font-weight:400;color:var(--ink-2);text-align:right}
+.nieuw{margin-top:36px;background:var(--navy);color:#fff;border-radius:10px;padding:28px 32px;display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.nieuw h3{font-size:2.2rem}
+.nieuw p{color:#cbd8e0;max-width:52ch}
+
+/* steps */
+.steps{background:var(--chalk);padding:100px 0}
+.steps h2{font-size:clamp(2.8rem,5.6vw,4.6rem)}
+.steps ol{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:44px;border-top:2px solid var(--navy)}
+.steps li{padding:26px 28px 6px 0}
+.steps li+li{padding-left:28px;border-left:1px solid var(--line)}
+.steps .n{font-family:var(--display);font-weight:700;font-size:3.4rem;line-height:1;color:var(--red)}
+.steps h3{font-size:1.9rem;margin:8px 0 8px}
+.steps p{color:var(--ink-2)}
+
+/* reviews */
+.rev{background:var(--navy);color:#fff;padding:100px 0}
+.rev-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:56px;align-items:start}
+.big5{font-family:var(--display);font-weight:700;font-size:clamp(7rem,14vw,11rem);line-height:.8}
+.big5 small{display:block;font-family:var(--text);font-weight:400;font-size:1rem;color:#cbd8e0;margin-top:14px;line-height:1.5}
+.rev ul{list-style:none}
+.rev li{font-family:var(--display);font-weight:600;font-size:clamp(2rem,3.8vw,3.2rem);line-height:1;text-transform:uppercase;padding:18px 0;border-bottom:1px solid var(--line-d);display:flex;gap:18px;align-items:baseline}
+.rev li::before{content:"/";color:var(--red-l)}
+.rev .src{margin-top:18px;color:#9fb5c2;font-size:.9rem}
+
+/* area */
+.area{background:#fff;padding:100px 0}
+.area-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.area h2{font-size:clamp(2.8rem,5.6vw,4.6rem)}
+.area p{color:var(--ink-2);margin-top:18px;max-width:44ch}
+.map{width:100%;height:auto}
+.map text{font-family:var(--display);font-weight:700;text-transform:uppercase}
+
+/* contact */
+.contact{background:var(--navy);color:#fff;padding:100px 0 36px}
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:end}
+.contact h2{font-size:clamp(3.2rem,7vw,6rem)}
+.contact .phone{font-family:var(--display);font-weight:700;font-size:clamp(2.4rem,5vw,4rem);text-decoration:none;display:block;margin:18px 0 22px;font-variant-numeric:tabular-nums}
+.facts{display:grid;gap:18px}
+.facts div{border-top:1px solid var(--line-d);padding-top:12px}
+.facts dt{font-size:.85rem;color:#9fb5c2;font-weight:600}
+.facts a{text-decoration:underline;text-decoration-color:rgba(255,255,255,.35)}
+.foot{margin-top:70px;padding-top:20px;border-top:1px solid var(--line-d);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:.85rem;color:#9fb5c2}
+
+@media (max-width:980px){
+  .hero{grid-template-columns:1fr;min-height:0}
+  .hero-copy{padding:112px 20px 40px}
+  .ba{min-height:0;aspect-ratio:1/1}
+  .top nav a:not(.call){display:none}
+  .tag,.svc,.steps,.rev,.area,.contact{padding:72px 0}
+  .pair,.rev-grid,.area-grid,.contact-grid{grid-template-columns:1fr;gap:36px}
+  .steps ol{grid-template-columns:1fr}
+  .steps li,.steps li+li{padding:22px 0 18px;border-left:0;border-bottom:1px solid var(--line)}
+  .tag li{gap:18px}
+}
+@media (max-width:520px){body{font-size:16px}.nieuw{padding:24px 20px}.col li{flex-direction:column;gap:0}.col li span{text-align:left}}
+@media (prefers-reduced-motion:reduce){
+  .hero-copy,.ba.sweep{animation:none}
+  .js .tag li+li::before{transition:none;transform:skewX(-18deg)}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="brush" viewBox="0 0 12 28"><path fill="currentColor" d="M3 0h6l-1 16H4zM2 18h8v3c0 3-2 5-4 7-2-2-4-4-4-7z"/></symbol>
+  <symbol id="lr" viewBox="0 0 32 32"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M12 9l-7 7 7 7M20 9l7 7-7 7"/></symbol>
+  <symbol id="ph" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="J. van den Hout Schilderwerken"><b>J van den Hout<svg><use href="#brush"/></svg></b><small>SCHILDERWERKEN</small></a>
+    <nav aria-label="Hoofdmenu">
+      <a href="#diensten">Schilderwerk</a>
+      <a href="#werkgebied">Werkgebied</a>
+      <a href="#contact">Contact</a>
+      <a class="call" href="tel:+31629024571">Bel Jordy</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" aria-labelledby="h1">
+  <div class="hero-copy">
+    <h1 id="h1">Zelfde huis. Andere <em>gevel</em>.</h1>
+    <p class="lead">Binnen- en buitenschilderwerk voor particulieren en bedrijven in Waalwijk, Nieuwkuijk en omgeving.</p>
+    <div class="ctas">
+      <a class="btn btn-red" href="tel:+31629024571"><svg><use href="#ph"/></svg>Bel Jordy: 06 2902 4571</a>
+      <a class="btn btn-out" href="mailto:info@jvandenhoutschilderwerken.nl?subject=Offerte%20schilderwerk">Offerte per mail</a>
+    </div>
+    <div class="score"><b>5,0</b><span>uit 27 Google-reviews</span></div>
+    <p class="hint"><svg><use href="#lr"/></svg>Sleep over de foto: voor en na, door J. van den Hout.</p>
+  </div>
+  <div class="ba sweep" id="ba">
+    <img src="images/gevel-voor.jpg" alt="Gevel van een rijtjeswoning met lichte, verweerde gevelbekleding, vóór het schilderwerk" width="960" height="960" fetchpriority="high">
+    <img class="na" src="images/gevel-na.jpg" alt="Dezelfde gevel na het schilderwerk, met donkerblauwe gevelbekleding" width="960" height="960" fetchpriority="high">
+    <span class="lab v">Voor</span><span class="lab n">Na</span>
+    <span class="line"></span>
+    <input type="range" min="0" max="100" value="50" step="1" aria-label="Vergelijk voor en na: schuif naar links voor meer na, naar rechts voor meer voor">
+    <span class="handle" aria-hidden="true"><svg><use href="#lr"/></svg></span>
+  </div>
+</section>
+
+<section class="tag" id="tag" aria-label="Waar J. van den Hout voor staat">
+  <div class="wrap">
+    <ul>
+      <li style="--i:0">Vakmanschap gegarandeerd</li>
+      <li style="--i:1">Persoonlijk advies</li>
+      <li style="--i:2">Langdurig resultaat</li>
+    </ul>
+    <p>Met moderne technieken en oog voor detail wordt elk oppervlak strak afgewerkt, zodat het jarenlang mooi blijft. Duidelijke afspraken en een resultaat waar u trots op kunt zijn.</p>
+  </div>
+</section>
+
+<section class="svc" id="diensten" aria-labelledby="h-svc">
+  <div class="wrap">
+    <h2 id="h-svc">Wat we <em style="color:var(--red)">schilderen</em></h2>
+    <div class="pair">
+      <div class="col">
+        <figure><img src="images/hal.jpg" alt="Hal met strak beige geschilderde muren, witte deuren en een grijze trap" width="1440" height="1080" loading="lazy"></figure>
+        <h3>Binnen</h3>
+        <ul>
+          <li>Muren <span>strak en egaal</span></li>
+          <li>Plafonds <span>schilderen of latex spuiten</span></li>
+          <li>Trappen <span>treden en stootborden</span></li>
+          <li>Deuren <span>binnen en buiten</span></li>
+        </ul>
+      </div>
+      <div class="col">
+        <figure><img src="images/kozijn.jpg" alt="Schilder in wit werktenue met het logo op de rug schildert een raamkozijn aan een bakstenen woning" width="1440" height="900" loading="lazy"></figure>
+        <h3>Buiten</h3>
+        <ul>
+          <li>Kozijnen <span>ramen en deuren</span></li>
+          <li>Houtrot <span>repareren en schilderen</span></li>
+          <li>Gevels <span>zoals hierboven</span></li>
+          <li>Vastgoedonderhoud <span>voor woning en bedrijfspand</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="nieuw">
+      <h3>Nieuwbouw</h3>
+      <p>Volledige afwerking van nieuwbouwwoningen, binnen en buiten.</p>
+      <a class="btn btn-red" href="tel:+31629024571">Bespreek uw nieuwbouw</a>
+    </div>
+  </div>
+</section>
+
+<section class="steps" aria-labelledby="h-steps">
+  <div class="wrap">
+    <h2 id="h-steps">Zo gaat het</h2>
+    <ol>
+      <li><span class="n">1</span><h3>Advies aan huis</h3><p>Jordy komt vrijblijvend bij u langs voor een persoonlijk adviesgesprek.</p></li>
+      <li><span class="n">2</span><h3>Duidelijke prijs</h3><p>U krijgt een heldere prijsindicatie, zodat u precies weet wat er nodig is.</p></li>
+      <li><span class="n">3</span><h3>Strak geschilderd</h3><p>Netjes en strak schilderwerk, binnen of buiten, zoals afgesproken.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="rev" aria-labelledby="h-rev">
+  <div class="wrap rev-grid">
+    <div class="big5" id="h-rev">5,0<small>uit 27 Google-reviews</small></div>
+    <div>
+      <ul>
+        <li>Goede communicatie</li>
+        <li>Afspraak is afspraak</li>
+        <li>Flexibel bij spoedklussen</li>
+        <li>Fijne gasten over de vloer</li>
+      </ul>
+      <p class="src">Samengevat uit wat klanten op Google schrijven.</p>
+    </div>
+  </div>
+</section>
+
+<section class="area" id="werkgebied" aria-labelledby="h-area">
+  <div class="wrap area-grid">
+    <div>
+      <h2 id="h-area">Langs de <em style="color:var(--red)">Maas</em></h2>
+      <p>Actief in Waalwijk en Nieuwkuijk, en regelmatig te vinden in de dorpen eromheen, zoals Vlijmen en Drunen. Twijfelt u of uw adres erbij hoort? Bel even.</p>
+    </div>
+    <svg class="map" viewBox="0 0 640 380" role="img" aria-label="Schematische kaart van het werkgebied: Waalwijk, Drunen, Nieuwkuijk en Vlijmen">
+      <path d="M0 70 C120 40 200 110 320 80 S520 40 640 70" fill="none" stroke="#9fc3d6" stroke-width="16" stroke-linecap="round" opacity=".55"/>
+      <text x="560" y="48" fill="#6b8ea2" font-size="18" letter-spacing="2">MAAS</text>
+      <path d="M90 230 L300 240 L470 210 L540 190" fill="none" stroke="#0A2433" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round"/>
+      <g><circle cx="90" cy="230" r="16" fill="#D5081C"/><text x="90" y="285" text-anchor="middle" fill="#0A2433" font-size="32">Waalwijk</text></g>
+      <g><circle cx="300" cy="240" r="9" fill="#0A2433"/><text x="300" y="290" text-anchor="middle" fill="#0A2433" font-size="28">Drunen</text></g>
+      <g><circle cx="470" cy="210" r="16" fill="#D5081C"/><text x="470" y="170" text-anchor="middle" fill="#0A2433" font-size="32">Nieuwkuijk</text></g>
+      <g><circle cx="540" cy="190" r="9" fill="#0A2433"/><text x="560" y="250" text-anchor="middle" fill="#0A2433" font-size="28">Vlijmen</text></g>
+      <text x="20" y="360" fill="#6b7e89" font-size="16" letter-spacing="1.5">SCHEMATISCH · EN OMGEVING</text>
+    </svg>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="h-contact">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div>
+        <h2 id="h-contact">Uw huis <em>ook</em>?</h2>
+        <a class="phone" href="tel:+31629024571">06 2902 4571</a>
+        <div class="ctas">
+          <a class="btn btn-red" href="tel:+31629024571"><svg><use href="#ph"/></svg>Bel Jordy</a>
+          <a class="btn btn-out" href="mailto:info@jvandenhoutschilderwerken.nl?subject=Offerte%20schilderwerk">Vraag een offerte aan</a>
+        </div>
+      </div>
+      <dl class="facts">
+        <div><dt>E-mail</dt><dd><a href="mailto:info@jvandenhoutschilderwerken.nl">info@jvandenhoutschilderwerken.nl</a></dd></div>
+        <div><dt>Adres</dt><dd><a href="https://www.google.com/maps/place/?q=place_id:ChIJvXDrP--RxkcRm7p7jYXIYao">Professor Zeemanweg 6-26, 5144 NN Waalwijk</a></dd></div>
+        <div><dt>Voor wie</dt><dd>Particulieren en bedrijven</dd></div>
+      </dl>
+    </div>
+    <div class="foot"><span>J. van den Hout Schilderwerken &amp; Vastgoedonderhoud</span><span>Voorbeeldpagina, gemaakt door TERA</span></div>
+  </div>
+</section>
+</main>
+
+<script>
+document.documentElement.classList.add('js');
+(function(){
+  var ba=document.getElementById('ba'),r=ba.querySelector('input');
+  function set(v){ba.style.setProperty('--p',v+'%')}
+  function stop(){ba.classList.remove('sweep')}
+  r.addEventListener('input',function(){stop();set(r.value)});
+  r.addEventListener('pointerdown',function(){stop();ba.classList.add('drag')});
+  ['pointerup','pointercancel','blur'].forEach(function(e){r.addEventListener(e,function(){ba.classList.remove('drag')})});
+  ba.addEventListener('animationend',stop);
+  var tag=document.getElementById('tag');
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){tag.classList.add('on');io.disconnect()}},{threshold:.4});io.observe(tag)}else tag.classList.add('on');
+})();
+</script>
+</body>
+</html>
