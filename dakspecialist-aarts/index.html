@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta name="googlebot" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dakspecialist Aarts — dakdekker in Nijmegen, 24/7 bereikbaar</title>
+<meta name="description" content="Dakdekker in Nijmegen en omliggende dorpen: platte en hellende daken, daklekkage, dakisolatie en renovatie. Geen voorrijkosten, gratis dakinspectie, 24/7 bereikbaar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700&family=Mohave:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--asph:#141414;--asph-2:#1E1E1E;--maroon:#7E0202;--maroon-d:#5E0101;--tile:#C2452D;--yel:#FFC72C;--yel-d:#F0B400;--conc:#EEECE8;--conc-2:#E2DFD9;--ink:#161616;--ink-2:#4B4843;--d:"Mohave",Impact,sans-serif;--t:"Heebo",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--conc);color:var(--ink);font-family:var(--t);font-size:1.0625rem;line-height:1.6;overflow-x:hidden}
+::selection{background:var(--yel);color:var(--asph)}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+.wrap{width:min(1240px,100% - 2.5rem);margin-inline:auto}
+h1,h2,h3,.d{font-family:var(--d);text-transform:uppercase;line-height:.92;letter-spacing:-.005em}
+.btn{display:inline-flex;align-items:center;gap:.6rem;font-weight:700;font-size:1rem;text-decoration:none;border-radius:999px;padding:.9rem 1.4rem;transition:background .2s,transform .2s var(--ease)}
+.btn:active{transform:translateY(1px)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-y{background:var(--yel);color:var(--asph)}
+.btn-y:hover{background:var(--yel-d)}
+.btn-o{border:1.5px solid currentColor}
+.btn-o:hover{background:rgba(255,255,255,.1)}
+
+/* top */
+.top{position:absolute;inset:0 0 auto;z-index:5;color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:1.2rem}
+.logo{display:flex;align-items:flex-end;gap:.6rem;text-decoration:none}
+.logo svg{width:58px;height:36px}
+.logo b{font-family:var(--d);font-size:1.7rem;line-height:.8;letter-spacing:.02em}
+.logo small{display:block;font-size:.62rem;letter-spacing:.22em;font-weight:700;margin-bottom:.25rem}
+.top nav{display:flex;gap:1.6rem;font-weight:500;font-size:.95rem}
+.top nav a{text-decoration:none}
+.top nav a:hover{text-decoration:underline;text-decoration-color:var(--yel)}
+.top .btn{padding:.6rem 1rem;font-size:.95rem}
+
+/* hero */
+.hero{position:relative;min-height:100svh;color:#fff;overflow:hidden;display:flex;align-items:flex-end;background:var(--asph)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%;animation:settle .6s var(--ease) both}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,.55) 0%,rgba(10,10,10,.1) 30%,rgba(10,10,10,.35) 55%,rgba(10,10,10,.92) 100%)}
+.hero .wrap{position:relative;z-index:2;padding-bottom:2.6rem;padding-top:8rem}
+.hero h1{font-size:clamp(4.4rem,14.5vw,13rem);font-weight:700}
+.hero h1 span{display:block;animation:rise .5s var(--ease) both}
+.hero h1 span:nth-child(2){animation-delay:.07s;color:var(--yel)}
+.hero-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2rem;align-items:end;margin-top:1.6rem}
+.hero p.lead{font-size:clamp(1.15rem,1.7vw,1.4rem);max-width:34ch;font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.chip{font-size:.88rem;font-weight:700;background:rgba(20,20,20,.7);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:.35rem .85rem;display:inline-flex;gap:.45rem;align-items:center}
+.chip svg{width:14px;height:14px;color:var(--yel)}
+.cta{display:flex;flex-wrap:wrap;gap:.7rem}
+.rating{display:flex;gap:.8rem;align-items:center;margin-top:1rem;font-size:.92rem;color:#ddd;justify-content:flex-end}
+.rating b{font-family:var(--d);font-size:2rem;color:#fff}
+@keyframes rise{from{transform:translateY(12px)}to{transform:none}}
+@keyframes settle{from{transform:scale(1.06)}to{transform:none}}
+
+section{padding-block:clamp(4rem,9vw,7rem)}
+.h2{font-size:clamp(2.8rem,6.4vw,5.6rem);font-weight:700;max-width:14ch}
+.h2 em{font-style:normal;color:var(--maroon)}
+.sub{max-width:56ch;color:var(--ink-2);margin-top:1rem;font-size:1.1rem}
+
+/* switch */
+.sw-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:1.5rem}
+.switch{display:inline-flex;background:var(--asph);border-radius:999px;padding:.35rem;gap:.3rem}
+.switch button{all:unset;cursor:pointer;font-family:var(--d);font-size:1.6rem;text-transform:uppercase;color:#E8E6E1;padding:.45rem 1.4rem .3rem;border-radius:999px;transition:background .25s,color .25s}
+.switch button[aria-pressed="true"]{background:var(--yel);color:var(--asph)}
+.switch button:hover:not([aria-pressed="true"]){background:#2B2B2B}
+.switch button:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+.sw-body{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:3rem;margin-top:2.6rem;align-items:stretch}
+.sw-photo{position:relative;border-radius:18px;overflow:hidden;min-height:440px;background:var(--asph)}
+.sw-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .3s}
+.sw-photo img[hidden]{display:block;opacity:0}
+.sw-photo .tag{position:absolute;left:1rem;bottom:1rem;font-weight:700;font-size:.85rem;background:rgba(20,20,20,.82);color:#fff;border-radius:999px;padding:.35rem .85rem}
+.svc{list-style:none;border-top:2px solid var(--ink)}
+.svc li{display:grid;grid-template-columns:2.4rem 1fr;gap:.8rem;padding:1.1rem 0;border-bottom:1px solid #CFCAC2}
+.svc .n{font-family:var(--d);font-size:1.5rem;color:var(--maroon);line-height:1.1}
+.svc h3{font-size:1.9rem;font-weight:600;line-height:1}
+.svc p{color:var(--ink-2);margin-top:.35rem;font-size:1rem}
+.panel[hidden]{display:none}
+.panel:not([hidden]) li{animation:shift .3s var(--ease) both}
+@keyframes shift{from{transform:translateX(8px)}to{transform:none}}
+
+/* spoed */
+.spoed{background:var(--maroon);color:#fff;position:relative;overflow:hidden}
+.spoed .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:3rem;align-items:center}
+.big247{font-family:var(--d);font-weight:700;font-size:clamp(8rem,24vw,21rem);line-height:.78;color:var(--yel);letter-spacing:-.02em}
+.spoed h2{font-size:clamp(2.4rem,4.6vw,4rem);font-weight:700}
+.spoed p{max-width:48ch;margin:1rem 0 1.6rem;color:#F4DEDE;font-size:1.1rem}
+.spoed .tel{font-family:var(--d);font-size:clamp(2.4rem,5vw,3.6rem);text-decoration:none;display:inline-block;border-bottom:3px solid var(--yel);line-height:1}
+.drops{position:absolute;inset:0;pointer-events:none;opacity:.18}
+
+/* ladder */
+.steps-wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4rem;align-items:start}
+.ladder{position:relative;margin-top:2.4rem;padding-left:5.2rem}
+.ladder::before,.ladder::after{content:"";position:absolute;top:-1.5rem;bottom:-1.5rem;width:7px;border-radius:4px;background:linear-gradient(90deg,#9A9A98,#D8D7D3 45%,#8C8B88)}
+.ladder::before{left:0}
+.ladder::after{left:3.4rem}
+.rung{position:relative;padding:1.2rem 0 1.6rem}
+.rung::before{content:"";position:absolute;left:-5.2rem;top:1.65rem;width:3.85rem;height:7px;border-radius:4px;background:#BDBCB8;transition:background .35s}
+.rung.lit::before{background:var(--yel)}
+.rung .d{font-size:1.1rem;color:var(--maroon);font-weight:600}
+.rung h3{font-size:2.2rem;font-weight:700;margin:.2rem 0 .35rem}
+.rung p{color:var(--ink-2)}
+.lift{border-radius:18px;overflow:hidden;position:sticky;top:2rem}
+.lift img{width:100%;aspect-ratio:4/3.2;object-fit:cover}
+.lift figcaption{background:var(--asph);color:#ddd;font-size:.9rem;padding:.8rem 1rem}
+
+/* repair */
+.repair{background:var(--asph);color:#EDEBE6}
+.repair .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:4rem;align-items:center}
+.repair .h2 em{color:var(--yel)}
+.repair p{color:#CFCBC4;font-size:1.1rem}
+.repair p+p{margin-top:1rem}
+.layers{width:100%;max-width:520px}
+
+/* reviews */
+.rev-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:1.2rem;margin-top:2.6rem}
+.rev{background:#fff;border-radius:18px;padding:1.6rem;box-shadow:0 10px 30px -18px rgba(0,0,0,.3)}
+.rev:nth-child(1){grid-column:span 7}
+.rev:nth-child(2){grid-column:span 5;background:var(--asph);color:#fff}
+.rev:nth-child(3){grid-column:span 5}
+.rev:nth-child(4){grid-column:span 7;background:var(--yel)}
+.rev p{font-family:var(--d);text-transform:uppercase;font-size:clamp(1.6rem,2.6vw,2.3rem);line-height:1}
+.rev span{display:block;margin-top:.9rem;font-size:.9rem;opacity:.75}
+.note{margin-top:1rem;font-size:.9rem;color:var(--ink-2)}
+
+/* area + contact */
+.contact{background:var(--asph);color:#EDEBE6;padding-bottom:2.5rem}
+.c-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4rem;align-items:center}
+.contact .h2 em{color:var(--yel)}
+.c-list{margin-top:2rem;display:grid;gap:.9rem}
+.c-list div{display:grid;grid-template-columns:8rem 1fr;gap:1rem;border-bottom:1px solid #333;padding-bottom:.85rem}
+.c-list dt{color:var(--yel);font-weight:700;font-size:.9rem}
+.c-list a{color:#fff}
+.map{background:#1C1C1C;border-radius:18px;padding:1rem}
+.map svg{width:100%;height:auto}
+footer{margin-top:4rem;border-top:1px solid #333;padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.6rem 2rem;justify-content:space-between;font-size:.85rem;color:#A9A59E}
+.mbar{display:none}
+
+@media (max-width:960px){
+  .top nav{display:none}
+  .hero-row,.sw-body,.steps-wrap,.repair .wrap,.c-grid,.spoed .wrap{grid-template-columns:1fr}
+  .rating{justify-content:flex-start}
+  .lift{position:relative;top:0}
+  .rev-grid>.rev{grid-column:1/-1!important}
+  .sw-photo{min-height:300px}
+}
+@media (max-width:600px){
+  .top .btn{display:none}
+  .hero h1{font-size:23vw}
+  .hero::after{background:linear-gradient(180deg,rgba(10,10,10,.6) 0%,rgba(10,10,10,.35) 30%,rgba(10,10,10,.75) 55%,rgba(10,10,10,.95) 100%)}
+  .ladder{padding-left:4rem}
+  .ladder::after{left:2.6rem}
+  .rung::before{left:-4rem;width:3rem}
+  .switch button{font-size:1.3rem;padding:.45rem 1rem .3rem}
+  .c-list div{grid-template-columns:1fr;gap:.15rem}
+  .mbar{display:flex;position:fixed;left:.75rem;right:.75rem;bottom:.75rem;z-index:20;gap:.5rem;background:rgba(20,20,20,.95);border-radius:999px;padding:.4rem;color:#fff;border:1px solid #333}
+  .mbar a{flex:1;justify-content:center;padding:.7rem .4rem}
+  .contact{padding-bottom:6rem}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Dakspecialist Aarts, naar boven">
+      <svg viewBox="0 0 58 36" aria-hidden="true"><path d="M2 34 22 6l12 16 6-8 16 20" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/><path d="M24 9l9 12 5-7-6-8z" fill="#C2452D"/></svg>
+      <span><small>DAKSPECIALIST</small><b>AARTS</b></span>
+    </a>
+    <nav aria-label="Menu"><a href="#daken">Diensten</a><a href="#spoed">Lekkage</a><a href="#werkwijze">Werkwijze</a><a href="#contact">Contact</a></nav>
+    <a class="btn btn-y" href="tel:+31615270462">06 1527 0462</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" aria-labelledby="h1" style="padding:0">
+  <img src="images/branden.jpg" width="1920" height="1280" alt="Een dakdekker van Dakspecialist Aarts brandt bitumen dakbedekking op een plat dak">
+  <div class="wrap">
+    <h1 id="h1"><span>Dakwerk</span><span>Nijmegen</span></h1>
+    <div class="hero-row">
+      <div>
+        <p class="lead">Platte en hellende daken, lekkages, isolatie en renovatie. In alle wijken van Nijmegen en de dorpen eromheen.</p>
+        <div class="chips">
+          <span class="chip"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>Geen voorrijkosten</span>
+          <span class="chip"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>10+ jaar ervaring</span>
+          <span class="chip"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>24/7 bereikbaar voor spoed</span>
+        </div>
+      </div>
+      <div>
+        <div class="cta">
+          <a class="btn btn-y" href="tel:+31615270462"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Bel 06 1527 0462</a>
+          <a class="btn btn-o" href="mailto:info@dakspecialistaarts.nl?subject=Offerte%20aanvraag">Offerte per mail</a>
+        </div>
+        <p class="rating"><b>5,0</b> uit 49 Google-reviews</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="daken" aria-labelledby="h-sw">
+  <div class="wrap">
+    <div class="sw-head">
+      <div>
+        <h2 id="h-sw" class="h2">Plat of <em>schuin</em>?</h2>
+        <p class="sub">Van de kleinste reparatie aan een dakgoot tot een complete renovatie. Kies uw dak en zie wat we ervoor doen.</p>
+      </div>
+      <div class="switch" role="group" aria-label="Soort dak">
+        <button type="button" aria-pressed="true" data-k="plat">Plat dak</button>
+        <button type="button" aria-pressed="false" data-k="schuin">Hellend dak</button>
+      </div>
+    </div>
+    <div class="sw-body">
+      <div class="sw-photo">
+        <img data-k="plat" src="images/plat-dak-team.jpg" width="1600" height="1067" loading="lazy" alt="Drie dakdekkers van Aarts overleggen op een plat dak">
+        <img data-k="schuin" src="images/pannendak.jpg" width="1440" height="900" loading="lazy" alt="Rode dakpannen en nokvorsten naast een schoorsteen, met gereedschap op het dak" hidden>
+        <span class="tag" id="sw-tag">Plat dak, Nijmegen e.o.</span>
+      </div>
+      <div>
+        <ul class="svc panel" data-k="plat">
+          <li><span class="n">01</span><div><h3>Platte daken</h3><p>Renovatie, reparatie en onderhoud van uw platte dak.</p></div></li>
+          <li><span class="n">02</span><div><h3>Daklekkage</h3><p>We sporen de bron op, ook bij een probleem met de afvoer op een plat dak.</p></div></li>
+          <li><span class="n">03</span><div><h3>Dakisolatie</h3><p>Isoleren van platte daken, van binnen- of buitenaf.</p></div></li>
+          <li><span class="n">04</span><div><h3>Dakrenovatie</h3><p>Volledige vernieuwing met moderne materialen.</p></div></li>
+        </ul>
+        <ul class="svc panel" data-k="schuin" hidden>
+          <li><span class="n">01</span><div><h3>Pannendak vervangen</h3><p>Een nieuw, duurzaam pannendak.</p></div></li>
+          <li><span class="n">02</span><div><h3>Nokvorsten</h3><p>Herstel en vervangen, zodat uw dak beschermd blijft.</p></div></li>
+          <li><span class="n">03</span><div><h3>Schoorsteen</h3><p>Herstel van voegwerk en loodaansluitingen rond uw schoorsteen.</p></div></li>
+          <li><span class="n">04</span><div><h3>Stormschade</h3><p>Kapotte dakpannen, lood- en zinkwerk en lekkende dakkapellen.</p></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="spoed" id="spoed" aria-labelledby="h-spoed">
+  <svg class="drops" viewBox="0 0 1440 600" preserveAspectRatio="none" aria-hidden="true"><g stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M80 40v40M260 120v40M420 30v40M610 200v40M780 80v40M960 160v40M1130 50v40M1320 140v40M150 320v40M340 420v40M540 360v40M720 470v40M900 340v40M1090 440v40M1270 360v40M60 520v40M1200 540v40"/></g></svg>
+  <div class="wrap">
+    <div class="big247" aria-hidden="true">24/7</div>
+    <div>
+      <h2 id="h-spoed">Vochtplek op het plafond?</h2>
+      <p>Een daklekkage moet direct worden aangepakt, voordat isolatie en constructie schade oplopen. Bij noodsituaties komen we direct ter plaatse om noodvoorzieningen te treffen. Bellen is sneller dan mailen.</p>
+      <a class="tel" href="tel:+31615270462">06 1527 0462</a>
+    </div>
+  </div>
+</section>
+
+<section id="werkwijze" aria-labelledby="h-steps">
+  <div class="wrap steps-wrap">
+    <div>
+      <h2 id="h-steps" class="h2">Vier treden naar een <em>goed dak</em></h2>
+      <ol class="ladder" style="list-style:none">
+        <li class="rung"><span class="d">Trede 1</span><h3>Kennismaking</h3><p>We komen langs voor een vrijblijvend adviesgesprek.</p></li>
+        <li class="rung"><span class="d">Trede 2</span><h3>Gratis dakinspectie</h3><p>We inspecteren gratis uw dak, schoorsteen en dakgoten.</p></li>
+        <li class="rung"><span class="d">Trede 3</span><h3>Advies op maat</h3><p>U ontvangt een vrijblijvende offerte, op maat van uw dak.</p></li>
+        <li class="rung"><span class="d">Trede 4</span><h3>Uitvoering</h3><p>Op de afgesproken datum komen we langs en voeren we alles uit.</p></li>
+      </ol>
+    </div>
+    <figure class="lift">
+      <img src="images/ladderlift.jpg" width="1400" height="1050" loading="lazy" alt="Luchtfoto van een ladderlift en een bus bij een woning in een woonwijk">
+      <figcaption>De ladderlift aan het werk bij een woning.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="repair" aria-labelledby="h-rep">
+  <div class="wrap">
+    <svg class="layers" viewBox="0 0 520 380" role="img" aria-label="Tekening van een dakdoorsnede met pannen, lood bij de schoorsteen en voegen">
+      <g fill="none" stroke-linejoin="round">
+        <path d="M20 330 260 90 500 330" stroke="#5A5753" stroke-width="18"/>
+        <path d="M20 330 260 90 500 330" stroke="#C2452D" stroke-width="10" stroke-dasharray="26 6"/>
+        <rect x="330" y="70" width="70" height="170" fill="#2A2A2A" stroke="#8C8984" stroke-width="2"/>
+        <path d="M330 100h70M330 130h70M330 160h70M330 190h70M330 220h70" stroke="#8C8984" stroke-width="2"/>
+        <path d="M300 168 330 150v40l-30 18z" fill="#9AA0A6"/>
+        <path d="M400 178l28 28-28 10z" fill="#9AA0A6"/>
+      </g>
+      <g font-family="Heebo,sans-serif" font-size="15" font-weight="700" fill="#FFC72C">
+        <circle cx="318" cy="178" r="6" fill="#FFC72C"/><text x="190" y="214">lood</text>
+        <circle cx="365" cy="115" r="6" fill="#FFC72C"/><text x="420" y="60">voegen</text>
+        <circle cx="160" cy="190" r="6" fill="#FFC72C"/><text x="40" y="160">dakpannen</text>
+      </g>
+      <g stroke="#FFC72C" stroke-width="1.5"><path d="M318 178l-88 30M365 115l55-50M160 190l-60-24"/></g>
+    </svg>
+    <div>
+      <h2 class="h2" id="h-rep">We kijken verder dan <em>het lek</em></h2>
+      <p>Veel dakproblemen ontstaan door slijtage van het lood- en zinkwerk, of door voegen bij de schoorsteen die poreus worden. Die punten herstellen we nauwkeurig, met materialen met een bewezen lange levensduur.</p>
+      <p>Tijdens een reparatie controleren we meteen de onderdelen eromheen. Zo zit u over een paar maanden niet weer met hetzelfde probleem.</p>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="h-rev">
+  <div class="wrap">
+    <h2 class="h2" id="h-rev">Wat klanten <em>zeggen</em></h2>
+    <div class="rev-grid">
+      <div class="rev"><p>Een dakdekker die staat voor betrouwbaarheid en vakmanschap.</p><span>Over Martie</span></div>
+      <div class="rev"><p>Benny was snel ter plaatse om de oorzaak te vinden.</p><span>Over een lekkage</span></div>
+      <div class="rev"><p>Meerdere lekkages verholpen, voor ons en voor anderen.</p><span>Over herhaald werk</span></div>
+      <div class="rev"><p>Vriendelijk, deskundig en zorgvuldig.</p><span>Over de service</span></div>
+    </div>
+    <p class="note">In onze woorden samengevat uit reviews op Google. 5,0 gemiddeld uit 49 reviews.</p>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="h-con">
+  <div class="wrap">
+    <div class="c-grid">
+      <div>
+        <h2 class="h2" id="h-con">Bel, mail of <em>vraag een offerte</em></h2>
+        <dl class="c-list">
+          <div><dt>Telefoon</dt><dd><a href="tel:+31615270462">06 1527 0462</a> · 24 uur per dag</dd></div>
+          <div><dt>E-mail</dt><dd><a href="mailto:info@dakspecialistaarts.nl">info@dakspecialistaarts.nl</a></dd></div>
+          <div><dt>Adres</dt><dd><a href="https://www.google.com/maps/place/?q=place_id:ChIJ3dxPXBQJx0cR6R--Bpegm-Q">Spoorstraat 30a, 6511 AH Nijmegen</a></dd></div>
+          <div><dt>Werkgebied</dt><dd>Alle wijken van Nijmegen en de omliggende dorpen. Geen voorrijkosten in de regio.</dd></div>
+        </dl>
+      </div>
+      <div class="map">
+        <svg viewBox="0 0 500 380" role="img" aria-label="Getekende kaart: Nijmegen aan de Waal, met het werkgebied eromheen">
+          <circle cx="250" cy="215" r="150" fill="none" stroke="#FFC72C" stroke-width="1.5" stroke-dasharray="4 8"/>
+          <circle cx="250" cy="215" r="90" fill="rgba(255,199,44,.07)" stroke="#FFC72C" stroke-width="1" opacity=".7"/>
+          <path d="M-10 90 C 90 110, 160 150, 230 130 S 380 70, 510 110" fill="none" stroke="#3D5A6B" stroke-width="22" stroke-linecap="round"/>
+          <text x="400" y="78" fill="#9FB7C4" font-family="Heebo" font-size="15" font-style="italic">Waal</text>
+          <path d="M250 215l-14-30a16 16 0 1 1 28 0z" fill="#C2452D"/><circle cx="250" cy="174" r="6" fill="#141414"/>
+          <text x="250" y="250" fill="#fff" font-family="Mohave" font-size="30" text-anchor="middle">NIJMEGEN</text>
+          <text x="250" y="272" fill="#BDB8B0" font-family="Heebo" font-size="13" text-anchor="middle">Spoorstraat 30a</text>
+          <text x="250" y="352" fill="#FFC72C" font-family="Heebo" font-size="13" font-weight="700" text-anchor="middle">en de dorpen eromheen</text>
+        </svg>
+      </div>
+    </div>
+    <footer><span>© Dakspecialist Aarts · Spoorstraat 30a, Nijmegen</span><span>Voorbeeldpagina door TERA</span></footer>
+  </div>
+</section>
+</main>
+<nav class="mbar" aria-label="Snel contact"><a class="btn btn-y" href="tel:+31615270462">Bellen</a><a class="btn btn-o" href="mailto:info@dakspecialistaarts.nl">Mailen</a></nav>
+<script>
+(function(){
+  var bs=document.querySelectorAll('.switch button'),imgs=document.querySelectorAll('.sw-photo img'),ps=document.querySelectorAll('.panel'),tag=document.getElementById('sw-tag');
+  bs.forEach(function(b){b.addEventListener('click',function(){
+    var k=b.dataset.k;
+    bs.forEach(function(o){o.setAttribute('aria-pressed',o===b?'true':'false')});
+    imgs.forEach(function(i){i.hidden=i.dataset.k!==k});
+    ps.forEach(function(p){p.hidden=p.dataset.k!==k});
+    tag.textContent=k==='plat'?'Plat dak, Nijmegen e.o.':'Hellend dak, Nijmegen e.o.';
+  })});
+  var rs=document.querySelectorAll('.rung');
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('lit');io.unobserve(e.target)}})},{threshold:.6});rs.forEach(function(r){io.observe(r)})}
+  else rs.forEach(function(r){r.classList.add('lit')});
+})();
+</script>
+</body>
+</html>
