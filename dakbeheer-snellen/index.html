@@ -1,0 +1,527 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta name="googlebot" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dakbeheer Snellen — dakdekker in Breda · gratis dakinspectie</title>
+<meta name="description" content="Dakbeheer Snellen, dakdekker uit Breda voor platte en hellende daken. Gratis dakinspectie, geen voorrijkosten, altijd eerst een offerte.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Bitter:ital,wght@0,400;0,500;0,700;1,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bitumen:#141618; --slate:#2A2E33; --slate-2:#3A3F45; --red:#E1131B; --red-dk:#B40E14;
+  --concrete:#E9EBEC; --paper:#F6F5F2; --ink:#16181A; --muted:#545A60; --on-dark:#EDEEEF; --on-dark-2:#B9BEC3;
+  --display:"Bebas Neue", "Arial Narrow", sans-serif; --text:"Bitter", Georgia, serif;
+  --wrap:min(1240px, 100% - 2.5rem);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--text);color:var(--ink);background:var(--paper);font-size:1.0625rem;line-height:1.6;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-underline-offset:.2em}
+::selection{background:var(--red);color:#fff}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:4px}
+.wrap{width:var(--wrap);margin-inline:auto}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:.92;letter-spacing:.005em;text-wrap:balance}
+h2{font-size:clamp(3rem,7vw,6rem)}
+p{max-width:62ch}
+.btn{display:inline-flex;align-items:center;gap:.6rem;font-family:var(--text);font-weight:700;font-size:1rem;text-decoration:none;padding:.95rem 1.4rem;border-radius:999px;border:2px solid transparent;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.btn svg{width:1.1rem;height:1.1rem;flex:none}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:var(--red-dk)}
+.btn-line{border-color:currentColor}
+.btn-line:hover{background:rgba(255,255,255,.1)}
+.btn:active{transform:translateY(1px)}
+
+/* header */
+.top{position:fixed;inset:0 0 auto 0;z-index:20;color:var(--on-dark);transition:background .25s}
+.top.solid{background:rgba(20,22,24,.94);backdrop-filter:saturate(1.2) blur(6px)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:.7rem;text-decoration:none}
+.brand svg{width:46px;height:32px}
+.brand b{font-family:var(--display);font-weight:400;font-size:1.7rem;letter-spacing:.02em;line-height:1}
+.top nav{display:flex;gap:1.6rem;align-items:center;font-size:.95rem}
+.top nav a.l{text-decoration:none;opacity:.85}
+.top nav a.l:hover{opacity:1;text-decoration:underline}
+.top .btn{padding:.6rem 1.05rem;font-size:.92rem;white-space:nowrap}
+
+/* hero */
+.hero{position:relative;min-height:max(680px,100svh);color:var(--on-dark);display:flex;align-items:flex-end;overflow:hidden;background:var(--bitumen)}
+.hero-img{position:absolute;inset:0;background:url(images/dak-bitumen.jpg) center 62%/cover;animation:settle .6s cubic-bezier(.16,1,.3,1) both}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,15,17,.72) 0%,rgba(14,15,17,.35) 38%,rgba(14,15,17,.9) 78%,#141618 100%)}
+.hero .hero-main{position:relative;z-index:2;padding:120px 0 2.2rem;display:grid;grid-template-columns:1.25fr .75fr;gap:2rem;align-items:end}
+.zero{font-family:var(--display);font-size:clamp(9rem,24vw,21rem);line-height:.78;color:#fff;letter-spacing:-.01em;margin-bottom:.4rem;animation:rise .5s cubic-bezier(.16,1,.3,1) both}
+.zero span{color:var(--red);font-size:.5em;vertical-align:.95em;margin-left:.04em}
+.hero h1{font-size:clamp(2.9rem,6.2vw,5.6rem);color:#fff;max-width:13ch;animation:rise .55s .05s cubic-bezier(.16,1,.3,1) both}
+.hero h1 em{font-family:var(--text);font-style:italic;font-weight:500;font-size:.78em;letter-spacing:-.01em;color:var(--on-dark)}
+.hero .lead{margin-top:1.2rem;color:var(--on-dark);font-size:1.12rem;max-width:46ch}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.stamp{justify-self:end;align-self:center;width:min(300px,70%);color:var(--red);animation:stamp .45s .1s cubic-bezier(.16,1,.3,1) both;transform:rotate(-6deg)}
+.stamp svg{width:100%;height:auto;filter:drop-shadow(0 6px 18px rgba(0,0,0,.35))}
+.facts{position:relative;z-index:2;border-top:1px solid rgba(255,255,255,.16)}
+.facts ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr)}
+.facts li{padding:1.1rem 1rem 1.3rem 0;font-size:.95rem;color:var(--on-dark-2)}
+.facts li b{display:block;font-family:var(--display);font-weight:400;font-size:1.9rem;color:#fff;line-height:1;margin-bottom:.15rem}
+.hero-col{display:flex;flex-direction:column}
+.hero-wrap{position:relative;z-index:2;width:100%}
+
+@keyframes settle{from{transform:scale(1.06)}to{transform:scale(1)}}
+@keyframes rise{from{transform:translateY(12px)}to{transform:none}}
+@keyframes stamp{from{transform:rotate(-14deg) scale(1.12)}to{transform:rotate(-6deg) scale(1)}}
+
+/* chevron hairline */
+.chev{display:block;width:100%;height:46px;color:var(--red)}
+.chev path{fill:none;stroke:currentColor;stroke-width:2;vector-effect:non-scaling-stroke}
+.js .chev path{stroke-dasharray:1;stroke-dashoffset:0;transition:stroke-dashoffset .7s cubic-bezier(.16,1,.3,1)}
+.js .chev.wait path{stroke-dashoffset:1}
+
+/* report */
+.report{padding:5.5rem 0 6rem;background:var(--paper)}
+.report-head{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:end;margin-bottom:2.6rem}
+.report-head p{color:var(--muted)}
+.report-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:2.4rem;align-items:start}
+.drawing{position:relative;background:var(--concrete);border-radius:18px;padding:1.2rem 1.2rem .6rem}
+.drawing svg{width:100%;height:auto;display:block}
+.pin{position:absolute;transform:translate(-50%,-50%);width:40px;height:40px;border-radius:50%;border:0;background:var(--bitumen);color:#fff;font-family:var(--display);font-size:1.35rem;line-height:40px;cursor:pointer;box-shadow:0 3px 10px rgba(0,0,0,.25);transition:background .2s,transform .2s}
+.pin::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px solid var(--red);opacity:0}
+.pin[aria-pressed="true"]{background:var(--red)}
+.pin[aria-pressed="true"]::after{opacity:1;animation:ring .5s cubic-bezier(.16,1,.3,1)}
+.pin:hover{transform:translate(-50%,-50%) scale(1.08)}
+@keyframes ring{from{transform:scale(.7);opacity:0}to{transform:scale(1);opacity:1}}
+.legend{font-size:.82rem;color:var(--muted);padding:.4rem .2rem 0}
+.points{list-style:none;display:grid;gap:.5rem;margin-bottom:1.2rem}
+.points button{width:100%;display:flex;align-items:center;gap:.9rem;text-align:left;background:#fff;border:1px solid #D5D8DA;border-radius:12px;padding:.75rem 1rem;font:inherit;font-weight:500;color:var(--ink);cursor:pointer;transition:border-color .2s,background .2s}
+.points button span{font-family:var(--display);font-size:1.5rem;line-height:1;width:1.6rem;color:var(--muted)}
+.points button:hover{border-color:var(--ink)}
+.points button[aria-pressed="true"]{background:var(--bitumen);color:#fff;border-color:var(--bitumen)}
+.points button[aria-pressed="true"] span{color:var(--red)}
+.panel{background:var(--bitumen);color:var(--on-dark);border-radius:16px;padding:1.6rem 1.6rem 1.7rem}
+.panel h3{font-size:2.4rem;color:#fff;margin-bottom:.6rem}
+.panel .check{font-size:1.08rem;color:#fff}
+.panel .fix{margin-top:1rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.16);color:var(--on-dark-2);font-size:.98rem}
+.panel .fix b{color:#fff;font-weight:700}
+.panel-body{transition:opacity .22s}
+.panel-body.swap{opacity:0}
+.reportnote{margin-top:1.4rem;display:flex;gap:1rem;align-items:flex-start;color:var(--muted);font-size:.98rem}
+.reportnote svg{flex:none;width:44px;height:54px;color:var(--ink)}
+
+/* voor/na */
+.vn{background:var(--bitumen);color:var(--on-dark);padding:6rem 0}
+.vn-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:3rem;align-items:center}
+.vn h2{color:#fff}
+.vn h2 em{font-family:var(--text);font-style:italic;font-weight:500;font-size:.62em;color:var(--red);display:block;margin-top:.4rem;letter-spacing:0}
+.vn p{color:var(--on-dark-2);margin-top:1.2rem}
+.compare{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:1500/1029;background:var(--slate)}
+.compare img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.compare .after{clip-path:inset(0 0 0 0);transition:clip-path .5s cubic-bezier(.16,1,.3,1)}
+.compare.show-before .after{clip-path:inset(0 0 0 100%)}
+.tag{position:absolute;top:1rem;z-index:2;font-family:var(--display);font-size:1.4rem;letter-spacing:.04em;padding:.25rem .8rem .1rem;border-radius:6px;background:rgba(14,15,17,.82);color:#fff}
+.tag.t-na{right:1rem;background:var(--red)}
+.tag.t-voor{left:1rem}
+.vn .btn{margin-top:1.6rem}
+
+/* services */
+.services{padding:6rem 0;background:var(--paper)}
+.svc-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:3.5rem;align-items:start}
+.svc-side{position:sticky;top:100px}
+.svc-side p{color:var(--muted);margin-top:1.1rem}
+.layers{margin-top:2rem;background:var(--concrete);border-radius:16px;padding:1.2rem}
+.layers svg{width:100%;height:auto}
+.layers figcaption{font-size:.82rem;color:var(--muted);margin-top:.5rem}
+.ledger{list-style:none;border-top:2px solid var(--ink)}
+.ledger li{display:grid;grid-template-columns:1fr auto;gap:.4rem 1.5rem;padding:1.5rem 0;border-bottom:1px solid #CFD2D4}
+.ledger h3{font-size:clamp(2rem,3.6vw,2.9rem)}
+.ledger p{grid-column:1/-1;color:var(--muted)}
+.ledger .chip{align-self:center;font-size:.8rem;font-weight:700;padding:.3rem .7rem;border-radius:999px;background:var(--bitumen);color:#fff;white-space:nowrap}
+.ledger .chip.red{background:var(--red)}
+
+/* onderhoud */
+.seasons{background:var(--concrete);padding:5.5rem 0}
+.seasons h2{max-width:12ch}
+.season-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;margin-top:2.4rem}
+.season{background:#fff;border-radius:18px;padding:1.8rem;display:grid;grid-template-columns:auto 1fr;gap:1.4rem;align-items:start}
+.season svg{width:84px;height:84px}
+.season h3{font-size:2.6rem}
+.season p{color:var(--muted);margin-top:.3rem}
+.seasons .after-note{margin-top:1.6rem;color:var(--muted)}
+
+/* steps */
+.steps{background:var(--slate);color:var(--on-dark);padding:6rem 0}
+.steps h2{color:#fff;max-width:14ch}
+.step-row{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin-top:3rem;position:relative}
+.step-row::before{content:"";position:absolute;left:0;right:0;top:27px;height:2px;background:repeating-linear-gradient(90deg,var(--red) 0 14px,transparent 14px 24px)}
+.step-row li{position:relative}
+.step-row .n{width:56px;height:56px;border-radius:50%;background:var(--red);color:#fff;font-family:var(--display);font-size:1.9rem;display:grid;place-items:center;margin-bottom:1.2rem;position:relative}
+.step-row h3{font-size:2rem;color:#fff;margin-bottom:.4rem}
+.step-row p{color:var(--on-dark-2);font-size:.98rem}
+
+/* klanten */
+.voices{background:var(--paper);padding:6rem 0}
+.voices-top{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap}
+.score{display:flex;align-items:center;gap:1rem}
+.score b{font-family:var(--display);font-weight:400;font-size:5rem;line-height:.8}
+.score small{color:var(--muted);font-size:.92rem;line-height:1.4}
+.stars{display:flex;gap:2px;color:var(--red)}
+.stars svg{width:18px;height:18px}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:2.6rem}
+.quotes blockquote{border-top:4px solid var(--ink);padding-top:1.2rem}
+.quotes blockquote p{font-size:1.32rem;line-height:1.38;font-weight:500}
+.quotes cite{display:block;margin-top:.8rem;font-style:normal;font-size:.85rem;color:var(--muted)}
+.voices .small{margin-top:2rem;font-size:.85rem;color:var(--muted)}
+
+/* contact */
+.contact{background:var(--bitumen);color:var(--on-dark);padding:6rem 0 3rem}
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:3rem;align-items:stretch}
+.contact figure{border-radius:18px;overflow:hidden;min-height:420px;position:relative}
+.contact figure img{width:100%;height:100%;object-fit:cover;object-position:center 40%;position:absolute;inset:0}
+.contact h2{color:#fff}
+.bigphone{display:inline-block;font-family:var(--display);font-size:clamp(3rem,6.4vw,5.4rem);color:#fff;text-decoration:none;line-height:1;margin:1.4rem 0 .4rem}
+.bigphone:hover{color:var(--red)}
+.contact .rows{margin-top:1.6rem;display:grid;gap:.9rem}
+.contact .rows a{color:#fff}
+.contact .rows div{display:grid;grid-template-columns:7rem 1fr;gap:1rem;padding-bottom:.9rem;border-bottom:1px solid rgba(255,255,255,.12)}
+.contact .rows dt,.contact .rows .k{color:var(--on-dark-2);font-size:.92rem}
+.hours{list-style:none;font-size:.95rem}
+.hours li{display:flex;justify-content:space-between;max-width:260px}
+.hours li.today{color:#fff;font-weight:700}
+.open-chip{display:inline-flex;align-items:center;gap:.5rem;font-size:.85rem;font-weight:700;padding:.3rem .8rem;border-radius:999px;background:rgba(255,255,255,.08);color:#fff;margin-top:.6rem}
+.open-chip i{width:9px;height:9px;border-radius:50%;background:#9AA0A6}
+.open-chip.on i{background:#3DD68C}
+.contact .ctas{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+footer{border-top:1px solid rgba(255,255,255,.12);margin-top:4rem;padding-top:1.6rem;font-size:.85rem;color:var(--on-dark-2);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+@media (max-width:960px){
+  .hero .hero-main{grid-template-columns:1fr}
+  .stamp{justify-self:start;width:190px;position:absolute;right:0;top:96px}
+  .report-head,.report-grid,.vn-grid,.svc-grid,.contact-grid{grid-template-columns:1fr}
+  .svc-side{position:static}
+  .step-row{grid-template-columns:1fr 1fr;row-gap:2.4rem}
+  .step-row::before{display:none}
+  .quotes{grid-template-columns:1fr}
+  .season-grid{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  :root{--wrap:min(1240px,100% - 2rem)}
+  .top nav a.l{display:none}
+  .brand b{font-size:1.25rem}
+  .top .btn{padding:.55rem .85rem;font-size:.85rem}
+  .brand svg{width:36px}
+  .facts ul{grid-template-columns:1fr 1fr}
+  .stamp{width:132px;top:84px}
+  .zero{font-size:8.4rem}
+  .step-row{grid-template-columns:1fr}
+  .pin{width:32px;height:32px;line-height:32px;font-size:1.1rem}
+  .season{grid-template-columns:1fr}
+  .contact figure{min-height:300px}
+  .contact .rows div{grid-template-columns:1fr;gap:.2rem}
+  .drawing{padding:.6rem .6rem .4rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Dakbeheer Snellen, naar boven">
+      <svg viewBox="0 0 46 32" aria-hidden="true"><path d="M1 26 L23 4 L45 26 L39 26 L23 11 L7 26 Z" fill="#E1131B"/><rect x="31" y="5" width="5" height="10" fill="#E1131B"/></svg>
+      <b>Dakbeheer Snellen</b>
+    </a>
+    <nav aria-label="Hoofdmenu">
+      <a class="l" href="#inspectie">Inspectie</a>
+      <a class="l" href="#diensten">Diensten</a>
+      <a class="l" href="#contact">Contact</a>
+      <a class="btn btn-red" href="tel:+31682662233"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>06 82 66 22 33</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="h1">
+  <div class="hero-img" role="img" aria-label="Nieuw gelegde bitumen dakbedekking op een plat dak in een woonstraat, werk van Dakbeheer Snellen"></div>
+  <div class="hero-wrap">
+    <div class="wrap hero-main">
+      <div class="hero-col">
+        <div class="zero" aria-hidden="true">€0<span>,-</span></div>
+        <h1 id="h1">Eerst kijken. <em>Dan pas</em> een prijs.</h1>
+        <p class="lead">Dakbeheer Snellen is je dakdekker uit Breda voor platte en hellende daken. We inspecteren je dak gratis, rekenen geen voorrijkosten en maken altijd eerst een offerte.</p>
+        <div class="ctas">
+          <a class="btn btn-red" href="tel:+31682662233"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>Bel voor een gratis inspectie</a>
+          <a class="btn btn-line" href="mailto:info@dakbeheersnellen.nl?subject=Gratis%20dakinspectie"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Mail je vraag</a>
+        </div>
+      </div>
+      <div class="stamp" aria-hidden="true">
+        <svg viewBox="0 0 200 200">
+          <defs><path id="ring" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/></defs>
+          <circle cx="100" cy="100" r="95" fill="none" stroke="currentColor" stroke-width="4"/>
+          <circle cx="100" cy="100" r="86" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <text font-family="Bebas Neue, sans-serif" font-size="18" letter-spacing="2.2" fill="currentColor"><textPath href="#ring">GRATIS DAKINSPECTIE · GEEN VOORRIJKOSTEN ·</textPath></text>
+          <path d="M58 104 L100 70 L142 104" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round"/>
+          <text x="100" y="140" text-anchor="middle" font-family="Bebas Neue, sans-serif" font-size="44" fill="currentColor">€0,-</text>
+        </svg>
+      </div>
+    </div>
+    <div class="facts">
+      <ul class="wrap">
+        <li><b>€0,-</b>dakinspectie met rapport</li>
+        <li><b>Geen</b>voorrijkosten</li>
+        <li><b>4,3 / 5</b>op Google, 20 reviews</li>
+        <li><b>7 dagen</b>ma–vr 8–17, za–zo 12–17</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="report" id="inspectie" aria-labelledby="h-rap">
+  <svg class="chev wait" viewBox="0 0 1000 46" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M0 44 L470 44 L500 4 L530 44 L1000 44"/></svg>
+  <div class="wrap">
+    <div class="report-head">
+      <h2 id="h-rap">Wat we bekijken op je dak</h2>
+      <p>Bij een dakinspectie gaan we je platte of hellende dak op en brengen we de staat in kaart. Geen reparatie, wel duidelijkheid. Veel klanten vragen het aan als ze een huis kopen of al lang niet naar hun dak hebben laten kijken. Tik op een punt.</p>
+    </div>
+    <div class="report-grid">
+      <div class="drawing">
+        <svg viewBox="0 0 800 500" role="img" aria-label="Tekening van een woning met een schuin dak, schoorsteen en een aanbouw met plat dak, met vijf inspectiepunten">
+          <defs>
+            <pattern id="pannen" width="22" height="14" patternUnits="userSpaceOnUse"><path d="M0 13.5 H22 M11 0 V14" stroke="#9AA1A7" stroke-width="1"/></pattern>
+            <pattern id="steen" width="24" height="12" patternUnits="userSpaceOnUse"><rect width="24" height="12" fill="#CDBFB4"/><path d="M0 11.5H24M12 0V6M0 6H24M0 0V6" stroke="#B6A699" stroke-width="1"/></pattern>
+          </defs>
+          <line x1="20" y1="472" x2="780" y2="472" stroke="#141618" stroke-width="3"/>
+          <!-- main house -->
+          <rect x="120" y="236" width="340" height="236" fill="url(#steen)" stroke="#141618" stroke-width="2.5"/>
+          <rect x="170" y="290" width="70" height="80" fill="#F6F5F2" stroke="#141618" stroke-width="2"/>
+          <rect x="300" y="290" width="70" height="80" fill="#F6F5F2" stroke="#141618" stroke-width="2"/>
+          <rect x="255" y="392" width="54" height="80" fill="#2A2E33"/>
+          <!-- pitched roof -->
+          <path d="M96 240 L290 86 L484 240 Z" fill="#3A3F45" stroke="#141618" stroke-width="2.5" stroke-linejoin="round"/>
+          <path d="M120 222 L290 100 L460 222 Z" fill="url(#pannen)" opacity=".55"/>
+          <!-- chimney -->
+          <rect x="356" y="118" width="34" height="74" fill="url(#steen)" stroke="#141618" stroke-width="2.5"/>
+          <rect x="350" y="110" width="46" height="10" fill="#141618"/>
+          <!-- nok -->
+          <path d="M276 92 L290 82 L304 92" fill="none" stroke="#E1131B" stroke-width="5" stroke-linecap="round"/>
+          <!-- aanbouw -->
+          <rect x="460" y="322" width="250" height="150" fill="url(#steen)" stroke="#141618" stroke-width="2.5"/>
+          <rect x="520" y="362" width="120" height="70" fill="#F6F5F2" stroke="#141618" stroke-width="2"/>
+          <rect x="452" y="306" width="270" height="16" fill="#141618"/>
+          <path d="M470 306 H714" stroke="#545A60" stroke-width="1" stroke-dasharray="26 6"/>
+          <rect x="716" y="300" width="10" height="22" fill="#B9BEC3" stroke="#141618" stroke-width="1.5"/>
+          <!-- lood -->
+          <path d="M460 270 L460 306 L490 306" fill="none" stroke="#8D969E" stroke-width="6"/>
+          <!-- gutter + downpipe -->
+          <path d="M722 318 h16 v6 h-16z" fill="#8D969E" stroke="#141618" stroke-width="1.5"/>
+          <rect x="730" y="324" width="8" height="140" fill="#8D969E" stroke="#141618" stroke-width="1.5"/>
+          <path d="M726 464 h20" stroke="#141618" stroke-width="3"/>
+        </svg>
+        <button class="pin" type="button" data-i="0" style="left:73.8%;top:62%" tabindex="-1" aria-hidden="true">1</button>
+        <button class="pin" type="button" data-i="1" style="left:58.5%;top:56%" tabindex="-1" aria-hidden="true">2</button>
+        <button class="pin" type="button" data-i="2" style="left:36.5%;top:16%" tabindex="-1" aria-hidden="true">3</button>
+        <button class="pin" type="button" data-i="3" style="left:51%;top:21%" tabindex="-1" aria-hidden="true">4</button>
+        <button class="pin" type="button" data-i="4" style="left:93%;top:77%" tabindex="-1" aria-hidden="true">5</button>
+        <p class="legend">Schematische tekening, geen foto.</p>
+      </div>
+      <div>
+        <ul class="points" aria-label="Inspectiepunten">
+          <li><button type="button" data-i="0" aria-pressed="true" aria-controls="panel"><span>1</span>Dakbedekking</button></li>
+          <li><button type="button" data-i="1" aria-pressed="false" aria-controls="panel"><span>2</span>Naden en loden plaatjes</button></li>
+          <li><button type="button" data-i="2" aria-pressed="false" aria-controls="panel"><span>3</span>Nok</button></li>
+          <li><button type="button" data-i="3" aria-pressed="false" aria-controls="panel"><span>4</span>Schoorsteen</button></li>
+          <li><button type="button" data-i="4" aria-pressed="false" aria-controls="panel"><span>5</span>Dakgoot en regenpijpen</button></li>
+        </ul>
+        <div class="panel" id="panel" aria-live="polite">
+          <div class="panel-body">
+            <h3>Dakbedekking</h3>
+            <p class="check">We beoordelen de staat van je dakbedekking.</p>
+            <p class="fix"><b>Moet hij vervangen?</b> We leggen bitumen, EPDM of een groendak en bespreken dan meteen isolatie, nu je dak toch open ligt.</p>
+          </div>
+        </div>
+        <div class="reportnote">
+          <svg viewBox="0 0 44 54" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 2h26l10 10v40H4z"/><path d="M30 2v10h10"/><path d="M11 24h22M11 31h22M11 38h14"/><path d="m27 42 4 4 8-9" stroke="#E1131B" stroke-width="3"/></svg>
+          <p>Na afloop krijg je altijd een uitgebreid rapport met al onze bevindingen, ons advies en hoeveel jaar je dak nog meegaat. Handig bij het onderhandelen over een huis, of om werk in te plannen.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="vn" aria-labelledby="h-vn">
+  <div class="wrap vn-grid">
+    <div>
+      <h2 id="h-vn">Zelfde dak. Zelfde schoorsteen. <em>een nieuwe laag</em></h2>
+      <p>Hetzelfde platte dak, voor en na ons werk. Bij een nieuwe dakbedekking halen we eerst de oude laag volledig weg, herstellen we wat nodig is en leggen we de rollen zo dat ze samen één waterdichte laag vormen.</p>
+      <button class="btn btn-line" type="button" id="vnbtn" aria-pressed="false" aria-controls="compare">Toon het dak vóór</button>
+    </div>
+    <figure class="compare" id="compare">
+      <img src="images/voor.jpg" alt="Het platte dak vóór het werk: oude, vlekkerige dakbedekking met mos langs de rand" width="1500" height="1029" loading="lazy">
+      <img class="after" src="images/na.jpg" alt="Hetzelfde platte dak na het werk: nieuwe, strak gelegde dakbedekking rond de schoorsteen" width="1500" height="1029" loading="lazy">
+      <span class="tag t-voor">Voor</span><span class="tag t-na">Na</span>
+    </figure>
+  </div>
+</section>
+
+<section class="services" id="diensten" aria-labelledby="h-svc">
+  <div class="wrap svc-grid">
+    <div class="svc-side">
+      <h2 id="h-svc">Alles op en rond je dak</h2>
+      <p>Plat dak is ons specialisme, maar we werken ook op hellende daken. De meeste onderdelen hebben we bij ons in de bus, dus veel reparaties doen we al bij het eerste bezoek.</p>
+      <figure class="layers">
+        <svg viewBox="0 0 400 210" role="img" aria-label="Doorsnede van een plat dak: constructie, isolatie en dakbedekking">
+          <rect x="20" y="150" width="360" height="40" fill="#C9B39A" stroke="#141618" stroke-width="2"/>
+          <path d="M20 170H380" stroke="#A88F74" stroke-dasharray="40 8"/>
+          <rect x="20" y="104" width="360" height="46" fill="#F2D24B" stroke="#141618" stroke-width="2"/>
+          <path d="M30 127 q10 -14 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0" fill="none" stroke="#C9A621" stroke-width="2"/>
+          <rect x="20" y="86" width="360" height="18" fill="#141618"/>
+          <path d="M20 86 L380 86" stroke="#E1131B" stroke-width="3"/>
+          <g font-family="Bitter, serif" font-size="13" fill="#16181A">
+            <text x="20" y="40">Dakbedekking</text><path d="M80 46 L110 84" stroke="#16181A"/>
+            <text x="180" y="40">Isolatie</text><path d="M205 46 L215 112" stroke="#16181A"/>
+            <text x="290" y="40">Constructie</text><path d="M320 46 L330 160" stroke="#16181A"/>
+          </g>
+        </svg>
+        <figcaption>Ligt je dak toch open? Dan is isolatie zo geplaatst. Gemiddeld gaat zo'n 15% van de warmte in huis via het dak verloren.</figcaption>
+      </figure>
+    </div>
+    <ul class="ledger">
+      <li><h3>Lekkage</h3><span class="chip red">Met spoed</span><p>Storm gehad of een lek ontdekt? We komen met spoed om het defect te verhelpen en erger te voorkomen. We hebben vele jaren ervaring in het opsporen en repareren van lekkages.</p></li>
+      <li><h3>Plat dak vernieuwen</h3><span class="chip">Bitumen · EPDM · groendak</span><p>We verwijderen je oude bedekking, repareren de ondergrond waar nodig en leggen een nieuwe waterdichte laag. Met een correcte afwatering en garantie op het werk.</p></li>
+      <li><h3>Dakisolatie</h3><span class="chip">Bij vernieuwen</span><p>Isoleren aan de buitenkant levert het meeste op en is het goedkoopst als je dak al open ligt. Gaan wij je dak vernieuwen, dan bespreken we het altijd met je.</p></li>
+      <li><h3>Dakreparatie</h3><span class="chip">Plat en hellend</span><p>Groot of klein probleem, nieuw of oud dak: we repareren platte en hellende daken, met spoed of gepland, al naar gelang de urgentie.</p></li>
+      <li><h3>Pannendak vernieuwen</h3><span class="chip">Hellend dak</span><p>We halen de oude pannen eraf, controleren en herstellen de constructie en leggen een nieuw dak. Elke optie bespreken we samen met je.</p></li>
+      <li><h3>Dakgoot en regenpijp</h3><span class="chip">Repareren · reinigen</span><p>Je dakgoot en regenpijp zijn een belangrijk deel van je dak. We repareren, reinigen, vernieuwen en onderhouden ze.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="seasons" aria-labelledby="h-season">
+  <div class="wrap">
+    <h2 id="h-season">Twee keer per jaar je dak <em style="font-family:var(--text);font-style:italic;font-weight:500;font-size:.62em">klaar</em></h2>
+    <div class="season-grid">
+      <article class="season">
+        <svg viewBox="0 0 84 84" fill="none" stroke="#141618" stroke-width="2.5" aria-hidden="true"><circle cx="42" cy="42" r="15" fill="#E1131B" stroke="none"/><path d="M42 8v10M42 66v10M8 42h10M66 42h10M18 18l7 7M59 59l7 7M18 66l7-7M59 25l7-7"/></svg>
+        <div><h3>Voorjaar</h3><p>Na de winter lopen we je dak na en maken we het gereed voor de komende zes maanden.</p></div>
+      </article>
+      <article class="season">
+        <svg viewBox="0 0 84 84" fill="none" stroke="#141618" stroke-width="2.5" aria-hidden="true"><path d="M20 64C20 34 40 16 66 14c0 30-18 50-46 50z" fill="#E1131B" stroke="none"/><path d="M18 68 52 32"/></svg>
+        <div><h3>Najaar</h3><p>Voor de herfst en de winter komen we terug. Je dakgoten en regenpijpen nemen we daarbij mee.</p></div>
+      </article>
+    </div>
+    <p class="after-note">Periodiek onderhoud doen we twee keer per jaar. Een inspectie hoort daar altijd bij; die kun je ook los aanvragen.</p>
+  </div>
+</section>
+
+<section class="steps" aria-labelledby="h-steps">
+  <div class="wrap">
+    <h2 id="h-steps">Zo gaat een klus</h2>
+    <ol class="step-row">
+      <li><div class="n">1</div><h3>Bel of mail</h3><p>Vertel wat je ziet of zoekt. Spoed? Zeg het meteen, dan komen we zo snel mogelijk.</p></li>
+      <li><div class="n">2</div><h3>Gratis inspectie</h3><p>We gaan je dak op, zonder voorrijkosten, en je krijgt een rapport met onze bevindingen.</p></li>
+      <li><div class="n">3</div><h3>Eerst een offerte</h3><p>We maken altijd eerst een offerte. Zo weet je vanaf het begin waar je financieel aan toe bent.</p></li>
+      <li><div class="n">4</div><h3>Aan het werk</h3><p>Geschoolde, ervaren mensen voeren het uit. We stoppen niet tot jij tevreden bent.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="voices" aria-labelledby="h-voices">
+  <div class="wrap">
+    <div class="voices-top">
+      <h2 id="h-voices">Wat klanten zeggen</h2>
+      <div class="score"><b>4,3</b><small><span class="stars" aria-label="4,3 van 5 sterren"><svg viewBox="0 0 20 20"><path fill="currentColor" d="m10 1 2.7 5.8 6.3.7-4.7 4.3 1.3 6.2L10 15l-5.6 3 1.3-6.2L1 7.5l6.3-.7z"/></svg><svg viewBox="0 0 20 20"><path fill="currentColor" d="m10 1 2.7 5.8 6.3.7-4.7 4.3 1.3 6.2L10 15l-5.6 3 1.3-6.2L1 7.5l6.3-.7z"/></svg><svg viewBox="0 0 20 20"><path fill="currentColor" d="m10 1 2.7 5.8 6.3.7-4.7 4.3 1.3 6.2L10 15l-5.6 3 1.3-6.2L1 7.5l6.3-.7z"/></svg><svg viewBox="0 0 20 20"><path fill="currentColor" d="m10 1 2.7 5.8 6.3.7-4.7 4.3 1.3 6.2L10 15l-5.6 3 1.3-6.2L1 7.5l6.3-.7z"/></svg><svg viewBox="0 0 20 20" opacity=".3"><path fill="currentColor" d="m10 1 2.7 5.8 6.3.7-4.7 4.3 1.3 6.2L10 15l-5.6 3 1.3-6.2L1 7.5l6.3-.7z"/></svg></span>20 reviews op Google</small></div>
+    </div>
+    <div class="quotes">
+      <blockquote><p>Bij een lekkage stonden ze snel op de stoep.</p><cite>Google-review, in eigen woorden</cite></blockquote>
+      <blockquote><p>Goed uitgelegd waar het lek vandaan kwam en wat de opties waren.</p><cite>Google-review, in eigen woorden</cite></blockquote>
+      <blockquote><p>Prettige, vriendelijke mensen over de vloer.</p><cite>Google-review, in eigen woorden</cite></blockquote>
+    </div>
+    <p class="small">Samengevat uit reviews van klanten in onder meer Breda en Eindhoven.</p>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="h-contact">
+  <div class="wrap contact-grid">
+    <figure><img src="images/bus.jpg" alt="Bedrijfsbus van Dakbeheer Snellen met het rode dakenlogo, op een klus in een woonwijk" width="1206" height="1502" loading="lazy"></figure>
+    <div>
+      <h2 id="h-contact">Laat je dak gratis bekijken</h2>
+      <a class="bigphone" href="tel:+31682662233">06 82 66 22 33</a>
+      <div class="open-chip" id="openchip"><i></i><span>Ma–vr 8–17 · za–zo 12–17</span></div>
+      <div class="rows">
+        <div><span class="k">E-mail</span><a href="mailto:info@dakbeheersnellen.nl">info@dakbeheersnellen.nl</a></div>
+        <div><span class="k">Adres</span><a href="https://www.google.com/maps/place/?q=place_id:ChIJTYW1haHtxkcRLkniwJg_xX0" target="_blank" rel="noopener">Paardeweide 3, 4824 EH Breda</a></div>
+        <div><span class="k">Open</span>
+          <ul class="hours" id="hours">
+            <li data-d="1"><span>Maandag</span><span>08:00–17:00</span></li>
+            <li data-d="2"><span>Dinsdag</span><span>08:00–17:00</span></li>
+            <li data-d="3"><span>Woensdag</span><span>08:00–17:00</span></li>
+            <li data-d="4"><span>Donderdag</span><span>08:00–17:00</span></li>
+            <li data-d="5"><span>Vrijdag</span><span>08:00–17:00</span></li>
+            <li data-d="6"><span>Zaterdag</span><span>12:00–17:00</span></li>
+            <li data-d="0"><span>Zondag</span><span>12:00–17:00</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="ctas">
+        <a class="btn btn-red" href="tel:+31682662233">Bel nu</a>
+        <a class="btn btn-line" href="mailto:info@dakbeheersnellen.nl?subject=Offerte%20aanvragen">Offerte aanvragen</a>
+      </div>
+    </div>
+  </div>
+  <footer class="wrap">
+    <span>Dakbeheer Snellen · dakdekker in Breda</span>
+    <span>Gediplomeerd en gecertificeerd · VCA</span>
+  </footer>
+</section>
+</main>
+
+<script>
+document.documentElement.classList.add('js');
+(function(){
+  var top=document.getElementById('top');
+  function onScroll(){top.classList.toggle('solid',window.scrollY>40)}
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  var data=[
+    ['Dakbedekking','We beoordelen de staat van je dakbedekking.','<b>Moet hij vervangen?</b> We leggen bitumen, EPDM of een groendak en bespreken dan meteen isolatie, nu je dak toch open ligt.'],
+    ['Naden en loden plaatjes','We bekijken de naden en de loden plaatjes die deze dichten.','<b>Lekt het hier?</b> We sporen het lek op en vervangen loden plaatjes waar nodig.'],
+    ['Nok','We inspecteren je nok.','<b>Hellend dak?</b> We repareren hellende daken en vernieuwen ook complete pannendaken.'],
+    ['Schoorsteen','We bekijken je schoorsteen, het voegwerk tussen de stenen en de staat van de binnenkant.','<b>Slechte voegen?</b> We repareren de voegen van je schoorsteen.'],
+    ['Dakgoot en regenpijpen','We inspecteren je dakgoot en regenpijpen.','<b>Verstopt of kapot?</b> We repareren, reinigen, vernieuwen en onderhouden je dakgoot en regenpijp.']
+  ];
+  var body=document.querySelector('.panel-body');
+  var btns=[].slice.call(document.querySelectorAll('.points button, .pin'));
+  function show(i){
+    btns.forEach(function(b){b.setAttribute('aria-pressed',String(+b.dataset.i===i))});
+    body.classList.add('swap');
+    setTimeout(function(){
+      body.innerHTML='<h3>'+data[i][0]+'</h3><p class="check">'+data[i][1]+'</p><p class="fix">'+data[i][2]+'</p>';
+      body.classList.remove('swap');
+    },matchMedia('(prefers-reduced-motion: reduce)').matches?0:180);
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){show(+b.dataset.i)})});
+
+  var vb=document.getElementById('vnbtn'),cmp=document.getElementById('compare');
+  vb.addEventListener('click',function(){
+    var before=!cmp.classList.contains('show-before');
+    cmp.classList.toggle('show-before',before);
+    vb.setAttribute('aria-pressed',String(before));
+    vb.textContent=before?'Toon het dak ná':'Toon het dak vóór';
+  });
+
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.remove('wait');io.unobserve(e.target)}})},{threshold:.4});
+    document.querySelectorAll('.chev').forEach(function(c){io.observe(c)});
+  } else document.querySelectorAll('.chev').forEach(function(c){c.classList.remove('wait')});
+
+  var d=new Date(),day=d.getDay(),h=d.getHours()+d.getMinutes()/60;
+  var li=document.querySelector('#hours li[data-d="'+day+'"]'); if(li) li.classList.add('today');
+  var open=(day>=1&&day<=5)?(h>=8&&h<17):(h>=12&&h<17);
+  var chip=document.getElementById('openchip');
+  chip.classList.toggle('on',open);
+  chip.querySelector('span').textContent=(open?'Nu open · ':'Nu gesloten · ')+'ma–vr 8–17, za–zo 12–17';
+})();
+</script>
+</body>
+</html>
