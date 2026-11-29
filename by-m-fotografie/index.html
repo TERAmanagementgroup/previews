@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta name="googlebot" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>By M Fotografie — spontane portret- en gezinsshoots</title>
+<meta name="description" content="Marilyn van By M Fotografie maakt ongedwongen portret-, gezins- en personal branding shoots. Op locatie of in de studio in Raamsdonksveer, vlak bij Breda.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,300;1,9..144,400&display=swap" rel="stylesheet">
+<style>
+:root{--black:#0E0D0C;--umber:#3A281C;--cin:#8E3F17;--grey:#D9D6D1;--white:#F6F1EA;--gold:#C9A46C;--ink:#1B1612;--ink-2:#55493F;--s:"Fraunces",Georgia,serif;--t:"Assistant",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--white);color:var(--ink);font-family:var(--t);font-size:1.125rem;line-height:1.6;overflow-x:hidden}
+::selection{background:var(--gold);color:var(--black)}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:.2em}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{width:min(1200px,100% - 2.5rem);margin-inline:auto}
+h1,h2,h3{font-family:var(--s);font-weight:300;letter-spacing:-.02em;line-height:1}
+h1 em,h2 em{font-style:italic;color:var(--gold)}
+.btn{display:inline-flex;align-items:center;gap:.55rem;font-weight:700;font-size:1rem;text-decoration:none;border-radius:999px;padding:.85rem 1.35rem;transition:background .2s,color .2s,transform .2s var(--ease)}
+.btn:active{transform:translateY(1px)}
+.btn svg{width:18px;height:18px}
+.btn-g{background:var(--gold);color:var(--black)}
+.btn-g:hover{background:#DDBB86}
+.btn-o{border:1.5px solid currentColor}
+.btn-o:hover{background:rgba(255,255,255,.08)}
+
+/* paper roll + sweep */
+.roll{position:relative;color:var(--paper-ink,#fff);background:var(--paper)}
+.roll::before{content:"";position:absolute;left:0;right:0;top:0;height:16px;background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,0) 80%);pointer-events:none}
+.sweep{position:absolute;left:0;right:0;bottom:0;height:160px;pointer-events:none;background:radial-gradient(140% 100% at 50% 0%,rgba(255,255,255,0) 55%,rgba(255,255,255,.06) 72%,rgba(0,0,0,.14) 100%);transform-origin:bottom}
+
+/* nav */
+.nav{position:absolute;top:0;left:0;right:0;z-index:5;color:#F3EDE5}
+.nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-block:1.4rem;gap:1rem}
+.mark{font-family:var(--s);font-size:1.6rem;text-decoration:none;letter-spacing:.04em;display:flex;align-items:center;gap:.25rem}
+.mark i{font-style:normal;color:var(--gold);font-weight:300;font-size:2rem;line-height:0;transform:translateY(2px)}
+.mark small{font-family:var(--t);font-size:.68rem;letter-spacing:.32em;margin-left:.6rem;opacity:.8}
+.nav ul{display:flex;gap:1.6rem;list-style:none;font-weight:600;font-size:.98rem}
+.nav ul a{text-decoration:none}
+.nav ul a:hover{color:var(--gold)}
+
+/* hero */
+.hero{--paper:var(--black);min-height:100svh;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:end;overflow:hidden}
+.hero .copy{padding:9rem 0 4rem max(1.25rem,calc((100vw - 1200px)/2));position:relative;z-index:2}
+.hero h1{font-size:clamp(4.4rem,11vw,10rem);font-weight:300}
+.hero h1 span{display:block;animation:rise .5s var(--ease) both}
+.hero h1 span+span{animation-delay:.08s}
+.hero .lead{max-width:38ch;margin-top:1.6rem;color:#D8CFC4;font-size:1.2rem}
+.hero .cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:2rem}
+.hero .meta{margin-top:2.2rem;font-size:.95rem;color:#B4AA9E;display:flex;flex-wrap:wrap;gap:.3rem 1.4rem}
+.hero .meta b{color:#fff;font-family:var(--s);font-weight:400;font-size:1.3rem}
+.hero figure{align-self:stretch;position:relative}
+.hero figure img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;animation:settle .6s var(--ease) both}
+.hero figure::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--black) 0%,rgba(14,13,12,0) 28%)}
+.hero figcaption{position:absolute;right:1.2rem;bottom:1.2rem;z-index:2;font-size:.82rem;color:#B4AA9E}
+@keyframes rise{from{transform:translateY(12px)}to{transform:none}}
+@keyframes settle{from{transform:scale(1.04)}to{transform:none}}
+
+section{padding-block:clamp(4.5rem,9vw,7.5rem)}
+.h2{font-size:clamp(2.8rem,6vw,5.2rem)}
+.lede{max-width:52ch;font-size:1.2rem;margin-top:1.2rem}
+
+/* index */
+.index{--paper:var(--grey);--paper-ink:var(--ink)}
+.index h2 em{color:var(--cin)}
+.idx{list-style:none;margin-top:2.8rem;border-top:1px solid #A9A39B}
+.idx li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.5rem;align-items:baseline;padding:1.1rem 0;border-bottom:1px solid #A9A39B}
+.idx h3{font-size:clamp(2rem,4.4vw,3.6rem)}
+.idx h3 em{font-style:italic;color:var(--cin)}
+.idx p{color:var(--ink-2);font-size:1.05rem}
+
+/* gezin */
+.gezin{--paper:var(--umber)}
+.split{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);gap:4rem;align-items:center;position:relative;z-index:1}
+.tall{border-radius:4px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
+.tall img{width:100%;aspect-ratio:2/3;object-fit:cover}
+.gezin .lede{color:#E2D5C6}
+.gezin ul{list-style:none;margin-top:2rem;display:grid;gap:.9rem}
+.gezin li{display:flex;gap:.9rem;color:#EFE6DA}
+.gezin li::before{content:"";flex:none;width:22px;height:1px;background:var(--gold);margin-top:.85em}
+.credit{font-size:.82rem;color:#B8A895;margin-top:.7rem}
+
+/* werkwijze */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.5rem;margin-top:3rem}
+.step .when{font-family:var(--s);font-style:italic;font-size:1.25rem;color:var(--cin)}
+.step h3{font-size:2.1rem;margin:.4rem 0 .7rem;font-weight:400}
+.step p{color:var(--ink-2)}
+.film{margin-top:3.4rem;height:58px;border-radius:6px;background:var(--black);position:relative;overflow:hidden;display:flex;align-items:center;padding-inline:1rem;gap:1rem;color:#CFC5B9;font-size:.92rem}
+.film::before,.film::after{content:"";position:absolute;left:0;right:0;height:8px;background:repeating-linear-gradient(90deg,transparent 0 10px,#2B2724 10px 20px)}
+.film::before{top:4px}.film::after{bottom:4px}
+.film b{color:var(--gold);font-weight:700}
+
+/* pakketten */
+.pak{--paper:var(--black)}
+.pak-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:1.5rem}
+.toggle{display:inline-flex;border:1px solid #4A443E;border-radius:999px;padding:.3rem;gap:.25rem}
+.toggle button{all:unset;cursor:pointer;font-weight:700;padding:.6rem 1.3rem;border-radius:999px;color:#E8DFD4;transition:background .25s,color .25s}
+.toggle button[aria-pressed="true"]{background:var(--gold);color:var(--black)}
+.toggle button:hover:not([aria-pressed="true"]){background:#26221F}
+.toggle button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem;margin-top:2.6rem}
+.card{border:1px solid #3B3631;border-radius:6px;padding:1.8rem 1.6rem;background:#141210;transition:transform .3s var(--ease)}
+.card.hi{background:var(--umber);border-color:#5A4332}
+.card h3{font-size:1.9rem;font-weight:400}
+.card .price{font-family:var(--s);font-size:3.4rem;font-weight:300;color:var(--gold);margin:.6rem 0 1rem;font-variant-numeric:lining-nums}
+.card ul{list-style:none;display:grid;gap:.5rem;color:#D5CABD;font-size:1.02rem}
+.card li{padding-top:.5rem;border-top:1px solid #34302B}
+.fine{margin-top:1.6rem;color:#A99E92;font-size:.95rem;max-width:80ch}
+.fine span{display:block}
+.shift .card{animation:shift .3s var(--ease) both}
+@keyframes shift{from{transform:translateY(8px)}to{transform:none}}
+
+/* marilyn */
+.me{--paper:var(--cin)}
+.me .split{grid-template-columns:minmax(0,1fr) minmax(0,.9fr)}
+.me .lede{color:#F6E6D8}
+.me p+p{margin-top:1rem}
+.me .body{color:#F1DECD;max-width:52ch}
+.me h2 em{color:#F4D29A}
+.me .ph{border-radius:4px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.sig{font-family:var(--s);font-style:italic;font-size:1.8rem;margin-top:1.6rem;color:#fff}
+
+/* faq */
+.faq-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:4rem;align-items:start}
+details{border-bottom:1px solid #CFC6BB}
+details:first-child{border-top:1px solid #CFC6BB}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;padding:1.15rem 0;font-family:var(--s);font-size:1.45rem;font-weight:400}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--t);color:var(--cin);font-size:1.6rem;line-height:1;transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 0 1.3rem;color:var(--ink-2);max-width:60ch}
+
+/* contact */
+.contact{--paper:var(--black);padding-bottom:2.5rem}
+.c-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4rem;align-items:center;position:relative;z-index:1}
+.c-list{margin-top:2rem;display:grid;gap:.85rem}
+.c-list div{display:grid;grid-template-columns:7.5rem 1fr;gap:1rem;border-bottom:1px solid #2E2A26;padding-bottom:.8rem}
+.c-list dt{color:var(--gold);font-weight:700;font-size:.92rem}
+.c-list dd{color:#E4DACE}
+.wide{border-radius:4px;overflow:hidden}
+.wide img{width:100%;aspect-ratio:3/2;object-fit:cover}
+footer{margin-top:4rem;border-top:1px solid #2E2A26;padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.5rem 2rem;justify-content:space-between;font-size:.88rem;color:#968C80}
+.mbar{display:none}
+
+@media (max-width:960px){
+  .nav ul{display:none}
+  .hero{grid-template-columns:1fr;align-items:start}
+  .hero figure{grid-row:1;height:62svh}
+  .hero figure::after{background:linear-gradient(0deg,var(--black) 0%,rgba(14,13,12,0) 40%)}
+  .hero .copy{padding:0 1.25rem 3rem;margin-top:-6rem}
+  .split,.me .split,.faq-grid,.c-grid{grid-template-columns:minmax(0,1fr);gap:2.4rem}
+  summary{font-size:1.25rem}
+  .steps,.cards{grid-template-columns:1fr}
+  .idx li{grid-template-columns:1fr;gap:.2rem}
+}
+@media (max-width:600px){
+  .hero h1{font-size:19vw}
+  .hero figcaption{display:none}
+  .c-list div{grid-template-columns:1fr;gap:.1rem}
+  .mbar{display:flex;position:fixed;left:.75rem;right:.75rem;bottom:.75rem;z-index:20;gap:.5rem;background:rgba(14,13,12,.95);border:1px solid #3B3631;border-radius:999px;padding:.4rem;color:#F3EDE5}
+  .mbar a{flex:1;justify-content:center;padding:.7rem .4rem}
+  .contact{padding-bottom:6rem}
+  .film{font-size:.82rem;gap:.6rem}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="By M Fotografie, naar boven">BY<i>/</i>M<small>FOTOGRAFIE</small></a>
+    <ul><li><a href="#shoots">Shoots</a></li><li><a href="#werkwijze">Werkwijze</a></li><li><a href="#pakketten">Pakketten</a></li><li><a href="#marilyn">Over mij</a></li><li><a href="#contact">Contact</a></li></ul>
+    <a class="btn btn-o" href="https://wa.me/31613710495" style="padding:.55rem 1rem;font-size:.95rem">WhatsApp</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="roll hero" aria-labelledby="h1" style="padding:0">
+  <div class="copy">
+    <h1 id="h1"><span>Gewoon</span><span><em>jij</em>.</span></h1>
+    <p class="lead">Spontane portret- en gezinsfoto's, met een oprechte lach of dat unieke trekje. Je hoeft echt geen model te zijn: ik begeleid je de hele shoot.</p>
+    <div class="cta">
+      <a class="btn btn-g" href="https://wa.me/31613710495"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 21l1.7-5A8.5 8.5 0 1 1 8 19.4z"/></svg>Stuur een appje</a>
+      <a class="btn btn-o" href="#pakketten">Bekijk de pakketten</a>
+    </div>
+    <p class="meta"><span><b>5,0</b> uit 43 Google-reviews</span><span>Op locatie of in de studio in Raamsdonksveer</span></p>
+  </div>
+  <figure>
+    <img src="images/portret-zwartwit.jpg" width="1200" height="1800" alt="Zwart-wit portret van een man tegen een zwarte achtergrond, gemaakt door By M Fotografie">
+    <figcaption>Portret · By M Fotografie</figcaption>
+  </figure>
+</section>
+
+<section class="roll index" id="shoots" aria-labelledby="h-idx">
+  <div class="wrap">
+    <h2 class="h2" id="h-idx">Wat ik <em>fotografeer</em></h2>
+    <ul class="idx">
+      <li><h3>Gezin</h3><p>Family first. Bij jullie thuis, buiten of in de studio. Ook een cake smash voor de eerste verjaardag.</p></li>
+      <li><h3><em>Portret</em></h3><p>Up close and personal, in kleur en zwart-wit.</p></li>
+      <li><h3>Personal branding</h3><p>Voor ondernemers: zakelijke portretten en sfeerbeelden van je werkplek.</p></li>
+      <li><h3>Zwangerschap</h3><p>Een zwangerschapsshoot, ook leuk als cadeau.</p></li>
+      <li><h3><em>Presskit</em></h3><p>Beelden voor artiesten en dj's, bijvoorbeeld voor een presskit.</p></li>
+      <li><h3>Boudoir</h3><p>Sexy en chique.</p></li>
+    </ul>
+  </div>
+  <div class="sweep" aria-hidden="true"></div>
+</section>
+
+<section class="roll gezin" aria-labelledby="h-gezin">
+  <div class="wrap split">
+    <figure class="tall"><img src="images/gezin-studio.jpg" width="1200" height="1800" loading="lazy" alt="Een lachend gezin met een jongetje op de arm, op een bruine studioachtergrond">
+    </figure>
+    <div>
+      <h2 class="h2" id="h-gezin">Een gezellige shoot, <em>geen pose</em></h2>
+      <p class="lede">Het wordt een ontspannen dag. Ik begeleid je, dus maak je geen zorgen over hoe je moet staan of lachen. Samen zorgen we dat je er fantastisch uit ziet.</p>
+      <ul>
+        <li>Bij jou thuis, op een buitenlocatie rond Bergen op Zoom, Roosendaal en Etten-Leur, of verder weg.</li>
+        <li>Studio in Raamsdonksveer, tussen Breda, Tilburg en Dordrecht, met gratis parkeren voor de deur.</li>
+        <li>Klanten noemen hoe ze meedenkt en hoe goed ze met kinderen omgaat.</li>
+      </ul>
+      <p class="credit">Foto: gezinsshoot in de studio, By M Fotografie</p>
+    </div>
+  </div>
+  <div class="sweep" aria-hidden="true"></div>
+</section>
+
+<section id="werkwijze" aria-labelledby="h-steps">
+  <div class="wrap">
+    <h2 class="h2" id="h-steps">Zo gaat <em style="color:var(--cin)">een shoot</em></h2>
+    <div class="steps">
+      <div class="step"><span class="when">Eerst</span><h3>Je wensen</h3><p>We bellen, mailen of praten via Teams. We kiezen samen een locatie, ik geef tips over kleding en we leggen meteen een dag vast.</p></div>
+      <div class="step"><span class="when">De dag zelf</span><h3>De shoot</h3><p>Lekker ontspannen. Ik begeleid je, jij hoeft alleen jezelf te zijn.</p></div>
+      <div class="step"><span class="when">Daarna</span><h3>Je foto's</h3><p>Binnen een week een voorproefje. Daarna kies je je foto's in een online gallery; je krijgt ze zonder watermerk en in groot formaat via WeTransfer.</p></div>
+    </div>
+    <div class="film" aria-label="Tijdlijn na de shoot"><b>Week 1</b> voorproefje <b>·</b> <b>online gallery</b> zelf kiezen <b>·</b> daarna 1 à 2 weken bewerken</div>
+  </div>
+</section>
+
+<section class="roll pak" id="pakketten" aria-labelledby="h-pak">
+  <div class="wrap">
+    <div class="pak-head">
+      <div>
+        <h2 class="h2" id="h-pak">Wat kost <em>een shoot</em>?</h2>
+        <p class="lede" style="color:#CFC5B9">Alle pakketten: fotograferen op locatie en zelf je selectie maken in een online gallery.</p>
+      </div>
+      <div class="toggle" role="group" aria-label="Soort shoot">
+        <button type="button" aria-pressed="true" data-k="gezin">Gezin</button>
+        <button type="button" aria-pressed="false" data-k="portret">Portret</button>
+      </div>
+    </div>
+    <div class="cards" id="cards" aria-live="polite">
+      <article class="card"><h3>Mini</h3><p class="price" data-gezin="€ 155" data-portret="€ 115">€ 155</p><ul><li>45 min fotograferen</li><li data-gezin="5 foto's in hoge resolutie" data-portret="5 foto's in hoge resolutie">5 foto's in hoge resolutie</li><li>In kleur en zwart-wit</li></ul></article>
+      <article class="card hi"><h3>Standaard</h3><p class="price" data-gezin="€ 245" data-portret="€ 225">€ 245</p><ul><li>1,5 uur fotograferen</li><li data-gezin="15 foto's in hoge resolutie" data-portret="13 foto's in hoge resolutie">15 foto's in hoge resolutie</li><li>In kleur en zwart-wit</li></ul></article>
+      <article class="card"><h3>Premium</h3><p class="price" data-gezin="€ 345" data-portret="€ 325">€ 345</p><ul><li>1,5 tot 2 uur fotograferen</li><li data-gezin="28 foto's in hoge resolutie" data-portret="28 foto's in hoge resolutie">28 foto's in hoge resolutie</li><li>In kleur en zwart-wit</li></ul></article>
+    </div>
+    <p class="fine"><span id="pp">Prijs voor 4 personen; extra personen € 10 p.p.</span><span>Extra foto's € 4 per stuk · optioneel mini-album 15×15, 8 pagina's, € 50 · prijzen exclusief btw · reiskosten € 0,40 per km buiten 10 km van Bergen op Zoom.</span></p>
+  </div>
+</section>
+
+<section class="roll me" id="marilyn" aria-labelledby="h-me">
+  <div class="wrap split">
+    <div>
+      <h2 class="h2" id="h-me">Hi, ik ben <em>Marilyn</em></h2>
+      <div class="body">
+        <p class="lede">Ooit kreeg ik een spiegelreflexcamera voor mijn verjaardag. Vooral foto's van de kinderen maken vond ik geweldig.</p>
+        <p>Toen de kinderen groter werden, ben ik een vakopleiding fotografie van een jaar gaan doen. Daar ontdekte ik snel wat mijn hart sneller laat kloppen: mensen fotograferen. Het beste uit een ander halen geeft me energie.</p>
+        <p>Mis je een soort fotografie op deze pagina? Stuur me gerust een berichtje.</p>
+      </div>
+      <p class="sig">Liefs, Marilyn</p>
+    </div>
+    <figure class="ph"><img src="images/marilyn.jpg" width="1800" height="1682" loading="lazy" alt="Marilyn, de fotograaf van By M Fotografie, met haar camera op een kaneelkleurige achtergrond"></figure>
+  </div>
+  <div class="sweep" aria-hidden="true"></div>
+</section>
+
+<section aria-labelledby="h-faq">
+  <div class="wrap faq-grid">
+    <h2 class="h2" id="h-faq">Vragen, <em style="color:var(--cin)">eerlijk beantwoord</em></h2>
+    <div>
+      <details open><summary>Wat doen we bij slecht weer?</summary><p>Is het droog, dan gaat de shoot gewoon door. Bij regen kijken we of we naar binnen kunnen, bij jullie thuis of op een andere overdekte plek. Lukt dat niet, dan verplaatsen we de shoot.</p></details>
+      <details><summary>En als ik ziek ben?</summary><p>Overmacht. We maken een nieuwe afspraak zodra je je weer goed voelt. Zolang de afspraak niet definitief geannuleerd wordt, kost dat niets.</p></details>
+      <details><summary>Kun je een puistje wegwerken?</summary><p>Ja. Ik laat je er zo voordelig mogelijk uitzien, maar ik houd het natuurlijk en echt: geen smallere neuzen of alle rimpels weg.</p></details>
+      <details><summary>Krijg ik de RAW-bestanden?</summary><p>Nee. Ik selecteer de beste foto's en bewerk ze (kleur, compositie, belichting). Je ontvangt ze als jpg.</p></details>
+      <details><summary>Wanneer zijn mijn foto's klaar?</summary><p>Binnen een week deel ik de foto's in een online gallery. Na jouw selectie neem ik 1 à 2 weken om ze te bewerken.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="roll contact" id="contact" aria-labelledby="h-con">
+  <div class="wrap">
+    <div class="c-grid">
+      <div>
+        <h2 class="h2" id="h-con">Zullen we <em>iets vastleggen</em>?</h2>
+        <p class="lede" style="color:#CFC5B9">Stuur een appje of mail met je vraag, of om je shoot meteen te boeken.</p>
+        <dl class="c-list">
+          <div><dt>WhatsApp</dt><dd><a href="https://wa.me/31613710495">+31 6 1371 0495</a></dd></div>
+          <div><dt>Bellen</dt><dd><a href="tel:+31613710495">+31 6 1371 0495</a></dd></div>
+          <div><dt>E-mail</dt><dd><a href="mailto:info@by-m-fotografie.nl">info@by-m-fotografie.nl</a></dd></div>
+          <div><dt>Bereikbaar</dt><dd>Ma–vr 9:00–20:00 · za 10:00–14:00 · zo 12:00–14:00</dd></div>
+        </dl>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.8rem"><a class="btn btn-g" href="https://wa.me/31613710495">Stuur een appje</a><a class="btn btn-o" href="mailto:info@by-m-fotografie.nl">Mail</a></div>
+      </div>
+      <figure class="wide"><img src="images/gezin-zwart.jpg" width="1800" height="1200" loading="lazy" alt="Moeder met drie kinderen in zwarte shirts tegen een zwarte studioachtergrond"></figure>
+    </div>
+    <footer><span>© By M Fotografie · KVK 85422347</span><span>Voorbeeldpagina door TERA</span></footer>
+  </div>
+</section>
+</main>
+<nav class="mbar" aria-label="Snel contact"><a class="btn btn-g" href="https://wa.me/31613710495">WhatsApp</a><a class="btn btn-o" href="tel:+31613710495">Bellen</a></nav>
+<script>
+(function(){
+  var bs=document.querySelectorAll('.toggle button'),cards=document.getElementById('cards'),pp=document.getElementById('pp');
+  bs.forEach(function(b){b.addEventListener('click',function(){
+    var k=b.dataset.k;
+    bs.forEach(function(o){o.setAttribute('aria-pressed',o===b?'true':'false')});
+    cards.querySelectorAll('[data-'+k+']').forEach(function(el){el.textContent=el.getAttribute('data-'+k)});
+    pp.textContent=k==='gezin'?'Prijs voor 4 personen; extra personen € 10 p.p.':'Prijs voor 1 persoon; extra personen € 7,50 p.p.';
+    cards.classList.remove('shift');void cards.offsetWidth;cards.classList.add('shift');
+  })});
+})();
+</script>
+</body>
+</html>
