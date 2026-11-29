@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta name="googlebot" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FlexCleaners · Schoonmaakbedrijf in Breda</title>
+<meta name="description" content="FlexCleaners in Breda: schoonmaak voor bedrijfspanden en woningen, glasbewassing, gevel, dak en goot, en huishoudelijke ondersteuning via WMO, PGB of WLZ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Rose:wght@500;700&family=Gothic+A1:wght@400;500;700&family=Zilla+Slab:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0E1A1C; --ink-2:#1B2B2E; --teal:#1F9E86; --teal-d:#137A67; --sky:#2BA3DB; --bone:#F4F6F3; --bone-2:#E4EAE5; --muted:#4D5C5E; --white:#fff;
+  --grad:linear-gradient(100deg,#1FB57F 0%,#25A9A6 45%,#2BA3DB 100%);
+  --display:"Red Rose",system-ui,sans-serif; --text:"Gothic A1",system-ui,sans-serif; --serif:"Zilla Slab",Georgia,serif;
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--text);background:var(--bone);color:var(--ink);font-size:17px;line-height:1.65;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+::selection{background:var(--teal);color:#fff}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1;letter-spacing:-.025em;text-wrap:balance}
+h2{font-size:clamp(2.3rem,5vw,4rem)}
+h2 em,h1 em{font-family:var(--serif);font-style:italic;font-weight:600;letter-spacing:-.01em}
+.lead{font-size:clamp(1.05rem,1.4vw,1.18rem);color:var(--muted);max-width:56ch}
+.btn{display:inline-flex;align-items:center;gap:.55em;font-family:var(--display);font-weight:700;font-size:1.05rem;text-decoration:none;padding:.85em 1.4em;border-radius:999px;transition:transform .2s var(--ease),background .2s,color .2s}
+.btn svg{width:1.15em;height:1.15em;flex:none}
+.btn-ink{background:var(--ink);color:#fff}
+.btn-ink:hover{background:var(--teal-d);transform:translateY(-2px)}
+.btn-line{border:2px solid var(--ink);color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:#fff}
+.btn-white{background:#fff;color:var(--ink)}
+.btn-white:hover{transform:translateY(-2px)}
+
+/* NAV */
+.nav{position:absolute;top:0;left:0;right:0;z-index:5;padding:18px 0}
+.nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.logo{background:#fff;border-radius:16px;padding:8px 12px;box-shadow:0 6px 20px rgba(14,26,28,.18)}
+.logo img{height:52px;width:auto}
+.nav-r{display:flex;gap:10px;align-items:center}
+.nav-r a.tel{background:rgba(255,255,255,.92);color:var(--ink);text-decoration:none;font-weight:700;padding:.6em 1.1em;border-radius:999px;font-size:.95rem}
+
+/* HERO */
+.hero{position:relative;background:var(--ink)}
+.hero-photo{position:relative;height:clamp(380px,40vw,600px);overflow:hidden}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:57% 70%;animation:settle .6s var(--ease) both}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,26,28,.35),rgba(14,26,28,0) 30%,rgba(14,26,28,0) 70%,rgba(14,26,28,.55))}
+.hero-tag{position:absolute;z-index:2;right:max(20px,calc((100% - 1240px)/2));bottom:28px;display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.hero-tag span{background:#fff;color:var(--ink);font-weight:700;font-size:.88rem;padding:.45em .95em;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.2)}
+.hero-band{background:var(--bone);padding:0 0 clamp(48px,6vw,80px)}
+.hero-band .wrap{display:grid;grid-template-columns:1.35fr .65fr;gap:clamp(24px,4vw,64px);align-items:end}
+.hero h1{font-size:clamp(3.4rem,9.4vw,8.4rem);line-height:.88;margin-top:-.42em;position:relative;z-index:3;color:var(--ink);animation:rise .5s var(--ease) both}
+.hero h1 .w{background:var(--bone);padding:0 .12em 0 0;border-radius:0 .12em 0 0}
+.hero h1 em{color:var(--teal-d)}
+.hero-side{padding-top:28px}
+.hero-side p{color:var(--muted);font-size:1.08rem}
+.hero-side .ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.hours-line{margin-top:16px;font-size:.92rem;color:var(--muted)}
+.hours-line b{color:var(--ink)}
+@keyframes rise{from{transform:translateY(12px)}to{transform:none}}
+@keyframes settle{from{transform:scale(1.05)}to{transform:none}}
+
+/* AGREEMENT */
+.deal{padding:clamp(56px,8vw,112px) 0}
+.deal-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(28px,5vw,80px);align-items:center}
+.frame{background:var(--grad);padding:6px;border-radius:34px;box-shadow:0 24px 48px -24px rgba(14,26,28,.35)}
+.frame-in{background:#fff;border-radius:29px;padding:clamp(24px,3.6vw,48px);height:100%}
+.card-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;border-bottom:2px solid var(--ink);padding-bottom:14px}
+.card-head h3{font-size:clamp(1.6rem,2.6vw,2.2rem)}
+.card-head span{font-size:.86rem;color:var(--muted);font-weight:700}
+.promises{list-style:none;margin-top:10px}
+.promises li{display:grid;grid-template-columns:34px 1fr;gap:14px;padding:14px 0;border-bottom:1px dashed var(--bone-2);align-items:start}
+.promises b{display:block;font-family:var(--display);font-size:1.15rem;line-height:1.2}
+.promises small{display:block;color:var(--muted);font-size:.95rem;margin-top:3px}
+.box{width:30px;height:30px;border-radius:9px;border:2px solid var(--ink);display:grid;place-items:center;margin-top:1px}
+.box svg{width:20px;height:20px}
+.box path{stroke:var(--teal-d);stroke-width:3.4;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:30;stroke-dashoffset:0}
+.deal.go .box path{animation:tick .45s var(--ease) both}
+.deal.go li:nth-child(2) path{animation-delay:.12s}.deal.go li:nth-child(3) path{animation-delay:.24s}.deal.go li:nth-child(4) path{animation-delay:.36s}.deal.go li:nth-child(5) path{animation-delay:.48s}.deal.go li:nth-child(6) path{animation-delay:.6s}
+@keyframes tick{from{stroke-dashoffset:30}to{stroke-dashoffset:0}}
+.sign{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-top:22px;flex-wrap:wrap}
+.sign .name{font-family:var(--serif);font-style:italic;font-weight:600;font-size:2rem;line-height:1;color:var(--ink);border-bottom:2px solid var(--ink);padding:0 24px 6px 0}
+.sign small{display:block;color:var(--muted);font-size:.85rem;margin-top:6px}
+.stamp{font-family:var(--display);font-weight:700;font-size:.82rem;text-transform:uppercase;letter-spacing:.06em;color:var(--teal-d);border:2px solid var(--teal-d);border-radius:10px;padding:6px 10px;transform:rotate(-4deg);text-align:center;line-height:1.25}
+
+/* BOARDS */
+.boards{background:var(--ink);color:#E6EEEC;padding:clamp(64px,9vw,120px) 0}
+.boards h2{color:#fff;max-width:16ch}
+.boards .lead{color:#AFC0BD;margin-top:14px}
+.board-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
+.bframe{background:var(--grad);padding:4px;border-radius:28px;clip-path:inset(0 0 0 0 round 28px)}
+.boards.go .bframe{animation:wipe .7s var(--ease) both}
+.boards.go .bframe:nth-child(2){animation-delay:.1s}.boards.go .bframe:nth-child(3){animation-delay:.2s}
+@keyframes wipe{from{clip-path:inset(0 100% 0 0 round 28px)}to{clip-path:inset(0 0 0 0 round 28px)}}
+.board{background:var(--ink-2);border-radius:24px;padding:28px 26px 30px;height:100%;display:flex;flex-direction:column}
+.board .ico{width:54px;height:54px;color:#7FE0C7}
+.board h3{font-size:2rem;color:#fff;margin-top:18px}
+.board ul{list-style:none;margin-top:16px;display:grid;gap:0}
+.board li{padding:12px 0;border-top:1px solid rgba(255,255,255,.12);font-weight:500;color:#fff}
+.board li small{display:block;font-weight:400;color:#AFC0BD;font-size:.9rem}
+.board .who{margin-top:auto;padding-top:18px;font-size:.9rem;color:#AFC0BD}
+
+/* PROOF */
+.proof{padding:clamp(64px,9vw,120px) 0}
+.proof-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,5vw,72px);align-items:center}
+.proof-img{border-radius:28px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(14,26,28,.5)}
+.proof-img img{width:100%;height:auto}
+.proof-meta{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin-top:26px;font-size:.98rem}
+.proof-meta dt{font-weight:700}
+.proof-meta dd{color:var(--muted)}
+
+/* ROUTE */
+.route{background:#fff;padding:clamp(64px,9vw,120px) 0}
+.route-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(28px,5vw,80px);align-items:start}
+.route-photo{border-radius:28px;overflow:hidden;position:sticky;top:24px}
+.route-photo img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:78% 40%}
+.route-photo figcaption{background:var(--ink);color:#fff;font-size:.88rem;padding:12px 18px}
+.quote{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(1.3rem,2vw,1.6rem);line-height:1.35;margin-top:22px;max-width:30ch}
+.quote span{display:block;font-family:var(--text);font-style:normal;font-size:.9rem;color:var(--muted);margin-top:10px}
+.line{list-style:none;margin-top:36px;position:relative;padding-left:44px}
+.line::before{content:"";position:absolute;left:13px;top:8px;bottom:8px;width:3px;background:var(--bone-2)}
+.line::after{content:"";position:absolute;left:13px;top:8px;width:3px;height:calc(100% - 16px);background:var(--grad);transform-origin:top;transform:scaleY(1)}
+.route.go .line::after{animation:grow .9s var(--ease) both}
+@keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+.line li{position:relative;padding-bottom:26px}
+.line li::before{content:"";position:absolute;left:-39px;top:6px;width:19px;height:19px;border-radius:50%;background:#fff;border:3px solid var(--teal);z-index:1}
+.line b{font-family:var(--display);font-size:1.8rem;line-height:1;display:block}
+.line p{color:var(--muted);margin-top:6px;max-width:48ch}
+
+/* VOICES */
+.voices{padding:clamp(64px,9vw,120px) 0}
+.v-head{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:end}
+.rating{display:flex;align-items:center;gap:16px;background:#fff;border-radius:22px;padding:16px 22px;box-shadow:0 10px 30px -18px rgba(14,26,28,.4)}
+.rating b{font-family:var(--display);font-size:3.2rem;line-height:1;color:var(--teal-d)}
+.rating span{font-size:.92rem;color:var(--muted);line-height:1.35}
+.v-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.v{background:#fff;border-radius:24px;padding:28px 26px;display:flex;flex-direction:column;gap:18px;border:1px solid var(--bone-2)}
+.v p{font-size:1.06rem}
+.v .who{margin-top:auto;font-size:.9rem;color:var(--muted);border-top:1px solid var(--bone-2);padding-top:14px}
+.v .who b{color:var(--ink);display:block}
+.v-google{margin-top:18px;background:var(--ink);color:#E6EEEC;border-radius:24px;padding:24px 28px;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}
+.v-google strong{font-family:var(--display);font-size:1.3rem;color:#fff}
+.v-google span{color:#AFC0BD}
+
+/* WMO */
+.wmo{padding:0 0 clamp(64px,9vw,120px)}
+.wmo-in{background:var(--grad);border-radius:34px;padding:clamp(28px,4.5vw,60px);display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center;color:var(--ink)}
+.wmo h2{font-size:clamp(2rem,4vw,3.2rem)}
+.wmo p{margin-top:12px;max-width:52ch;font-weight:500}
+.pills{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+.pills span{font-family:var(--display);font-weight:700;font-size:clamp(1.6rem,3vw,2.4rem);background:#fff;border-radius:999px;padding:.2em .8em}
+
+/* CONTACT */
+.contact{background:var(--ink);color:#E6EEEC;padding:clamp(64px,9vw,112px) 0 36px}
+.c-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(28px,5vw,72px)}
+.contact h2{color:#fff;font-size:clamp(2.6rem,6vw,5rem)}
+.contact h2 em{color:#7FE0C7}
+.c-list{margin-top:30px;display:grid;gap:0}
+.c-list a,.c-list div{display:grid;grid-template-columns:130px 1fr;gap:16px;padding:16px 0;border-top:1px solid rgba(255,255,255,.14);text-decoration:none}
+.c-list span{color:#AFC0BD;font-size:.92rem}
+.c-list strong{color:#fff;font-weight:500}
+.c-list a:hover strong{color:#7FE0C7}
+.c-hours{background:var(--ink-2);border-radius:24px;padding:28px;align-self:start}
+.c-hours h3{color:#fff;font-size:1.6rem;margin-bottom:12px}
+.c-hours table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.c-hours td{padding:9px 0;border-top:1px solid rgba(255,255,255,.1)}
+.c-hours td:last-child{text-align:right;color:#fff}
+.c-hours p{margin-top:14px;font-size:.88rem;color:#AFC0BD}
+.c-hours .btn{margin-top:20px}
+.foot{margin-top:56px;padding-top:22px;border-top:1px solid rgba(255,255,255,.14);display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;font-size:.86rem;color:#AFC0BD}
+.foot .logo{box-shadow:none;padding:6px 10px}
+.foot .logo img{height:40px}
+
+@media (max-width:900px){
+  .hero-photo{height:58vh;min-height:360px}
+  .hero-photo img{object-position:58% 70%}
+  .hero-band .wrap,.deal-grid,.proof-grid,.route-grid,.c-grid,.wmo-in{grid-template-columns:1fr}
+  .board-grid,.v-grid{grid-template-columns:1fr}
+  .v-head{grid-template-columns:1fr}
+  .route-photo{position:static}
+  .pills{justify-content:flex-start}
+  .logo img{height:42px}
+  .hero-tag{left:20px;right:20px;justify-content:flex-start;bottom:auto;top:96px}
+  .hero-tag span{font-size:.8rem}
+  .c-list a,.c-list div{grid-template-columns:1fr;gap:2px}
+}
+@media (max-width:420px){ .nav-r a.tel{font-size:.85rem;padding:.55em .9em} }
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="hero" id="top">
+  <nav class="nav" aria-label="Hoofdmenu">
+    <div class="wrap">
+      <a class="logo" href="#top" aria-label="FlexCleaners, naar boven"><img src="images/logo.jpg" alt="FlexCleaners" width="700" height="308"></a>
+      <div class="nav-r"><a class="tel" href="tel:+31851304599">085 130 45 99</a></div>
+    </div>
+  </nav>
+  <div class="hero-photo">
+    <img src="images/team-van-office.jpg" alt="De eigenaresse van FlexCleaners in een blauw FlexCleaners-shirt naast de bedrijfsbus, voor het kantoor aan de Lijndonk in Breda" width="2000" height="543" fetchpriority="high">
+    <div class="hero-tag" aria-hidden="true"><span>Zakelijk</span><span>Particulier</span><span>WMO · PGB · WLZ</span></div>
+  </div>
+  <div class="hero-band">
+    <div class="wrap">
+      <h1><span class="w">Afspraak</span><br>is <em>afspraak</em>.</h1>
+      <div class="hero-side">
+        <p>Schoonmaakbedrijf uit Breda voor bedrijfspanden én woningen. We komen eerst langs, maken een plan op maat en houden ons eraan.</p>
+        <div class="ctas">
+          <a class="btn btn-ink" href="mailto:contact@flexcleaners.nl?subject=Offerte%20aanvragen">Vraag een offerte</a>
+          <a class="btn btn-line" href="tel:+31851304599">Bel ons</a>
+        </div>
+        <p class="hours-line"><b>Kantoor:</b> ma–do 9–17, vr 9–16</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="deal" id="afspraak" aria-labelledby="deal-h">
+  <div class="wrap deal-grid">
+    <div>
+      <h2 id="deal-h">Dit spreken we met u af.</h2>
+      <p class="lead" style="margin-top:16px">Betrouwbaarheid, kwaliteit, een persoonlijke benadering en flexibiliteit. Geen losse woorden, maar zo werken we elke week.</p>
+    </div>
+    <div class="frame">
+      <div class="frame-in">
+        <div class="card-head"><h3>De afspraak</h3><span>FlexCleaners · Breda</span></div>
+        <ul class="promises">
+          <li><span class="box"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><b>Eerst langs, dan een plan</b><small>We brengen de situatie ter plekke in kaart en stellen een schoonmaakplan op maat op.</small></div></li>
+          <li><span class="box"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><b>Korte lijnen</b><small>Snel schakelen als uw wensen veranderen.</small></div></li>
+          <li><span class="box"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><b>Eén vast aanspreekpunt</b><small>Met support via WhatsApp.</small></div></li>
+          <li><span class="box"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><b>Op tijd</b><small>Klanten noemen het zelf: afspraken worden nagekomen.</small></div></li>
+          <li><span class="box"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><b>Duurzaam schoon</b><small>Hoogwaardige schoonmaakmiddelen en duurzame methoden.</small></div></li>
+          <li><span class="box"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><b>Eerlijk zakendoen</b><small>Ondertekenaar van de Code Verantwoordelijk Marktgedrag.</small></div></li>
+        </ul>
+        <div class="sign">
+          <div><div class="name">Selina Ligero</div><small>Eigenaresse FlexCleaners</small></div>
+          <div class="stamp">Afspraak<br>is afspraak</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="boards" id="diensten" aria-labelledby="boards-h">
+  <div class="wrap">
+    <h2 id="boards-h">Wat we voor u schoonmaken</h2>
+    <p class="lead">Periodiek onderhoud, een eenmalige grote schoonmaak of specialistisch werk. Binnen en buiten.</p>
+    <div class="board-grid">
+      <div class="bframe"><div class="board">
+        <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><path d="M8 42V10l16-4v36M24 14l16 5v23M4 42h40"/><path d="M13 16h5M13 23h5M13 30h5M29 24h5M29 31h5"/></svg>
+        <h3>Zakelijk</h3>
+        <ul>
+          <li>Algemene schoonmaak bedrijfspanden<small>Kantoren en panden, periodiek</small></li>
+          <li>Opleveringsschoonmaak<small>Na verbouwing of verhuizing</small></li>
+          <li>Specialistisch vloeronderhoud</li>
+        </ul>
+        <p class="who">Van één kantoor tot een plan voor 25 panden.</p>
+      </div></div>
+      <div class="bframe"><div class="board">
+        <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><path d="M6 22L24 7l18 15M10 19v23h28V19"/><path d="M20 42V30h8v12"/></svg>
+        <h3>Thuis</h3>
+        <ul>
+          <li>Particuliere schoonmaak<small>Elke week een schoon huis</small></li>
+          <li>Huishoudelijke ondersteuning<small>Via de WMO, het PGB of de WLZ</small></li>
+        </ul>
+        <p class="who">Met een werkschema op maat en één vast aanspreekpunt.</p>
+      </div></div>
+      <div class="bframe"><div class="board">
+        <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="32" height="32" rx="2"/><path d="M24 8v32M8 24h32"/><path d="M30 14l-6 6" stroke-linecap="round"/></svg>
+        <h3>Buiten</h3>
+        <ul>
+          <li>Glasbewassing</li>
+          <li>Gevelreiniging</li>
+          <li>Dak- en gootonderhoud</li>
+        </ul>
+        <p class="who">Zodat ook de buitenkant klopt.</p>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<section class="proof" aria-labelledby="proof-h">
+  <div class="wrap proof-grid">
+    <figure class="proof-img"><img src="images/voor-na-lunchroom.jpg" alt="Voor- en na-foto van de keuken van lunchroom Anne&amp;Max aan de Veemarktstraat in Breda, links vuil, rechts schoon" width="1400" height="1400" loading="lazy"></figure>
+    <div>
+      <h2 id="proof-h">Het verschil, zwart op wit.</h2>
+      <p class="lead" style="margin-top:16px">Een eigen klus van FlexCleaners: de keuken van een lunchroom in hartje Breda. Links hoe we hem aantroffen, rechts hoe we hem achterlieten.</p>
+      <dl class="proof-meta">
+        <dt>Klant</dt><dd>Lunchroom Anne&amp;Max</dd>
+        <dt>Waar</dt><dd>Veemarktstraat 44, Breda</dd>
+        <dt>Foto</dt><dd>FlexCleaners zelf</dd>
+      </dl>
+      <a class="btn btn-ink" style="margin-top:28px" href="mailto:contact@flexcleaners.nl?subject=Offerte%20aanvragen">Zo'n resultaat ook voor u?</a>
+    </div>
+  </div>
+</section>
+
+<section class="route" aria-labelledby="route-h">
+  <div class="wrap route-grid">
+    <figure class="route-photo">
+      <img src="images/aan-de-deur.jpg" alt="Medewerker van FlexCleaners in het blauwe bedrijfsshirt bij de voordeur van een pand" width="1400" height="933" loading="lazy">
+      <figcaption>Het team van FlexCleaners, herkenbaar aan het blauwe shirt.</figcaption>
+    </figure>
+    <div>
+      <h2 id="route-h">Wie er achter Flex zit</h2>
+      <p class="quote">"Niet alleen schoonmaken, maar ook een blijvende impact maken, op de werkplek én in de samenleving."<span>Selina Ligero, oprichtster</span></p>
+      <ol class="line">
+        <li><b>2012</b><p>Als bijbaan tijdens haar studie begint Selina in de schoonmaak. Ze groeit door naar objectleider.</p></li>
+        <li><b>2015</b><p>Ze start haar eigen schoonmaakbedrijf. Binnen vijf maanden neemt ze de eerste twee medewerkers aan; het groeit uit tot 42 mensen.</p></li>
+        <li><b>2023</b><p>Een herstart onder een nieuwe naam: FlexCleaners, met hetzelfde concept en betere processen.</p></li>
+        <li><b>2024</b><p>FlexCleaners ondertekent de Code Verantwoordelijk Marktgedrag.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="voices" aria-labelledby="voices-h">
+  <div class="wrap">
+    <div class="v-head">
+      <h2 id="voices-h">Wat klanten merken</h2>
+      <div class="rating"><b>4,9</b><span>op Google<br>uit 20 reviews</span></div>
+    </div>
+    <div class="v-grid">
+      <div class="v"><p>Moeten ze heel snel iets geregeld hebben, dan reageert FlexCleaners meteen en denkt in oplossingen. Snel schakelen is geen probleem.</p><div class="who"><b>Noortje Duffhues</b>Bungalowpark Landgoed Zandleij</div></div>
+      <div class="v"><p>Elke week is het huis in een paar uur weer schoon. Altijd op tijd, een werkschema op maat en één vast aanspreekpunt.</p><div class="who"><b>Marjolein de Rooij</b>Particuliere klant</div></div>
+      <div class="v"><p>Het begon met twee keer per week het kantoor. Het groeide uit tot een schoonmaakplan voor 25 panden, met was- en beddenservice.</p><div class="who"><b>Freek Flipsen</b>Technical Project Services</div></div>
+    </div>
+    <div class="v-google"><strong>Op Google samengevat</strong><span>Selina stuurt haar team goed aan</span><span>Afspraken worden nagekomen</span><span>Flexibel en goede communicatie</span><span>Op tijd</span></div>
+    <p style="margin-top:12px;font-size:.85rem;color:var(--muted)">De drie reacties hierboven staan op de site van FlexCleaners en zijn ingekort.</p>
+  </div>
+</section>
+
+<section class="wmo" aria-labelledby="wmo-h">
+  <div class="wrap">
+    <div class="wmo-in">
+      <div>
+        <h2 id="wmo-h">Hulp in huis, vergoed</h2>
+        <p>Heeft u een indicatie voor huishoudelijke ondersteuning? FlexCleaners helpt u via de WMO, met een PGB of vanuit de WLZ.</p>
+      </div>
+      <div class="pills" aria-label="Regelingen"><span>WMO</span><span>PGB</span><span>WLZ</span></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="contact" id="contact" aria-labelledby="contact-h">
+  <div class="wrap">
+    <div class="c-grid">
+      <div>
+        <h2 id="contact-h">Plan een <em>afspraak</em>.</h2>
+        <div class="c-list">
+          <a href="tel:+31851304599"><span>Telefoon</span><strong>085 130 45 99</strong></a>
+          <a href="https://wa.me/31643099408"><span>WhatsApp</span><strong>+31 6 43099408</strong></a>
+          <a href="mailto:contact@flexcleaners.nl"><span>E-mail</span><strong>contact@flexcleaners.nl</strong></a>
+          <a href="https://www.google.com/maps/place/?q=place_id:ChIJFzts-r3Zj0cRdy2c3X_I9JU" target="_blank" rel="noopener"><span>Bezoekadres</span><strong>Lijndonk 4, 4825 BG Breda (op afspraak)</strong></a>
+        </div>
+      </div>
+      <div class="c-hours">
+        <h3>Openingstijden</h3>
+        <table>
+          <tr><td>Maandag t/m donderdag</td><td>09:00 – 17:00</td></tr>
+          <tr><td>Vrijdag</td><td>09:00 – 16:00</td></tr>
+          <tr><td>Weekend</td><td>Gesloten</td></tr>
+        </table>
+        <p>Op feestdagen zijn we gesloten.</p>
+        <a class="btn btn-white" href="mailto:contact@flexcleaners.nl?subject=Offerte%20aanvragen">Vraag een offerte</a>
+      </div>
+    </div>
+    <div class="foot">
+      <span class="logo"><img src="images/logo.jpg" alt="FlexCleaners" width="700" height="308" loading="lazy"></span>
+      <span>FlexCleaners · dochteronderneming van Selina Ligero B.V. · KvK 86496662</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  if(!('IntersectionObserver' in window)) return;
+  document.querySelectorAll('.deal,.boards,.route').forEach(function(el){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){el.classList.add('go');io.disconnect()}})},{threshold:.25});
+    io.observe(el);
+  });
+})();
+</script>
+</body>
+</html>
