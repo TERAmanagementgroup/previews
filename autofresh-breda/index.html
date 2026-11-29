@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta name="googlebot" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AutoFresh Breda · Auto poetsen, interieurreiniging en polijsten</title>
+<meta name="description" content="AutoFresh in Breda: interieurreiniging, exterieur, polijsten en keramische coating. Nu korting op alle pakketten. Plan via WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tomorrow:ital,wght@0,600;0,800;1,800&family=Titillium+Web:wght@400;600;700&family=Martian+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#0A0F1A; --night-2:#121A2B; --night-3:#1A2438; --cobalt:#0A4BF0; --cobalt-l:#5B8CFF; --wa:#25D366; --foam:#F3F6FB; --line:rgba(255,255,255,.12);
+  --t1:#fff; --t2:#B7C2D6; --ink:#0A0F1A; --muted:#4B5568;
+  --display:"Tomorrow",system-ui,sans-serif; --text:"Titillium Web",system-ui,sans-serif; --mono:"Martian Mono",ui-monospace,monospace;
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--text);background:var(--night);color:var(--t2);font-size:18px;line-height:1.6;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+::selection{background:var(--cobalt);color:#fff}
+:focus-visible{outline:3px solid var(--cobalt-l);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--display);font-weight:800;line-height:.95;letter-spacing:-.02em;color:var(--t1);text-transform:uppercase;text-wrap:balance}
+h2{font-size:clamp(2.2rem,5vw,4.2rem)}
+.lead{font-size:clamp(1.05rem,1.4vw,1.2rem);max-width:54ch}
+.btn{display:inline-flex;align-items:center;gap:.55em;font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:.98rem;letter-spacing:.02em;text-decoration:none;padding:.9em 1.35em;border-radius:6px;transition:transform .2s var(--ease),background .2s}
+.btn svg{width:1.2em;height:1.2em;flex:none}
+.btn-wa{background:var(--wa);color:#05240F}
+.btn-wa:hover{background:#3fe07d;transform:translateY(-2px)}
+.btn-out{border:2px solid rgba(255,255,255,.5);color:#fff}
+.btn-out:hover{background:rgba(255,255,255,.1)}
+.btn-white{background:#fff;color:var(--ink)}
+.btn-white:hover{transform:translateY(-2px)}
+
+/* HERO */
+.hero{position:relative;min-height:min(100svh,900px);display:grid;overflow:hidden;background:var(--night)}
+.hero-photo{position:absolute;inset:0 0 0 34%;overflow:hidden}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 55%;animation:settle .6s var(--ease) both}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--night) 0,rgba(10,15,26,0) 30%),linear-gradient(0deg,rgba(10,15,26,.6),rgba(10,15,26,0) 35%)}
+.slash{position:relative;z-index:2;width:min(780px,64%);background:var(--cobalt);clip-path:polygon(0 0,100% 0,78% 100%,0 100%);padding:28px max(20px,calc((100vw - 1240px)/2)) 56px;display:flex;flex-direction:column;animation:slide .5s var(--ease) both}
+.slash-in{max-width:520px;display:flex;flex-direction:column;height:100%}
+.nav{display:flex;align-items:center;gap:22px}
+.mark{font-family:var(--display);font-weight:800;color:#fff;text-transform:uppercase;line-height:.85;font-size:1.35rem;text-decoration:none;letter-spacing:-.01em}
+.mark small{display:block;font-family:var(--mono);font-size:.55rem;letter-spacing:.3em;font-weight:400;margin-top:4px;opacity:.85}
+.nav a.lnk{color:#DDE6FF;text-decoration:none;font-weight:600;font-size:.98rem}
+.nav a.lnk:hover{color:#fff}
+.hero-main{margin-top:auto;padding-top:40px}
+.chip{display:inline-flex;gap:10px;align-items:center;background:rgba(10,15,26,.28);color:#fff;border-radius:999px;padding:6px 14px 6px 8px;font-weight:600;font-size:.95rem}
+.chip b{background:#fff;color:var(--cobalt);border-radius:999px;padding:1px 10px;font-family:var(--display)}
+.hero h1{font-size:clamp(3.2rem,7.4vw,6.8rem);margin-top:22px;line-height:.9}
+.hero h1 span{display:block;color:var(--night)}
+.hero p.sub{color:#E3EAFF;margin-top:20px;max-width:40ch;font-size:1.12rem}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.deal{position:absolute;z-index:3;right:max(20px,calc((100vw - 1240px)/2));bottom:32px;background:#fff;color:var(--ink);border-radius:8px;padding:14px 18px;font-family:var(--display);font-weight:800;text-transform:uppercase;line-height:1.05;font-size:1.2rem;box-shadow:0 14px 34px -12px rgba(0,0,0,.6)}
+.deal small{display:block;font-family:var(--mono);font-weight:400;font-size:.68rem;letter-spacing:.06em;color:var(--muted);text-transform:none;margin-top:4px}
+@keyframes settle{from{transform:scale(1.05)}to{transform:none}}
+@keyframes slide{from{transform:translateX(-14px)}to{transform:none}}
+
+/* SLIDER */
+.diff{padding:clamp(72px,10vw,128px) 0}
+.diff-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(28px,5vw,80px);align-items:center}
+.diff .lead{margin-top:18px}
+.facts{margin-top:28px;display:grid;gap:0;border-top:1px solid var(--line)}
+.facts div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.facts span{font-family:var(--mono);font-size:.82rem;color:var(--t1)}
+.ba{position:relative;aspect-ratio:4/5;border-radius:10px;overflow:hidden;background:var(--night-2);touch-action:pan-y;user-select:none;max-width:620px;justify-self:end;width:100%}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba .after{clip-path:inset(0 0 0 var(--p,50%))}
+.ba .handle{position:absolute;top:0;bottom:0;left:var(--p,50%);width:0;pointer-events:none}
+.ba .handle::before{content:"";position:absolute;top:0;bottom:0;left:-3px;width:6px;background:var(--cobalt);transform:skewX(-8deg);box-shadow:0 0 0 1px rgba(255,255,255,.4)}
+.ba .knob{position:absolute;top:50%;left:0;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;background:var(--cobalt);border:3px solid #fff;display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.45)}
+.ba .knob svg{width:26px;height:26px}
+.ba .lab{position:absolute;top:16px;font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:1rem;padding:6px 12px;border-radius:4px;background:rgba(10,15,26,.8);color:#fff}
+.ba .lab.l{left:16px}.ba .lab.r{right:16px;background:var(--cobalt)}
+.ba{cursor:ew-resize}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;pointer-events:none}
+.ba input:focus-visible+.handle .knob{outline:3px solid #fff;outline-offset:4px}
+.ba-cap{font-size:.88rem;margin-top:12px;max-width:620px;justify-self:end;width:100%}
+
+/* PRICE BOARD */
+.board{position:relative;padding:clamp(72px,10vw,128px) 0;background:var(--night-2)}
+.board::before{content:"";position:absolute;left:0;right:0;top:-1px;height:70px;background:var(--night);clip-path:polygon(0 0,100% 0,100% 0,0 100%)}
+.board-head{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:end}
+.sale{font-family:var(--display);font-weight:800;text-transform:uppercase;background:var(--cobalt);color:#fff;padding:10px 16px;border-radius:6px;transform:rotate(-3deg);font-size:1.1rem}
+.menu{list-style:none;margin-top:44px;border-top:2px solid var(--cobalt)}
+.row{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1.6fr) 110px 190px 56px;gap:20px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
+.board.go .row{animation:rowin .5s var(--ease) both}
+.board.go .row:nth-child(2){animation-delay:.06s}.board.go .row:nth-child(3){animation-delay:.12s}.board.go .row:nth-child(4){animation-delay:.18s}.board.go .row:nth-child(5){animation-delay:.24s}.board.go .row:nth-child(6){animation-delay:.3s}.board.go .row:nth-child(7){animation-delay:.36s}.board.go .row:nth-child(8){animation-delay:.42s}
+@keyframes rowin{from{transform:translateY(10px)}to{transform:none}}
+.row h3{font-size:clamp(1.2rem,2vw,1.6rem);line-height:1}
+.row h3 small{display:block;font-family:var(--text);text-transform:none;font-weight:600;font-size:.85rem;color:var(--cobalt-l);letter-spacing:0;margin-bottom:4px}
+.row p{font-size:.98rem}
+.dur{font-family:var(--mono);font-size:.78rem;color:var(--t1)}
+.price{text-align:right;font-family:var(--mono)}
+.price s{display:block;font-size:.85rem;color:#8B97AD}
+.price b{font-family:var(--display);font-weight:800;font-size:2rem;color:#fff;line-height:1}
+.price em{display:block;font-style:normal;font-size:.68rem;color:var(--cobalt-l);letter-spacing:.06em}
+.price .op{font-family:var(--display);font-size:1.1rem;color:#fff;text-transform:uppercase;font-weight:800}
+.row.top{background:linear-gradient(90deg,rgba(10,75,240,.22),rgba(10,75,240,0));padding-left:14px;margin-left:-14px;border-radius:6px}
+.wa-mini{width:48px;height:48px;border-radius:8px;background:var(--wa);display:grid;place-items:center;color:#05240F;justify-self:end}
+.wa-mini svg{width:22px;height:22px}
+.wa-mini:hover{background:#3fe07d}
+.board-note{margin-top:18px;font-size:.9rem}
+
+/* CHAT */
+.chat-sec{padding:clamp(72px,10vw,128px) 0}
+.chat-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,80px);align-items:center}
+.phone{justify-self:center;width:min(360px,100%);background:#0E1524;border:2px solid #2A3550;border-radius:34px;padding:14px;box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
+.phone-top{display:flex;align-items:center;gap:10px;background:#1F2C33;border-radius:22px 22px 0 0;padding:12px 14px;color:#fff;font-weight:700}
+.avatar{width:34px;height:34px;border-radius:50%;background:var(--cobalt);display:grid;place-items:center;font-family:var(--display);font-size:.8rem}
+.phone-top small{display:block;font-weight:400;font-size:.75rem;color:#9FB0A8}
+.phone-body{background:#0B141A;border-radius:0 0 22px 22px;padding:18px 12px 22px;display:grid;gap:12px;min-height:380px;align-content:start;background-image:radial-gradient(rgba(255,255,255,.04) 1px,transparent 1px);background-size:14px 14px}
+.bub{max-width:82%;padding:10px 13px;border-radius:12px;font-size:.96rem;line-height:1.4;color:#E9EDEF}
+.bub.me{justify-self:end;background:#005C4B;border-top-right-radius:2px}
+.bub.them{justify-self:start;background:#202C33;border-top-left-radius:2px}
+.bub .ph{display:block;width:100%;height:104px;border-radius:8px;margin-bottom:8px;background:#2B3B44}
+.bub .ph svg{width:100%;height:100%}
+.bub time{display:block;text-align:right;font-size:.7rem;color:#8EA3AE;margin-top:3px}
+.chat-sec.go .bub{animation:pop .3s var(--ease) both}
+.chat-sec.go .bub:nth-child(2){animation-delay:.15s}.chat-sec.go .bub:nth-child(3){animation-delay:.3s}.chat-sec.go .bub:nth-child(4){animation-delay:.45s}
+@keyframes pop{from{transform:scale(.96) translateY(6px)}to{transform:none}}
+.steps{list-style:none;margin-top:28px;counter-reset:s}
+.steps li{display:grid;grid-template-columns:44px 1fr;gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+.steps li::before{counter-increment:s;content:counter(s);width:36px;height:36px;border-radius:6px;background:var(--cobalt);color:#fff;font-family:var(--display);font-weight:800;display:grid;place-items:center}
+.steps b{color:#fff;display:block;font-size:1.08rem}
+
+/* LAK */
+.lak{position:relative;background:var(--foam);color:var(--muted);padding:clamp(72px,10vw,128px) 0;overflow:hidden}
+.lak h2{color:var(--ink)}
+.lak-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,5vw,80px);align-items:center}
+.lak-photo{position:relative;border-radius:10px;overflow:visible}
+.lak-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:10px}
+.tag{position:absolute;background:#fff;color:var(--ink);border-radius:8px;padding:10px 14px;box-shadow:0 16px 34px -14px rgba(10,15,26,.45);max-width:230px}
+.tag b{font-family:var(--display);text-transform:uppercase;font-size:1rem;display:block}
+.tag span{font-size:.88rem;color:var(--muted);line-height:1.35;display:block}
+.tag::before{content:"";position:absolute;width:10px;height:10px;border-radius:50%;background:var(--cobalt);box-shadow:0 0 0 5px rgba(10,75,240,.25);left:-22px;top:16px}
+.tag.t1{left:58%;top:18%}.tag.t2{left:46%;top:60%}
+.lak .lead{margin-top:18px}
+.lak-list{margin-top:26px;display:grid;gap:0}
+.lak-list div{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-top:1px solid #D6DDEA;color:var(--ink);font-weight:600}
+.lak-list span{font-family:var(--mono);font-size:.8rem;color:var(--cobalt)}
+
+/* REVIEWS */
+.rev{padding:clamp(72px,10vw,128px) 0}
+.rev-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(28px,5vw,80px);align-items:start}
+.big5{font-family:var(--display);font-weight:800;font-size:clamp(6rem,14vw,11rem);line-height:.8;color:#fff;letter-spacing:-.04em}
+.big5 sup{font-size:.25em;color:var(--cobalt-l);vertical-align:top;margin-left:6px}
+.stars{display:flex;gap:4px;margin-top:16px}
+.stars svg{width:24px;height:24px;fill:#FFC531}
+.quotes{display:grid;gap:0;border-top:1px solid var(--line)}
+.quotes blockquote{padding:24px 0;border-bottom:1px solid var(--line)}
+.quotes p{font-family:var(--display);font-weight:600;font-size:clamp(1.3rem,2.2vw,1.8rem);line-height:1.15;color:#fff;text-transform:none;letter-spacing:-.01em}
+.quotes cite{display:block;margin-top:10px;font-style:normal;font-size:.9rem}
+
+/* CONTACT */
+.contact{position:relative;background:var(--cobalt);color:#E3EAFF;padding:clamp(72px,10vw,120px) 0 32px;overflow:hidden}
+.contact::before{content:"";position:absolute;right:-10%;top:0;bottom:0;width:45%;background:rgba(10,15,26,.18);transform:skewX(-14deg)}
+.c-grid{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,72px)}
+.contact h2{font-size:clamp(2.6rem,6.4vw,5.6rem)}
+.contact h2 span{color:var(--night)}
+.contact .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.c-lines{margin-top:30px;display:grid;gap:8px;font-size:1.05rem}
+.c-lines a{color:#fff;text-underline-offset:4px}
+.c-box{background:var(--night);border-radius:10px;padding:28px;align-self:start}
+.c-box h3{font-size:1.5rem}
+.c-box table{width:100%;border-collapse:collapse;margin-top:14px}
+.c-box td{padding:10px 0;border-top:1px solid var(--line)}
+.c-box td:last-child{text-align:right;font-family:var(--mono);font-size:.85rem;color:#fff}
+.c-box p{font-size:.9rem;margin-top:14px}
+.foot{position:relative;margin-top:56px;padding-top:20px;border-top:1px solid rgba(255,255,255,.25);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:.88rem}
+
+@media (max-width:960px){
+  .hero{min-height:auto}
+  .hero-photo{position:relative;inset:auto;height:56vh;min-height:320px;order:2}
+  .hero-photo::after{background:linear-gradient(180deg,rgba(10,15,26,.5),rgba(10,15,26,0) 30%)}
+  .slash{width:100%;clip-path:polygon(0 0,100% 0,100% 92%,0 100%);padding:22px 20px 64px}
+  .nav a.lnk{display:none}
+  .deal{bottom:20px;right:20px}
+  .diff-grid,.chat-grid,.lak-grid,.rev-grid,.c-grid{grid-template-columns:1fr}
+  .ba,.ba-cap{justify-self:stretch}
+  .board-head{grid-template-columns:1fr}
+  .sale{justify-self:start}
+  .row{grid-template-columns:1fr auto;grid-template-areas:"n p" "d p" "x w";gap:6px 16px}
+  .row h3{grid-area:n}.row p{grid-area:d}.row .dur{grid-area:x;align-self:center}.row .price{grid-area:p;align-self:start}.row .wa-mini{grid-area:w}
+  .tag.t1{left:auto;right:10px;top:10px}.tag.t2{left:10px;top:auto;bottom:10px}
+  .tag::before{display:none}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></symbol></svg>
+
+<header class="hero" id="top">
+  <div class="hero-photo"><img src="images/foam.jpg" alt="Een auto vol sneeuwschuim tijdens een wasbeurt door AutoFresh" width="1200" height="1600" fetchpriority="high"></div>
+  <div class="slash">
+    <div class="slash-in">
+      <nav class="nav" aria-label="Hoofdmenu">
+        <a class="mark" href="#top">Auto Fresh<small>BREDA</small></a>
+        <a class="lnk" href="#verschil">Resultaat</a>
+        <a class="lnk" href="#prijzen">Prijzen</a>
+        <a class="lnk" href="#contact">Contact</a>
+      </nav>
+      <div class="hero-main">
+        <span class="chip"><b>5,0</b>78 Google-reviews</span>
+        <h1>Je auto.<span>Weer fris.</span></h1>
+        <p class="sub">Auto poetsen en detailing in Breda. Van een grondige interieurreiniging tot polijsten en coating: we pakken aan wat jouw auto nodig heeft.</p>
+        <div class="ctas">
+          <a class="btn btn-wa" href="https://wa.me/31640665829"><svg><use href="#wa"/></svg>Advies via WhatsApp</a>
+          <a class="btn btn-out" href="#prijzen">Bekijk prijzen</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="deal">Nu korting<br>op alle pakketten<small>Interieur al vanaf €125</small></div>
+</header>
+
+<main>
+<section class="diff" id="verschil" aria-labelledby="diff-h">
+  <div class="wrap diff-grid">
+    <div>
+      <h2 id="diff-h">Zie het verschil</h2>
+      <p class="lead">Een Ford Focus, voor en na een grondige interieurreiniging. Trek de blauwe streep heen en weer.</p>
+      <div class="facts">
+        <div>Behandeling<span>Grondige interieurreiniging</span></div>
+        <div>Duur<span>Gemiddeld 3–4 uur</span></div>
+        <div>Actieprijs<span>€125 (was €150)</span></div>
+      </div>
+    </div>
+    <div style="display:grid">
+      <div class="ba" id="ba" style="--p:50%">
+        <img src="images/ford-voor.jpg" alt="Interieur van een Ford Focus vóór de reiniging, met vuil op de stoel en vloer" width="800" height="1000">
+        <img class="after" src="images/ford-na.jpg" alt="Hetzelfde Ford Focus-interieur na de reiniging door AutoFresh" width="799" height="1000">
+        <span class="lab l">Voor</span><span class="lab r">Na</span>
+        <input type="range" min="0" max="100" value="50" id="ba-r" aria-label="Schuif tussen de voor- en na-foto">
+        <div class="handle" aria-hidden="true"><div class="knob"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l-5 6 5 6M15 6l5 6-5 6"/></svg></div></div>
+      </div>
+      <p class="ba-cap">Foto's: AutoFresh. Op hun eigen site staat de na-foto als "bijgewerkt".</p>
+    </div>
+  </div>
+</section>
+
+<section class="board" id="prijzen" aria-labelledby="board-h">
+  <div class="wrap">
+    <div class="board-head">
+      <div><h2 id="board-h">Wat wil je laten doen?</h2><p class="lead" style="margin-top:14px">Alleen binnen, ook buiten of alles in één keer. Twijfel je? Stuur een berichtje.</p></div>
+      <span class="sale">Actieprijzen</span>
+    </div>
+    <ol class="menu">
+      <li class="row"><h3><small>Weer fris van binnen</small>Grondige interieurreiniging</h3><p>Stoelen, bekleding, vloer, matten, kunststof delen en ramen.</p><span class="dur">3–4 uur</span><div class="price"><s>€150</s><b>€125</b><em>ACTIEPRIJS</em></div><a class="wa-mini" href="https://wa.me/31640665829?text=Hoi%20AutoFresh%2C%20ik%20heb%20interesse%20in%20de%20grondige%20interieurreiniging." aria-label="Vraag via WhatsApp naar de grondige interieurreiniging"><svg><use href="#wa"/></svg></a></li>
+      <li class="row top"><h3><small>Alles in één</small>AutoFresh Compleet</h3><p>Interieur en exterieur, motorruimte, éénstaps polijsten en wax.</p><span class="dur">6–8 uur</span><div class="price"><s>€350</s><b>€250</b><em>ACTIEPRIJS</em></div><a class="wa-mini" href="https://wa.me/31640665829?text=Hoi%20AutoFresh%2C%20ik%20heb%20interesse%20in%20AutoFresh%20Compleet." aria-label="Vraag via WhatsApp naar AutoFresh Compleet"><svg><use href="#wa"/></svg></a></li>
+      <li class="row"><h3><small>Binnen én buiten</small>Volledig interieur &amp; exterieur</h3><p>Diepe interieurreiniging, exterieur en motorruimte. Wax en verzorgde banden.</p><span class="dur">4–6 uur</span><div class="price"><s>€225</s><b>€175</b><em>ACTIEPRIJS</em></div><a class="wa-mini" href="https://wa.me/31640665829?text=Hoi%20AutoFresh%2C%20ik%20heb%20interesse%20in%20volledig%20interieur%20en%20exterieur." aria-label="Vraag via WhatsApp naar volledig interieur en exterieur"><svg><use href="#wa"/></svg></a></li>
+      <li class="row"><h3><small>Even opfrissen</small>Basis interieur &amp; exterieur</h3><p>Basisreiniging binnen en buiten, banden en details, waxlaag op de lak.</p><span class="dur">2–3 uur</span><div class="price"><s>€125</s><b>€99</b><em>ACTIEPRIJS</em></div><a class="wa-mini" href="https://wa.me/31640665829?text=Hoi%20AutoFresh%2C%20ik%20heb%20interesse%20in%20basis%20interieur%20en%20exterieur." aria-label="Vraag via WhatsApp naar basis interieur en exterieur"><svg><use href="#wa"/></svg></a></li>
+      <li class="row"><h3><small>Verzorgd van buiten</small>Grondige exterieurreiniging</h3><p>Grondig gewassen, hardnekkig vuil eraf, motorruimte en details. Met wax.</p><span class="dur">3–4 uur</span><div class="price"><s>€125</s><b>€99</b><em>ACTIEPRIJS</em></div><a class="wa-mini" href="https://wa.me/31640665829?text=Hoi%20AutoFresh%2C%20ik%20heb%20interesse%20in%20de%20grondige%20exterieurreiniging." aria-label="Vraag via WhatsApp naar de grondige exterieurreiniging"><svg><use href="#wa"/></svg></a></li>
+      <li class="row"><h3><small>Meer glans</small>Polijsten</h3><p>Glansherstel en lakcorrectie. We adviseren hoeveel stappen jouw lak nodig heeft.</p><span class="dur">op maat</span><div class="price"><span class="op">Prijs op maat</span></div><a class="wa-mini" href="https://wa.me/31640665829?text=Hoi%20AutoFresh%2C%20ik%20wil%20graag%20een%20prijs%20voor%20polijsten." aria-label="Vraag via WhatsApp een prijs voor polijsten"><svg><use href="#wa"/></svg></a></li>
+      <li class="row"><h3><small>Lakbescherming</small>Keramische coating</h3><p>Bescherming en verzorgde glans. We bespreken welke coating bij je auto past.</p><span class="dur">op maat</span><div class="price"><span class="op">Prijs op maat</span></div><a class="wa-mini" href="https://wa.me/31640665829?text=Hoi%20AutoFresh%2C%20ik%20wil%20graag%20een%20prijs%20voor%20een%20keramische%20coating." aria-label="Vraag via WhatsApp een prijs voor keramische coating"><svg><use href="#wa"/></svg></a></li>
+      <li class="row"><h3><small>Een specifiek probleem?</small>Geuren &amp; hardnekkige vlekken</h3><p>Rookgeur, schimmel of vervuilde bekleding. Stuur een foto, we kijken mee.</p><span class="dur">op maat</span><div class="price"><span class="op">Prijs op maat</span></div><a class="wa-mini" href="https://wa.me/31640665829?text=Hoi%20AutoFresh%2C%20ik%20heb%20last%20van%20geuren%20of%20vlekken%20in%20mijn%20auto." aria-label="Vraag via WhatsApp naar geuren en vlekken"><svg><use href="#wa"/></svg></a></li>
+    </ol>
+    <p class="board-note">Tijden zijn gemiddelden. Prijzen zoals AutoFresh ze nu op de eigen site noemt.</p>
+  </div>
+</section>
+
+<section class="chat-sec" aria-labelledby="chat-h">
+  <div class="wrap chat-grid">
+    <div class="phone" aria-hidden="true">
+      <div class="phone-top"><span class="avatar">AF</span><div>AutoFresh Breda<small>WhatsApp</small></div></div>
+      <div class="phone-body">
+        <div class="bub me"><span class="ph"><svg viewBox="0 0 200 104" preserveAspectRatio="xMidYMid slice"><rect width="200" height="104" fill="#2B3B44"/><path d="M20 90c10-40 30-60 70-62h40c20 0 34 14 40 62z" fill="#3A4E59"/><circle cx="70" cy="62" r="9" fill="#55707D"/><circle cx="118" cy="52" r="6" fill="#55707D"/><circle cx="140" cy="74" r="11" fill="#55707D"/></svg></span>Vlekken op de achterbank, kan dit eruit?<time>10:12</time></div>
+        <div class="bub them">Stuur gerust! Op de foto zien we wat jouw auto nodig heeft.<time>10:15</time></div>
+        <div class="bub them">De grondige interieurreiniging past hier goed bij.<time>10:16</time></div>
+        <div class="bub me">Top, wanneer kan ik langskomen?<time>10:17</time></div>
+      </div>
+    </div>
+    <div>
+      <h2 id="chat-h">Stuur ons een foto</h2>
+      <p class="lead" style="margin-top:16px">Vlekken, geurtjes of schimmel in je interieur? Stuur een foto. Dan vertellen we wat we voor jouw auto kunnen doen.</p>
+      <ol class="steps">
+        <li><div><b>Foto via WhatsApp</b>Laat zien waar je auto aan toe is.</div></li>
+        <li><div><b>Advies</b>We zeggen welk pakket past, of geven een prijs op maat.</div></li>
+        <li><div><b>Langskomen op afspraak</b>Aan het Spinveld in Breda.</div></li>
+      </ol>
+      <a class="btn btn-wa" style="margin-top:28px" href="https://wa.me/31640665829?text=Hoi%20AutoFresh%2C%20ik%20stuur%20jullie%20een%20foto%20van%20mijn%20auto."><svg><use href="#wa"/></svg>Stuur een foto</a>
+    </div>
+  </div>
+</section>
+
+<section class="lak" aria-labelledby="lak-h">
+  <div class="wrap lak-grid">
+    <div class="lak-photo">
+      <img src="images/toyota-lak.jpg" alt="Close-up van de blauwe lak van een Toyota na een behandeling door AutoFresh, met heldere reflecties" width="751" height="1000" loading="lazy">
+      <div class="tag t1"><b>Polijsten</b><span>Glansherstel en lakcorrectie</span></div>
+      <div class="tag t2"><b>Coating</b><span>Bescherming en verzorgde glans</span></div>
+    </div>
+    <div>
+      <h2 id="lak-h">Lak &amp; glans</h2>
+      <p class="lead">Voor lak die dof of vol krasjes zit: we bekijken je auto en adviseren hoeveel polijststappen nodig zijn, en welke keramische coating past bij jouw auto en wensen.</p>
+      <div class="lak-list">
+        <div>Polijsten<span>prijs op maat</span></div>
+        <div>Keramische coating<span>prijs op maat</span></div>
+        <div>Éénstaps polijsten + wax<span>in AutoFresh Compleet</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="rev" aria-labelledby="rev-h">
+  <div class="wrap rev-grid">
+    <div>
+      <h2 id="rev-h" style="font-size:1.4rem;color:var(--t2)">Op Google</h2>
+      <div class="big5">5,0<sup>/5</sup></div>
+      <div class="stars" aria-label="5 sterren"><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.3 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.3 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.3 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.3 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.3 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg></div>
+      <p style="margin-top:14px">Uit 78 reviews.</p>
+    </div>
+    <div class="quotes">
+      <blockquote><p>Snel terecht gekund, en heel tevreden over het resultaat.</p><cite>Murat G., Google-review (ingekort)</cite></blockquote>
+      <blockquote><p>Betaalbaar, vriendelijk en de communicatie is goed.</p><cite>Leroy B., Google-review (ingekort)</cite></blockquote>
+      <blockquote><p>De auto zag er weer als nieuw uit.</p><cite>Samengevat uit de Google-reviews</cite></blockquote>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="contact" id="contact" aria-labelledby="contact-h">
+  <div class="wrap">
+    <div class="c-grid">
+      <div>
+        <h2 id="contact-h">Laten we je auto <span>aanpakken.</span></h2>
+        <div class="ctas">
+          <a class="btn btn-wa" href="https://wa.me/31640665829"><svg><use href="#wa"/></svg>Plan via WhatsApp</a>
+          <a class="btn btn-white" href="tel:+31640665829">Bel 06 4066 5829</a>
+        </div>
+        <div class="c-lines">
+          <div>E-mail: <a href="mailto:autofreshbrabant@gmail.com">autofreshbrabant@gmail.com</a></div>
+          <div>Op afspraak: <a href="https://www.google.com/maps/place/?q=place_id:ChIJY8X6d1-a6UARzHGuetE-0cs" target="_blank" rel="noopener">Spinveld 13 A6, 4815 HR Breda</a></div>
+        </div>
+      </div>
+      <div class="c-box">
+        <h3>Openingstijden</h3>
+        <table>
+          <tr><td>Elke dag, ook in het weekend</td><td>09:00–20:00</td></tr>
+        </table>
+        <p>Langskomen gaat op afspraak. Plan die het snelst via WhatsApp.</p>
+      </div>
+    </div>
+    <div class="foot"><span>AutoFresh · Auto poetsen &amp; detailing · Breda</span><span>5,0 op Google</span></div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var ba=document.getElementById('ba'), r=document.getElementById('ba-r');
+  function set(v){ba.style.setProperty('--p',v+'%')}
+  r.addEventListener('input',function(){set(r.value)});
+  var drag=false;
+  function fromX(e){var b=ba.getBoundingClientRect();var v=Math.round(Math.max(0,Math.min(100,(e.clientX-b.left)/b.width*100)));r.value=v;set(v)}
+  ba.addEventListener('pointerdown',function(e){drag=true;fromX(e);r.focus({preventScroll:true});e.preventDefault()});
+  window.addEventListener('pointermove',function(e){if(drag)fromX(e)});
+  window.addEventListener('pointerup',function(){drag=false});
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if('IntersectionObserver' in window){
+    if(!reduce){
+      var hinted=false;
+      new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting&&!hinted){hinted=true;o.disconnect();
+        var t0=null;function step(t){if(!t0)t0=t;var k=Math.min((t-t0)/900,1);var v=50-12*Math.sin(k*Math.PI);if(r.value==50||k<1){set(v)}if(k<1)requestAnimationFrame(step);else set(r.value)}requestAnimationFrame(step)}})},{threshold:.6}).observe(ba);
+    }
+    document.querySelectorAll('.board,.chat-sec').forEach(function(el){
+      var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){el.classList.add('go');io.disconnect()}})},{threshold:.2});io.observe(el);
+    });
+  }
+})();
+</script>
+</body>
+</html>
